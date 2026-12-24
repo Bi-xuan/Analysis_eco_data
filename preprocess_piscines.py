@@ -13,7 +13,7 @@ DENSITY = "totDensity_nr_m3"
 
 
 def preprocess(rows):
-    """Yield a complete taxon-by-pond grid for each sampling date and group."""
+    """Scale observed densities across all ponds within each date and group."""
     ponds = defaultdict(set)
     taxa = defaultdict(set)
     observations = defaultdict(dict)
@@ -25,21 +25,20 @@ def preprocess(rows):
         value = row[DENSITY].strip()
         if value in {"", "NA", "NaN"}:
             continue
-        sample = observations[date, group, pond]
-        if taxon in sample:
+        sample = observations[date, group]
+        if (taxon, pond) in sample:
             raise ValueError(f"Duplicate density for {date}, {group}, {pond}, {taxon}")
-        sample[taxon] = float(value)
+        sample[taxon, pond] = float(value)
 
     for (date, group), species in sorted(taxa.items()):
         sites = sorted(ponds[date])
-        scaled = {}
-        for pond in sites:
-            sample = observations[date, group, pond]
-            if not sample:
-                continue
-            low, high = min(sample.values()), max(sample.values())
-            for taxon, value in sample.items():
-                scaled[taxon, pond] = (value - low) / (high - low) if high > low else 0.0
+        sample = observations[date, group]
+        low = min(sample.values(), default=0.0)
+        high = max(sample.values(), default=0.0)
+        scaled = {
+            key: (value - low) / (high - low) if high > low else 0.0
+            for key, value in sample.items()
+        }
 
         for taxon in sorted(species):
             densities = [scaled.get((taxon, pond), 0.0) for pond in sites]
