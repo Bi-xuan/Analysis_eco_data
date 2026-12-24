@@ -1,0 +1,1261 @@
+taxon	guild	lakeNr	date	treatment_code	totDensity_nr_m3	totBiomass_g_m3	meanLength_mm	meanBodymass_g	samplingType	cooccurrence_score
+Botryococcus braunii	autotroph	1	2019-07	nutHigh_Fishing	3e+06	0.00028614	0.0063	9.538e-11	phytoplankton	1
+Botryococcus braunii	autotroph	2	2019-07	nutLow_Fishing	1e+07	0.0009538	0.0063	9.538e-11	phytoplankton	1
+Botryococcus braunii	autotroph	3	2019-07	nutHigh_noFishing	1.6e+07	0.00152608	0.0063	9.538e-11	phytoplankton	1
+Botryococcus braunii	autotroph	4	2019-07	nutLow_noFishing	8e+06	0.00076304	0.0063	9.538e-11	phytoplankton	1
+Botryococcus braunii	autotroph	5	2019-07	nutLow_noFishing	5.7e+07	0.00543666	0.0063	9.538e-11	phytoplankton	1
+Botryococcus braunii	autotroph	6	2019-07	nutHigh_noFishing	2.2e+07	0.00209836	0.0063	9.538e-11	phytoplankton	1
+Botryococcus braunii	autotroph	7	2019-07	nutLow_Fishing	1.1e+07	0.00104918	0.0063	9.538e-11	phytoplankton	1
+Botryococcus braunii	autotroph	8	2019-07	nutHigh_Fishing	1.4e+07	0.00133532	0.0063	9.538e-11	phytoplankton	1
+Botryococcus braunii	autotroph	9	2019-07	nutHigh_noFishing	1.1e+07	0.00104918	0.0063	9.538e-11	phytoplankton	1
+Botryococcus braunii	autotroph	10	2019-07	nutLow_noFishing	2.5e+07	0.0023845	0.0063	9.538e-11	phytoplankton	1
+Botryococcus braunii	autotroph	11	2019-07	nutHigh_Fishing	4330000	0.0004129954	0.0063	9.538e-11	phytoplankton	1
+Botryococcus braunii	autotroph	12	2019-07	nutLow_Fishing	5e+06	0.0004769	0.0063	9.538e-11	phytoplankton	1
+Botryococcus braunii	autotroph	13	2019-07	nutLow_Fishing	2e+07	0.0019076	0.0063	9.538e-11	phytoplankton	1
+Botryococcus braunii	autotroph	14	2019-07	nutHigh_Fishing	3e+06	0.00028614	0.0063	9.538e-11	phytoplankton	1
+Botryococcus braunii	autotroph	15	2019-07	nutLow_noFishing	9e+06	0.00085842	0.0063	9.538e-11	phytoplankton	1
+Botryococcus braunii	autotroph	16	2019-07	nutHigh_noFishing	2.3e+07	0.00219374	0.0063	9.538e-11	phytoplankton	1
+Ceratium hirundinella	autotroph	1	2019-07	nutHigh_Fishing	7.89e+08	51.31636	0.1305	6.50397465145754e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	2	2019-07	nutLow_Fishing	1.09e+08	4.27825	0.1305	3.925e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	3	2019-07	nutHigh_noFishing	1.96e+08	7.693	0.1305	3.925e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	4	2019-07	nutLow_noFishing	6.8e+07	2.669	0.1305	3.925e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	5	2019-07	nutLow_noFishing	3.89e+08	25.30046	0.1305	6.50397429305912e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	6	2019-07	nutHigh_noFishing	3.72e+08	24.19478	0.1305	6.50397311827957e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	7	2019-07	nutLow_Fishing	9.7e+07	3.80725	0.1305	3.925e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	8	2019-07	nutHigh_Fishing	5.3e+08	34.47106	0.1305	6.50397358490566e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	9	2019-07	nutHigh_noFishing	6.17e+08	40.12952	0.1305	6.50397406807131e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	10	2019-07	nutLow_noFishing	2.51e+08	16.32498	0.1305	6.50397609561753e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	11	2019-07	nutHigh_Fishing	1648670000	107.22885	0.1305	6.50396076837693e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	12	2019-07	nutLow_Fishing	1.1e+08	4.3175	0.1305	3.925e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	13	2019-07	nutLow_Fishing	1.54e+08	10.01612	0.1305	6.50397402597403e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	14	2019-07	nutHigh_Fishing	3.61e+08	23.47935	0.1305	6.50397506925208e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	15	2019-07	nutLow_noFishing	1.74e+08	6.8295	0.1305	3.925e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	16	2019-07	nutHigh_noFishing	3.8e+08	24.7151	0.1305	6.50397368421053e-08	phytoplankton	1
+Closterium acutum var. variabile	autotroph	1	2019-07	nutHigh_Fishing	85150000	0.02426	0.0982	2.84908984145625e-10	phytoplankton	0.949937512883941
+Closterium acutum var. variabile	autotroph	2	2019-07	nutLow_Fishing	13528750000	3.85421	0.0982	2.84890326157258e-10	phytoplankton	0.949937512883941
+Closterium acutum var. variabile	autotroph	3	2019-07	nutHigh_noFishing	163490000	0.1532849542	0.0982	9.3758e-10	phytoplankton	0.949937512883941
+Closterium acutum var. variabile	autotroph	4	2019-07	nutLow_noFishing	26117430000	7.4406	0.0982	2.84890205506438e-10	phytoplankton	0.949937512883941
+Closterium acutum var. variabile	autotroph	5	2019-07	nutLow_noFishing	40870000	0.0383188946	0.0982	9.3758e-10	phytoplankton	0.949937512883941
+Closterium acutum var. variabile	autotroph	6	2019-07	nutHigh_noFishing	1553150000	0.44248	0.0982	2.84891993690242e-10	phytoplankton	0.949937512883941
+Closterium acutum var. variabile	autotroph	8	2019-07	nutHigh_Fishing	81740000	0.0766377892	0.0982	9.3758e-10	phytoplankton	0.949937512883941
+Closterium acutum var. variabile	autotroph	9	2019-07	nutHigh_noFishing	674390000	0.19213	0.0982	2.84894497249366e-10	phytoplankton	0.949937512883941
+Closterium acutum var. variabile	autotroph	10	2019-07	nutLow_noFishing	89920000	0.02562	0.0982	2.84919928825623e-10	phytoplankton	0.949937512883941
+Closterium acutum var. variabile	autotroph	11	2019-07	nutHigh_Fishing	31790000	0.00906	0.0982	2.84995281535074e-10	phytoplankton	0.949937512883941
+Closterium acutum var. variabile	autotroph	12	2019-07	nutLow_Fishing	47044070000	13.40239	0.0982	2.84890104108764e-10	phytoplankton	0.949937512883941
+Closterium acutum var. variabile	autotroph	13	2019-07	nutLow_Fishing	122620000	0.03493	0.0982	2.84863806883053e-10	phytoplankton	0.949937512883941
+Closterium acutum var. variabile	autotroph	14	2019-07	nutHigh_Fishing	122620000	0.1149660596	0.0982	9.3758e-10	phytoplankton	0.949937512883941
+Closterium acutum var. variabile	autotroph	15	2019-07	nutLow_noFishing	1103550000	0.31439	0.0982	2.84889674233157e-10	phytoplankton	0.949937512883941
+Closterium acutum var. variabile	autotroph	16	2019-07	nutHigh_noFishing	6825680000	1.94457	0.0982	2.84890296644437e-10	phytoplankton	0.949937512883941
+Elakatothrix gelatinosa	autotroph	1	2019-07	nutHigh_Fishing	3410000	0.000856592	0.0167	2.512e-10	phytoplankton	0.893398483130626
+Elakatothrix gelatinosa	autotroph	2	2019-07	nutLow_Fishing	122620000	0.030802144	0.0167	2.512e-10	phytoplankton	0.893398483130626
+Elakatothrix gelatinosa	autotroph	4	2019-07	nutLow_noFishing	81740000	0.020533088	0.0167	2.512e-10	phytoplankton	0.893398483130626
+Elakatothrix gelatinosa	autotroph	5	2019-07	nutLow_noFishing	40870000	0.010266544	0.0167	2.512e-10	phytoplankton	0.893398483130626
+Elakatothrix gelatinosa	autotroph	6	2019-07	nutHigh_noFishing	143050000	0.01346	0.0167	9.4092974484446e-11	phytoplankton	0.893398483130626
+Elakatothrix gelatinosa	autotroph	7	2019-07	nutLow_Fishing	40870000	0.010266544	0.0167	2.512e-10	phytoplankton	0.893398483130626
+Elakatothrix gelatinosa	autotroph	8	2019-07	nutHigh_Fishing	490470000	0.04711	0.0167	9.60507268538341e-11	phytoplankton	0.893398483130626
+Elakatothrix gelatinosa	autotroph	9	2019-07	nutHigh_noFishing	20440000	0.005134528	0.0167	2.512e-10	phytoplankton	0.893398483130626
+Elakatothrix gelatinosa	autotroph	10	2019-07	nutLow_noFishing	65400000	0.00673	0.0167	1.02905198776758e-10	phytoplankton	0.893398483130626
+Elakatothrix gelatinosa	autotroph	11	2019-07	nutHigh_Fishing	9080000	0.002280896	0.0167	2.512e-10	phytoplankton	0.893398483130626
+Elakatothrix gelatinosa	autotroph	12	2019-07	nutLow_Fishing	163490000	0.041068688	0.0167	2.512e-10	phytoplankton	0.893398483130626
+Elakatothrix gelatinosa	autotroph	13	2019-07	nutLow_Fishing	20440000	0.005134528	0.0167	2.512e-10	phytoplankton	0.893398483130626
+Elakatothrix gelatinosa	autotroph	14	2019-07	nutHigh_Fishing	40870000	0.010266544	0.0167	2.512e-10	phytoplankton	0.893398483130626
+Elakatothrix gelatinosa	autotroph	15	2019-07	nutLow_noFishing	40870000	0.010266544	0.0167	2.512e-10	phytoplankton	0.893398483130626
+Elakatothrix gelatinosa	autotroph	16	2019-07	nutHigh_noFishing	286110000	0.03702	0.0167	1.29390793750655e-10	phytoplankton	0.893398483130626
+Peridinium gatunense	autotroph	1	2019-07	nutHigh_Fishing	1.15e+08	3.05283	0.0265	2.6546347826087e-08	phytoplankton	1
+Peridinium gatunense	autotroph	2	2019-07	nutLow_Fishing	1e+06	0.0265464563667849	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	3	2019-07	nutHigh_noFishing	1.21e+08	3.21212122038097	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	4	2019-07	nutLow_noFishing	3.1e+07	0.822940147370331	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	5	2019-07	nutLow_noFishing	1.1e+07	0.292011020034634	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	6	2019-07	nutHigh_noFishing	9.6e+07	2.54845981121135	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	7	2019-07	nutLow_Fishing	2e+07	0.530929127335698	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	8	2019-07	nutHigh_Fishing	1.7e+08	4.51289758235343	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	9	2019-07	nutHigh_noFishing	3e+07	0.796393691003546	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	10	2019-07	nutLow_noFishing	1.7e+07	0.451289758235343	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	11	2019-07	nutHigh_Fishing	65330000	1.73436	0.0265	2.65476810041329e-08	phytoplankton	1
+Peridinium gatunense	autotroph	12	2019-07	nutLow_Fishing	9e+06	0.238918107301064	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	13	2019-07	nutLow_Fishing	7e+06	0.185825194567494	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	14	2019-07	nutHigh_Fishing	3.8e+07	1.00876534193783	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	15	2019-07	nutLow_noFishing	7e+06	0.185825194567494	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	16	2019-07	nutHigh_noFishing	1e+06	0.0265464563667849	0.0265	2.65464563667849e-08	phytoplankton	1
+Trachelomonas volvocinopsis	autotroph	1	2019-07	nutHigh_Fishing	17030000	0.05463	0.0183	3.20786846741045e-09	phytoplankton	0.88729686318972
+Trachelomonas volvocinopsis	autotroph	2	2019-07	nutLow_Fishing	40870000	0.0369595584	0.0183	9.0432e-10	phytoplankton	0.88729686318972
+Trachelomonas volvocinopsis	autotroph	3	2019-07	nutHigh_noFishing	81740000	0.0739191168	0.0183	9.0432e-10	phytoplankton	0.88729686318972
+Trachelomonas volvocinopsis	autotroph	4	2019-07	nutLow_noFishing	40870000	0.0369595584	0.0183	9.0432e-10	phytoplankton	0.88729686318972
+Trachelomonas volvocinopsis	autotroph	5	2019-07	nutLow_noFishing	102180000	0.32778	0.0183	3.20786846741045e-09	phytoplankton	0.88729686318972
+Trachelomonas volvocinopsis	autotroph	7	2019-07	nutLow_Fishing	40870000	0.0369595584	0.0183	9.0432e-10	phytoplankton	0.88729686318972
+Trachelomonas volvocinopsis	autotroph	8	2019-07	nutHigh_Fishing	81740000	0.0739191168	0.0183	9.0432e-10	phytoplankton	0.88729686318972
+Trachelomonas volvocinopsis	autotroph	9	2019-07	nutHigh_noFishing	20440000	0.0184843008	0.0183	9.0432e-10	phytoplankton	0.88729686318972
+Trachelomonas volvocinopsis	autotroph	10	2019-07	nutLow_noFishing	32700000	0.029571264	0.0183	9.0432e-10	phytoplankton	0.88729686318972
+Trachelomonas volvocinopsis	autotroph	11	2019-07	nutHigh_Fishing	122620000	0.39333	0.0183	3.20771489153482e-09	phytoplankton	0.88729686318972
+Trachelomonas volvocinopsis	autotroph	12	2019-07	nutLow_Fishing	40870000	0.0369595584	0.0183	9.0432e-10	phytoplankton	0.88729686318972
+Trachelomonas volvocinopsis	autotroph	13	2019-07	nutLow_Fishing	122620000	0.39333	0.0183	3.20771489153482e-09	phytoplankton	0.88729686318972
+Trachelomonas volvocinopsis	autotroph	14	2019-07	nutHigh_Fishing	40870000	0.0369595584	0.0183	9.0432e-10	phytoplankton	0.88729686318972
+Trachelomonas volvocinopsis	autotroph	16	2019-07	nutHigh_noFishing	122620000	0.1108877184	0.0183	9.0432e-10	phytoplankton	0.88729686318972
+Keratella cochlearis	heterotroph-rotifera	1	2019-07	nutHigh_Fishing	27.4356822506859	6.4269454187151e-06	0.133321957549804	2.34254988084156e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	2	2019-07	nutLow_Fishing	17.8366288192687	4.81141436078029e-06	0.179783059922122	2.69749088212374e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	3	2019-07	nutHigh_noFishing	413.728654596402	7.9377303114419e-05	0.137837839284584	1.91858364733892e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	4	2019-07	nutLow_noFishing	2063.32364531554	0.000447774461853445	0.162622458038211	2.14285963857128e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	5	2019-07	nutLow_noFishing	188.350342026159	4.82510805616951e-05	0.142574489011003	2.56177291968994e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	6	2019-07	nutHigh_noFishing	244.822282041163	4.8518798153015e-05	0.129774435421184	2.12019857468019e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	7	2019-07	nutLow_Fishing	3398.63694978371	0.000504268459791634	0.135336841329758	1.53141970442741e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	8	2019-07	nutHigh_Fishing	261.060672618744	5.32365870494222e-05	0.128499680028279	1.99489309393071e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	9	2019-07	nutHigh_noFishing	171.620491633813	4.18266222005255e-05	0.138193439618435	2.43715781270287e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	10	2019-07	nutLow_noFishing	17.2558836099244	4.92075231147987e-06	0.15330889219792	2.85163740247401e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	11	2019-07	nutHigh_Fishing	52.5090460176257	1.33329347019933e-05	0.162161703864152	2.53916909812413e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	12	2019-07	nutLow_Fishing	5.37579391880368	6.57235480432019e-06	0.353074037267081	5.03024277239476e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	13	2019-07	nutLow_Fishing	1471.33535191224	0.000389637256124577	0.151576793181434	2.64818795808978e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	14	2019-07	nutHigh_Fishing	311.439574991671	0.000105785875051394	0.156084926634184	3.39667413989452e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	15	2019-07	nutLow_noFishing	156.320117736545	4.84374501295028e-05	0.171802999798595	3.06576692008572e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	16	2019-07	nutHigh_noFishing	275.694890597369	8.42666293411369e-05	0.178536487115692	3.05651762927307e-07	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	1	2019-07	nutHigh_Fishing	1.29954515919428	3.35909859649123e-06	0.23103	2.58482637e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	2	2019-07	nutLow_Fishing	5.89042444175411	6.87766558232684e-06	0.177704226740609	1.16760101930426e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	3	2019-07	nutHigh_noFishing	26.6483036823789	3.71167816547876e-05	0.181404464493185	1.3928384371922e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	4	2019-07	nutLow_noFishing	203.889874321337	0.000641174262460374	0.257481391359343	3.14470870412065e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	5	2019-07	nutLow_noFishing	62.0547728844823	6.77395305320386e-05	0.198240191771366	1.091608709263e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	6	2019-07	nutHigh_noFishing	30.0450683868333	7.95709831102504e-05	0.249368409439811	2.64838748528597e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	7	2019-07	nutLow_Fishing	1560.25597760735	0.00182592847050621	0.210430520082819	1.17027493995329e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	8	2019-07	nutHigh_Fishing	129.945171716462	0.000180526147584282	0.212830879049732	1.38924859769463e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	9	2019-07	nutHigh_noFishing	26.8024698531398	6.46071058694148e-05	0.261968210142156	2.41049075788239e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	10	2019-07	nutLow_noFishing	6.49772579597141	2.18441155165692e-05	0.313028	3.361809378e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	11	2019-07	nutHigh_Fishing	17.0469871684294	2.88118820834776e-05	0.212094599180842	1.69014511472364e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	12	2019-07	nutLow_Fishing	23.6130914074468	3.21578476802259e-05	0.201896419755068	1.36186520965588e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	13	2019-07	nutLow_Fishing	370.165948812971	0.00103398645808077	0.2640903386062	2.79330516865881e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	14	2019-07	nutHigh_Fishing	28.42745563834	7.85851291286398e-05	0.24890440238035	2.76440952466574e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	15	2019-07	nutLow_noFishing	9.64119080061109	2.51358659260922e-05	0.259804524942501	2.60713292018855e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	16	2019-07	nutHigh_noFishing	23.044490897175	4.85974786512458e-05	0.237394343001017	2.10885451399593e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	1	2019-07	nutHigh_Fishing	2.58066024176215	2.89423320332038e-06	0.241191531092144	1.12150881254485e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	2	2019-07	nutLow_Fishing	1.32918230666251	4.30580882962808e-06	0.342779344439767	3.23944187945119e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	3	2019-07	nutHigh_noFishing	47.0404247977902	3.26850587982211e-05	0.214991485734355	6.94829158935585e-07	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	4	2019-07	nutLow_noFishing	219.947098799366	0.000776064415364341	0.323493702972544	3.528413966816e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	5	2019-07	nutLow_noFishing	4.46599901544334	6.87436599044948e-06	0.273189332806503	1.53926724271055e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	6	2019-07	nutHigh_noFishing	52.3364488412216	0.000117515633946045	0.274773490961116	2.24538799532548e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	7	2019-07	nutLow_Fishing	235.97900388396	0.000275433552331344	0.23255651835803	1.16719516481553e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	8	2019-07	nutHigh_Fishing	39.5113442093007	4.98104821921138e-05	0.225331165714917	1.26066280935056e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	9	2019-07	nutHigh_noFishing	22.3911602715906	1.85006126142771e-05	0.24417952157513	8.26246268164596e-07	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	10	2019-07	nutLow_noFishing	2.381550331179	2.02821185842361e-06	0.221271769488283	8.51635101669058e-07	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	11	2019-07	nutHigh_Fishing	6.05717994360102	9.86389861887845e-06	0.298865171885636	1.62846385788802e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	12	2019-07	nutLow_Fishing	13.0062831296944	2.47802723634505e-05	0.28967368301425	1.90525395428884e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	13	2019-07	nutLow_Fishing	31.8598803761701	7.41669105947257e-05	0.349096711820375	2.32790926139822e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	14	2019-07	nutHigh_Fishing	49.33312537243	4.95444980117218e-05	0.244860449917313	1.00428459858758e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	15	2019-07	nutLow_noFishing	8.19948525262535	1.12240675713436e-05	0.243073775353196	1.36887465804635e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	16	2019-07	nutHigh_noFishing	3.77049066187643	1.41513329694997e-05	0.44921515625	3.75318074981179e-06	Zooplankton_small	1
+Bosmines	heterotroph-cladocera	1	2019-07	nutHigh_Fishing	2.98926852599169	3.51123090903656e-05	0.392111666666667	1.174612076e-05	Zooplankton_large	0.872793254333952
+Bosmines	heterotroph-cladocera	2	2019-07	nutLow_Fishing	0.641687999974739	1.25723004929782e-05	0.468861917279183	1.95925441857618e-05	Zooplankton_large	0.872793254333952
+Bosmines	heterotroph-cladocera	3	2019-07	nutHigh_noFishing	6.99181084945823	9.04184595286026e-05	0.429382216463721	1.29320517209943e-05	Zooplankton_large	0.872793254333952
+Bosmines	heterotroph-cladocera	4	2019-07	nutLow_noFishing	21.7768642229074	0.000103470775018157	0.396157584687992	4.7514083735396e-06	Zooplankton_large	0.872793254333952
+Bosmines	heterotroph-cladocera	6	2019-07	nutHigh_noFishing	4.09136363211559	1.2389191915298e-05	0.252144433733839	3.02813267880853e-06	Zooplankton_large	0.872793254333952
+Bosmines	heterotroph-cladocera	7	2019-07	nutLow_Fishing	23.336818414071	0.00018290196437536	0.322795735446309	7.83748500460021e-06	Zooplankton_large	0.872793254333952
+Bosmines	heterotroph-cladocera	8	2019-07	nutHigh_Fishing	0.510152025303541	6.0953293439445e-06	0.4447	1.194806458e-05	Zooplankton_large	0.872793254333952
+Bosmines	heterotroph-cladocera	10	2019-07	nutLow_noFishing	16.6088210589708	0.000112649435582497	0.347904172449688	6.78250642730916e-06	Zooplankton_large	0.872793254333952
+Bosmines	heterotroph-cladocera	11	2019-07	nutHigh_Fishing	10.0124895834235	6.33581631700472e-05	0.361378145784001	6.32791301725214e-06	Zooplankton_large	0.872793254333952
+Bosmines	heterotroph-cladocera	12	2019-07	nutLow_Fishing	1.04036620890553	2.04300265293383e-06	0.23278	1.96373415e-06	Zooplankton_large	0.872793254333952
+Bosmines	heterotroph-cladocera	13	2019-07	nutLow_Fishing	42.501517911354	0.000114576278992107	0.337561666666667	2.69581616428571e-06	Zooplankton_large	0.872793254333952
+Bosmines	heterotroph-cladocera	14	2019-07	nutHigh_Fishing	16.5208940719145	5.9329108553252e-05	0.308013580246913	3.59115604125273e-06	Zooplankton_large	0.872793254333952
+Bosmines	heterotroph-cladocera	15	2019-07	nutLow_noFishing	22.9514961721481	0.000146461303710992	0.369083780376619	6.3813401362794e-06	Zooplankton_large	0.872793254333952
+Bosmines	heterotroph-cladocera	16	2019-07	nutHigh_noFishing	8.34167500834168	7.24403936615187e-05	0.39174	8.68415439214286e-06	Zooplankton_large	0.872793254333952
+Calanoides	heterotroph-copepoda	1	2019-07	nutHigh_Fishing	0.854076721711912	9.84780760726136e-05	1.06795	0.00011530354776	Zooplankton_large	0.86656269817607
+Calanoides	heterotroph-copepoda	2	2019-07	nutLow_Fishing	25.8397932816537	0.00307948829950435	1.18346806451613	0.0001214367278722	Zooplankton_large	0.86656269817607
+Calanoides	heterotroph-copepoda	3	2019-07	nutHigh_noFishing	97.268986157875	0.00295333742543958	1.263855	0.00013101654504625	Zooplankton_large	0.86656269817607
+Calanoides	heterotroph-copepoda	4	2019-07	nutLow_noFishing	35.1490236382323	0.00613677954602741	1.34974998023832	0.000182454514942448	Zooplankton_large	0.86656269817607
+Calanoides	heterotroph-copepoda	5	2019-07	nutLow_noFishing	1.11423095779293	0.000266834420505192	1.302505	0.000239478555715	Zooplankton_large	0.86656269817607
+Calanoides	heterotroph-copepoda	6	2019-07	nutHigh_noFishing	39.2592592592593	0.00376637890022963	1.32770545454545	0.000183761784702609	Zooplankton_large	0.86656269817607
+Calanoides	heterotroph-copepoda	7	2019-07	nutLow_Fishing	0.279876854184159	8.9196191995522e-05	3.3069	0.000318697994	Zooplankton_large	0.86656269817607
+Calanoides	heterotroph-copepoda	9	2019-07	nutHigh_noFishing	23.6262110999396	0.00306377069820926	1.07136309807919	0.000129676768113576	Zooplankton_large	0.86656269817607
+Calanoides	heterotroph-copepoda	10	2019-07	nutLow_noFishing	67.7506775067751	0.0112857953542005	1.31811607142857	0.000164420875997167	Zooplankton_large	0.86656269817607
+Calanoides	heterotroph-copepoda	11	2019-07	nutHigh_Fishing	23.4535326883612	0.00477110029955292	1.2751395	0.0001780397052045	Zooplankton_large	0.86656269817607
+Calanoides	heterotroph-copepoda	12	2019-07	nutLow_Fishing	47.8568456096546	0.00678973409028298	1.22766885714286	0.000127172475130263	Zooplankton_large	0.86656269817607
+Calanoides	heterotroph-copepoda	13	2019-07	nutLow_Fishing	59.8119149685865	0.00167384643964489	0.676623377407411	2.79851671782119e-05	Zooplankton_large	0.86656269817607
+Calanoides	heterotroph-copepoda	14	2019-07	nutHigh_Fishing	13.2455098441493	0.00152836788839513	0.969825942934783	0.000115387622400223	Zooplankton_large	0.86656269817607
+Calanoides	heterotroph-copepoda	15	2019-07	nutLow_noFishing	83.3333333333333	0.00488298390389957	1.19449652173913	0.000143309303862083	Zooplankton_large	0.86656269817607
+Calanoides	heterotroph-copepoda	16	2019-07	nutHigh_noFishing	1.84953992694317	0.000463938306459518	1.4553225	0.000250839843845	Zooplankton_large	0.86656269817607
+Ceriodaphnies	heterotroph-cladocera	1	2019-07	nutHigh_Fishing	18.0277615390822	0.000244284849392659	0.494529758313	1.35504815094806e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	2	2019-07	nutLow_Fishing	20.2243237963883	0.000235118446180159	0.424977362346338	1.16255281782102e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	3	2019-07	nutHigh_noFishing	73.3119899107403	0.0011428580743756	0.512155723032877	1.55889654034363e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	4	2019-07	nutLow_noFishing	351.775722279319	0.0040642392186573	0.498954359950934	1.15534954837792e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	5	2019-07	nutLow_noFishing	3.35176805765041	2.09669704597509e-05	0.43009	6.25549563666667e-06	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	6	2019-07	nutHigh_noFishing	78.5216960589153	0.000725691975622506	0.420021996781891	9.24192945447858e-06	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	7	2019-07	nutLow_Fishing	92.5844596881309	0.000828676241502114	0.4342519081118	8.95048957777034e-06	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	8	2019-07	nutHigh_Fishing	41.5115815387186	0.000443957479641269	0.440877142765899	1.06947859653861e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	9	2019-07	nutHigh_noFishing	36.133047902699	0.000400160432885873	0.423634172807835	1.10746382083085e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	10	2019-07	nutLow_noFishing	80.1122046308182	0.00117217593604257	0.488421960974732	1.46316774259842e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	11	2019-07	nutHigh_Fishing	38.7902793188744	0.00064970194024827	0.526914729471167	1.67490915676944e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	12	2019-07	nutLow_Fishing	43.9614416405722	0.000570977792156423	0.445372631641132	1.29881498615247e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	13	2019-07	nutLow_Fishing	56.1464620398009	0.000809887718678734	0.508476989294865	1.44245548028409e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	14	2019-07	nutHigh_Fishing	38.0736421552748	0.000430455446890617	0.42972188712422	1.13058647012309e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	15	2019-07	nutLow_noFishing	30.4623856690416	0.00057118659265833	0.522227810599647	1.87505535142252e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	16	2019-07	nutHigh_noFishing	1.19166785833453	6.27179657633824e-06	0.37896	5.263040815e-06	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	2	2019-07	nutLow_Fishing	1.11150242327753	1.92872618656341e-05	0.691675823144419	1.73524244857343e-05	Zooplankton_large	0.9628309325257
+Cyclopoides	heterotroph-copepoda	3	2019-07	nutHigh_noFishing	0.232192571230876	7.98875095721388e-06	0.84832	3.440571296e-05	Zooplankton_large	0.9628309325257
+Cyclopoides	heterotroph-copepoda	4	2019-07	nutLow_noFishing	8.63309352517986	0.000165216291943702	0.695344717813051	1.91375538168122e-05	Zooplankton_large	0.9628309325257
+Cyclopoides	heterotroph-copepoda	5	2019-07	nutLow_noFishing	2.23451203843361	4.72771484609798e-05	0.71865	2.1157705865e-05	Zooplankton_large	0.9628309325257
+Cyclopoides	heterotroph-copepoda	6	2019-07	nutHigh_noFishing	1.94876683395482	2.88719779650657e-05	0.642192941684251	1.48155117698063e-05	Zooplankton_large	0.9628309325257
+Cyclopoides	heterotroph-copepoda	7	2019-07	nutLow_Fishing	12.5176418438879	0.000447903874698068	0.889777528136868	3.5781809408197e-05	Zooplankton_large	0.9628309325257
+Cyclopoides	heterotroph-copepoda	8	2019-07	nutHigh_Fishing	11.8455342335939	0.000470787376806444	0.84484	3.974387035e-05	Zooplankton_large	0.9628309325257
+Cyclopoides	heterotroph-copepoda	9	2019-07	nutHigh_noFishing	11.4161988899273	0.00012745165125952	0.592787121984115	1.11641057140282e-05	Zooplankton_large	0.9628309325257
+Cyclopoides	heterotroph-copepoda	10	2019-07	nutLow_noFishing	2.20288752595128	6.36149144030809e-05	0.739463021582734	2.88779675102158e-05	Zooplankton_large	0.9628309325257
+Cyclopoides	heterotroph-copepoda	11	2019-07	nutHigh_Fishing	0.732922896511287	1.3006261939314e-05	0.73388	1.774574379e-05	Zooplankton_large	0.9628309325257
+Cyclopoides	heterotroph-copepoda	12	2019-07	nutLow_Fishing	4.56624119668265	0.000102330343282111	0.603783692729084	2.24101922948033e-05	Zooplankton_large	0.9628309325257
+Cyclopoides	heterotroph-copepoda	13	2019-07	nutLow_Fishing	454.243404025517	0.000195950824843502	0.138471403990955	4.31378470456546e-07	Zooplankton_large	0.9628309325257
+Cyclopoides	heterotroph-copepoda	14	2019-07	nutHigh_Fishing	2.91905121837095	6.10882071895044e-05	0.652116017262639	2.09274187465598e-05	Zooplankton_large	0.9628309325257
+Cyclopoides	heterotroph-copepoda	15	2019-07	nutLow_noFishing	1.26717927308373	3.31144478804539e-05	0.741647106652587	2.61324096628164e-05	Zooplankton_large	0.9628309325257
+Cyclopoides	heterotroph-copepoda	16	2019-07	nutHigh_noFishing	1.19166785833453	1.03091867760618e-05	0.58898	8.651057175e-06	Zooplankton_large	0.9628309325257
+perch_size_3	piscivore_zooplanktivore	1	2019-07	nutHigh_Fishing	0.012	0.893333333333333	175.444444444444	74.4444444444444	fish	0.952535521648894
+perch_size_3	piscivore_zooplanktivore	2	2019-07	nutLow_Fishing	0.004	0.286666666666667	177.666666666667	71.6666666666667	fish	0.952535521648894
+perch_size_3	piscivore_zooplanktivore	3	2019-07	nutHigh_noFishing	0.008	0.68	184	85	fish	0.952535521648894
+perch_size_3	piscivore_zooplanktivore	4	2019-07	nutLow_noFishing	0.0453333333333333	2.50266666666667	164.411764705882	55.2058823529412	fish	0.952535521648894
+perch_size_3	piscivore_zooplanktivore	6	2019-07	nutHigh_noFishing	0.028	2.2	177.095238095238	78.5714285714286	fish	0.952535521648894
+perch_size_3	piscivore_zooplanktivore	7	2019-07	nutLow_Fishing	0.00933333333333333	0.748	182.142857142857	80.1428571428571	fish	0.952535521648894
+perch_size_3	piscivore_zooplanktivore	8	2019-07	nutHigh_Fishing	0.0146666666666667	1.44133333333333	190.636363636364	98.2727272727273	fish	0.952535521648894
+perch_size_3	piscivore_zooplanktivore	9	2019-07	nutHigh_noFishing	0.0106666666666667	0.696	172.875	65.25	fish	0.952535521648894
+perch_size_3	piscivore_zooplanktivore	10	2019-07	nutLow_noFishing	0.028	1.65333333333333	164.47619047619	59.0476190476191	fish	0.952535521648894
+perch_size_3	piscivore_zooplanktivore	11	2019-07	nutHigh_Fishing	0.0146666666666667	1.27466666666667	181.090909090909	86.9090909090909	fish	0.952535521648894
+perch_size_3	piscivore_zooplanktivore	12	2019-07	nutLow_Fishing	0.0546666666666667	3.43333333333333	165.609756097561	62.8048780487805	fish	0.952535521648894
+perch_size_3	piscivore_zooplanktivore	13	2019-07	nutLow_Fishing	0.012	0.716	165.111111111111	59.6666666666667	fish	0.952535521648894
+perch_size_3	piscivore_zooplanktivore	14	2019-07	nutHigh_Fishing	0.00666666666666667	0.394666666666667	153.8	59.2	fish	0.952535521648894
+perch_size_3	piscivore_zooplanktivore	15	2019-07	nutLow_noFishing	0.0186666666666667	1.048	164.928571428571	56.1428571428571	fish	0.952535521648894
+perch_size_3	piscivore_zooplanktivore	16	2019-07	nutHigh_noFishing	0.0466666666666667	3.276	171.4	70.2	fish	0.952535521648894
+roach_size_1	zooplanktivore	1	2019-07	nutHigh_Fishing	0.0293333333333333	0.0185733333333333	34.1818181818182	0.633181818181818	fish	1
+roach_size_1	zooplanktivore	2	2019-07	nutLow_Fishing	0.00533333333333333	0.00722666666666667	45	1.355	fish	1
+roach_size_1	zooplanktivore	3	2019-07	nutHigh_noFishing	0.024	0.0432533333333333	53.1666666666667	1.80222222222222	fish	1
+roach_size_1	zooplanktivore	4	2019-07	nutLow_noFishing	0.0506666666666667	0.155213333333333	62.3421052631579	3.06342105263158	fish	1
+roach_size_1	zooplanktivore	5	2019-07	nutLow_noFishing	0.0346666666666667	0.03872	44.6538461538462	1.11692307692308	fish	1
+roach_size_1	zooplanktivore	6	2019-07	nutHigh_noFishing	0.008	0.0606933333333333	43.8333333333333	7.58666666666667	fish	1
+roach_size_1	zooplanktivore	7	2019-07	nutLow_Fishing	0.0333333333333333	0.0431066666666667	47.84	1.2932	fish	1
+roach_size_1	zooplanktivore	8	2019-07	nutHigh_Fishing	0.00133333333333333	0.00186666666666667	51	1.4	fish	1
+roach_size_1	zooplanktivore	9	2019-07	nutHigh_noFishing	0.294666666666667	0.819529128705333	51.1951456680543	2.78120745035747	fish	1
+roach_size_1	zooplanktivore	10	2019-07	nutLow_noFishing	0.161333333333333	0.141625785530667	41.5775895666116	0.877845778082645	fish	1
+roach_size_1	zooplanktivore	11	2019-07	nutHigh_Fishing	0.0973333333333333	0.177026666666667	53.8219178082192	1.81876712328767	fish	1
+roach_size_1	zooplanktivore	12	2019-07	nutLow_Fishing	0.158666666666667	0.274236716252	53.3929790379832	1.72838266545378	fish	1
+roach_size_1	zooplanktivore	13	2019-07	nutLow_Fishing	0.0333333333333333	0.0469333333333333	49.24	1.408	fish	1
+roach_size_1	zooplanktivore	14	2019-07	nutHigh_Fishing	0.878666666666667	6.90314871540267	47.7968131390137	7.85639079901669	fish	1
+roach_size_1	zooplanktivore	15	2019-07	nutLow_noFishing	0.00533333333333333	0.00453333333333333	39.75	0.85	fish	1
+roach_size_1	zooplanktivore	16	2019-07	nutHigh_noFishing	0.209333333333333	0.306024302954667	49.416092980828	1.46189953640764	fish	1
+roach_size_3	zooplanktivore	1	2019-07	nutHigh_Fishing	0.0853333333333333	6.35866666666667	164.96875	74.515625	fish	1
+roach_size_3	zooplanktivore	2	2019-07	nutLow_Fishing	0.072	4.396	155.333333333333	61.0555555555556	fish	1
+roach_size_3	zooplanktivore	3	2019-07	nutHigh_noFishing	0.076	5.796	171.228070175439	76.2631578947368	fish	1
+roach_size_3	zooplanktivore	4	2019-07	nutLow_noFishing	0.142666666666667	9.69466666666667	164.205607476636	67.9532710280374	fish	1
+roach_size_3	zooplanktivore	5	2019-07	nutLow_noFishing	0.0693333333333333	4.92666666666667	160.980769230769	71.0576923076923	fish	1
+roach_size_3	zooplanktivore	6	2019-07	nutHigh_noFishing	0.102666666666667	7.42666666666667	166.272727272727	72.3376623376623	fish	1
+roach_size_3	zooplanktivore	7	2019-07	nutLow_Fishing	0.141333333333333	7.34533333333333	149.283018867925	51.9716981132075	fish	1
+roach_size_3	zooplanktivore	8	2019-07	nutHigh_Fishing	0.0826666666666667	7.82933333333333	177.806451612903	94.7096774193548	fish	1
+roach_size_3	zooplanktivore	9	2019-07	nutHigh_noFishing	0.0986666666666667	5.972	156.256756756757	60.527027027027	fish	1
+roach_size_3	zooplanktivore	10	2019-07	nutLow_noFishing	0.092	6.35333333333333	162.463768115942	69.0579710144928	fish	1
+roach_size_3	zooplanktivore	11	2019-07	nutHigh_Fishing	0.150666666666667	10.1546666666667	160.008849557522	67.3982300884956	fish	1
+roach_size_3	zooplanktivore	12	2019-07	nutLow_Fishing	0.153333333333333	9.81066666666667	155.834782608696	63.9826086956522	fish	1
+roach_size_3	zooplanktivore	13	2019-07	nutLow_Fishing	0.0866666666666667	4.93333333333333	152.630769230769	56.9230769230769	fish	1
+roach_size_3	zooplanktivore	14	2019-07	nutHigh_Fishing	0.117333333333333	9.80533333333333	170.522727272727	83.5681818181818	fish	1
+roach_size_3	zooplanktivore	15	2019-07	nutLow_noFishing	0.0666666666666667	3.40666666666667	148.22	51.1	fish	1
+roach_size_3	zooplanktivore	16	2019-07	nutHigh_noFishing	0.14	9.79066666666667	162.838095238095	69.9333333333333	fish	1
+Closterium acutum var. variabile	autotroph	1	2020-06	nutHigh_Fishing	163490000	0.1532849542	0.0982	9.3758e-10	phytoplankton	0.888374948764559
+Closterium acutum var. variabile	autotroph	2	2020-06	nutLow_Fishing	190740000	0.09445	0.0982	4.95176680297787e-10	phytoplankton	0.888374948764559
+Closterium acutum var. variabile	autotroph	3	2020-06	nutHigh_noFishing	27250000	0.025549055	0.0982	9.3758e-10	phytoplankton	0.888374948764559
+Closterium acutum var. variabile	autotroph	4	2020-06	nutLow_noFishing	40870000	0.0383188946	0.0982	9.3758e-10	phytoplankton	0.888374948764559
+Closterium acutum var. variabile	autotroph	5	2020-06	nutLow_noFishing	112400000	0.05566	0.0982	4.95195729537366e-10	phytoplankton	0.888374948764559
+Closterium acutum var. variabile	autotroph	6	2020-06	nutHigh_noFishing	163490000	0.1532849542	0.0982	9.3758e-10	phytoplankton	0.888374948764559
+Closterium acutum var. variabile	autotroph	7	2020-06	nutLow_Fishing	20440000	0.0191641352	0.0982	9.3758e-10	phytoplankton	0.888374948764559
+Closterium acutum var. variabile	autotroph	9	2020-06	nutHigh_noFishing	81740000	0.0766377892	0.0982	9.3758e-10	phytoplankton	0.888374948764559
+Closterium acutum var. variabile	autotroph	10	2020-06	nutLow_noFishing	81740000	0.0766377892	0.0982	9.3758e-10	phytoplankton	0.888374948764559
+Closterium acutum var. variabile	autotroph	11	2020-06	nutHigh_Fishing	81740000	0.0766377892	0.0982	9.3758e-10	phytoplankton	0.888374948764559
+Closterium acutum var. variabile	autotroph	12	2020-06	nutLow_Fishing	122620000	0.1149660596	0.0982	9.3758e-10	phytoplankton	0.888374948764559
+Closterium acutum var. variabile	autotroph	14	2020-06	nutHigh_Fishing	47680000	0.02361	0.0982	4.95176174496644e-10	phytoplankton	0.888374948764559
+Closterium acutum var. variabile	autotroph	15	2020-06	nutLow_noFishing	81740000	0.0766377892	0.0982	9.3758e-10	phytoplankton	0.888374948764559
+Oocystis 	autotroph	1	2020-06	nutHigh_Fishing	245230000	0.07495	0.0091	3.05631448028382e-10	phytoplankton	1
+Oocystis 	autotroph	2	2020-06	nutLow_Fishing	572210000	0.16031	0.0091	2.80159382045053e-10	phytoplankton	1
+Oocystis 	autotroph	3	2020-06	nutHigh_noFishing	27250000	0.00359373	0.0091	1.3188e-10	phytoplankton	1
+Oocystis 	autotroph	4	2020-06	nutLow_noFishing	817450000	0.22484	0.0091	2.75050461801945e-10	phytoplankton	1
+Oocystis 	autotroph	5	2020-06	nutLow_noFishing	439380000	0.15926	0.0091	3.62465292002367e-10	phytoplankton	1
+Oocystis 	autotroph	6	2020-06	nutHigh_noFishing	204360000	0.03747	0.0091	1.83352906635349e-10	phytoplankton	1
+Oocystis 	autotroph	7	2020-06	nutLow_Fishing	204360000	0.0406	0.0091	1.98669015462909e-10	phytoplankton	1
+Oocystis 	autotroph	8	2020-06	nutHigh_Fishing	220710000	0.04747	0.0091	2.15078609940646e-10	phytoplankton	1
+Oocystis 	autotroph	9	2020-06	nutHigh_noFishing	653960000	0.27481	0.0091	4.2022447856138e-10	phytoplankton	1
+Oocystis 	autotroph	10	2020-06	nutLow_noFishing	817450000	0.17488	0.0091	2.13933573918894e-10	phytoplankton	1
+Oocystis 	autotroph	11	2020-06	nutHigh_Fishing	490470000	0.08744	0.0091	1.78277978265745e-10	phytoplankton	1
+Oocystis 	autotroph	12	2020-06	nutLow_Fishing	776570000	0.2186	0.0091	2.8149426323448e-10	phytoplankton	1
+Oocystis 	autotroph	14	2020-06	nutHigh_Fishing	1035430000	0.22484	0.0091	2.17146499521938e-10	phytoplankton	1
+Oocystis 	autotroph	15	2020-06	nutLow_noFishing	776570000	0.15614	0.0091	2.01063651699138e-10	phytoplankton	1
+Oocystis 	autotroph	16	2020-06	nutHigh_noFishing	899190000	0.29979	0.0091	3.33400060054049e-10	phytoplankton	1
+Peridinium gatunense	autotroph	1	2020-06	nutHigh_Fishing	1.88e+08	4.99073379695556	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	2	2020-06	nutLow_Fishing	3e+07	0.796393691003546	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	3	2020-06	nutHigh_noFishing	221200000	5.87209	0.0265	2.65465189873418e-08	phytoplankton	1
+Peridinium gatunense	autotroph	4	2020-06	nutLow_noFishing	1.9e+07	0.504382670968913	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	5	2020-06	nutLow_noFishing	2.33e+08	6.18531	0.0265	2.65463948497854e-08	phytoplankton	1
+Peridinium gatunense	autotroph	6	2020-06	nutHigh_noFishing	4.02e+08	10.67165	0.0265	2.65463930348259e-08	phytoplankton	1
+Peridinium gatunense	autotroph	7	2020-06	nutLow_Fishing	3.7e+07	0.982218885571041	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	8	2020-06	nutHigh_Fishing	1.14e+08	3.02629	0.0265	2.65464035087719e-08	phytoplankton	1
+Peridinium gatunense	autotroph	9	2020-06	nutHigh_noFishing	1.26e+08	3.34485350221489	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	10	2020-06	nutLow_noFishing	3.4e+07	0.902579516470686	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	11	2020-06	nutHigh_Fishing	9.4e+07	2.49536689847778	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	12	2020-06	nutLow_Fishing	4.32e+08	11.46804	0.0265	2.65463888888889e-08	phytoplankton	1
+Peridinium gatunense	autotroph	14	2020-06	nutHigh_Fishing	3.9e+08	10.35309	0.0265	2.65463846153846e-08	phytoplankton	1
+Peridinium gatunense	autotroph	15	2020-06	nutLow_noFishing	8e+06	0.212371650934279	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	16	2020-06	nutHigh_noFishing	4.9e+08	13.00773	0.0265	2.6546387755102e-08	phytoplankton	1
+Sphaerocystis planctonica	autotroph	1	2020-06	nutHigh_Fishing	17656850000	1.97028	0.0053	1.11587287653234e-10	phytoplankton	1
+Sphaerocystis planctonica	autotroph	2	2020-06	nutLow_Fishing	3269790000	0.28267	0.0053	8.64489768456078e-11	phytoplankton	1
+Sphaerocystis planctonica	autotroph	3	2020-06	nutHigh_noFishing	599460000	0.25115	0.0053	4.18960397691255e-10	phytoplankton	1
+Sphaerocystis planctonica	autotroph	4	2020-06	nutLow_noFishing	25381730000	6.52242	0.0053	2.56973027449272e-10	phytoplankton	1
+Sphaerocystis planctonica	autotroph	5	2020-06	nutLow_noFishing	2258200000	0.44056	0.0053	1.95093437250908e-10	phytoplankton	1
+Sphaerocystis planctonica	autotroph	6	2020-06	nutHigh_noFishing	9400640000	0.74713	0.0053	7.94765037274058e-11	phytoplankton	1
+Sphaerocystis planctonica	autotroph	7	2020-06	nutLow_Fishing	1900560000	0.22382	0.0053	1.17765290230248e-10	phytoplankton	1
+Sphaerocystis planctonica	autotroph	8	2020-06	nutHigh_Fishing	613090000	0.14123	0.0053	2.30357696259929e-10	phytoplankton	1
+Sphaerocystis planctonica	autotroph	9	2020-06	nutHigh_noFishing	50926950000	14.1419	0.0053	2.7768990681751e-10	phytoplankton	1
+Sphaerocystis planctonica	autotroph	10	2020-06	nutLow_noFishing	23215490000	6.79038	0.0053	2.92493503260108e-10	phytoplankton	1
+Sphaerocystis planctonica	autotroph	11	2020-06	nutHigh_Fishing	10545070000	1.65188	0.0053	1.56649505408689e-10	phytoplankton	1
+Sphaerocystis planctonica	autotroph	12	2020-06	nutLow_Fishing	27466220000	2.35803	0.0053	8.58520029330574e-11	phytoplankton	1
+Sphaerocystis planctonica	autotroph	14	2020-06	nutHigh_Fishing	1471400000	0.20859	0.0053	1.41762946853337e-10	phytoplankton	1
+Sphaerocystis planctonica	autotroph	15	2020-06	nutLow_noFishing	24932130000	7.17183	0.0053	2.87654123414245e-10	phytoplankton	1
+Sphaerocystis planctonica	autotroph	16	2020-06	nutHigh_noFishing	34741500000	3.27855	0.0053	9.43698458615776e-11	phytoplankton	1
+Tetraedron minimum	autotroph	1	2020-06	nutHigh_Fishing	81740000	0.10266544	0.0088	1.256e-09	phytoplankton	0.879958329308979
+Tetraedron minimum	autotroph	4	2020-06	nutLow_noFishing	367850000	0.05528	0.0088	1.50278646187305e-10	phytoplankton	0.879958329308979
+Tetraedron minimum	autotroph	5	2020-06	nutLow_noFishing	30650000	0.0384964	0.0088	1.256e-09	phytoplankton	0.879958329308979
+Tetraedron minimum	autotroph	6	2020-06	nutHigh_noFishing	40870000	0.05133272	0.0088	1.256e-09	phytoplankton	0.879958329308979
+Tetraedron minimum	autotroph	8	2020-06	nutHigh_Fishing	20440000	0.00307	0.0088	1.50195694716243e-10	phytoplankton	0.879958329308979
+Tetraedron minimum	autotroph	9	2020-06	nutHigh_noFishing	980940000	0.14741	0.0088	1.50274226762085e-10	phytoplankton	0.879958329308979
+Tetraedron minimum	autotroph	10	2020-06	nutLow_noFishing	81740000	0.10266544	0.0088	1.256e-09	phytoplankton	0.879958329308979
+Tetraedron minimum	autotroph	11	2020-06	nutHigh_Fishing	653960000	0.09827	0.0088	1.50269129610374e-10	phytoplankton	0.879958329308979
+Tetraedron minimum	autotroph	12	2020-06	nutLow_Fishing	40870000	0.05133272	0.0088	1.256e-09	phytoplankton	0.879958329308979
+Tetraedron minimum	autotroph	14	2020-06	nutHigh_Fishing	13620000	0.01710672	0.0088	1.256e-09	phytoplankton	0.879958329308979
+Tetraedron minimum	autotroph	15	2020-06	nutLow_noFishing	40870000	0.05133272	0.0088	1.256e-09	phytoplankton	0.879958329308979
+Tetraedron minimum	autotroph	16	2020-06	nutHigh_noFishing	81740000	0.10266544	0.0088	1.256e-09	phytoplankton	0.879958329308979
+Amibe a theque	heterotroph	1	2020-06	nutHigh_Fishing	1.76607124836008	8.56216167120799e-08	0.0510242857142857	4.84814057142857e-08	Zooplankton_small	0.877594725613736
+Amibe a theque	heterotroph	3	2020-06	nutHigh_noFishing	14.5927757176212	6.84237870828183e-07	0.0509041176470588	4.68888088235294e-08	Zooplankton_small	0.877594725613736
+Amibe a theque	heterotroph	4	2020-06	nutLow_noFishing	4.17823016218633	4.36543957297233e-07	0.0649988263481619	1.04480591147904e-07	Zooplankton_small	0.877594725613736
+Amibe a theque	heterotroph	5	2020-06	nutLow_noFishing	0.652980201640286	2.35681058350311e-08	0.04798	3.609314e-08	Zooplankton_small	0.877594725613736
+Amibe a theque	heterotroph	6	2020-06	nutHigh_noFishing	9.14664975225908	5.56231488467867e-06	0.128136783919598	6.08125929748744e-07	Zooplankton_small	0.877594725613736
+Amibe a theque	heterotroph	8	2020-06	nutHigh_Fishing	9.40026320736981	3.55822276273736e-07	0.047535	3.785237375e-08	Zooplankton_small	0.877594725613736
+Amibe a theque	heterotroph	9	2020-06	nutHigh_noFishing	9.78714384235729	5.44139051536182e-06	0.128108857268581	5.55973285261457e-07	Zooplankton_small	0.877594725613736
+Amibe a theque	heterotroph	10	2020-06	nutLow_noFishing	10.3763165148697	9.89316512780216e-08	0.0296254264817629	9.53437100113982e-09	Zooplankton_small	0.877594725613736
+Amibe a theque	heterotroph	11	2020-06	nutHigh_Fishing	33.4651797322786	1.40093928761361e-06	0.0520039403784769	4.18625956537848e-08	Zooplankton_small	0.877594725613736
+Amibe a theque	heterotroph	12	2020-06	nutLow_Fishing	4.80177624989874	9.73627919930268e-08	0.0360823868991517	2.02764116705938e-08	Zooplankton_small	0.877594725613736
+Amibe a theque	heterotroph	13	2020-06	nutLow_Fishing	6.09372493583574	6.53138118139729e-07	0.0710486546700943	1.07182080749786e-07	Zooplankton_small	0.877594725613736
+Amibe a theque	heterotroph	14	2020-06	nutHigh_Fishing	6.41258798715519	2.60184650635954e-07	0.0486752885164731	4.05740476633022e-08	Zooplankton_small	0.877594725613736
+Amibe a theque	heterotroph	15	2020-06	nutLow_noFishing	8.56585414292707	3.9865832562806e-06	0.0981205113755731	4.65404055423051e-07	Zooplankton_small	0.877594725613736
+Hexarthra	heterotroph-rotifera	1	2020-06	nutHigh_Fishing	2.59217784413753	6.59839946497449e-06	0.32636	2.545504152e-06	Zooplankton_small	0.897141519591171
+Hexarthra	heterotroph-rotifera	3	2020-06	nutHigh_noFishing	91.3547237076649	0.000223280628013963	0.292920780487805	2.4441059964065e-06	Zooplankton_small	0.897141519591171
+Hexarthra	heterotroph-rotifera	4	2020-06	nutLow_noFishing	54.6726867030593	0.000152666965825723	0.317207659219024	2.79238089495939e-06	Zooplankton_small	0.897141519591171
+Hexarthra	heterotroph-rotifera	5	2020-06	nutLow_noFishing	100.645605102906	0.000345250071433305	0.300265040531394	3.43035417274604e-06	Zooplankton_small	0.897141519591171
+Hexarthra	heterotroph-rotifera	6	2020-06	nutHigh_noFishing	43.7047145078598	0.000148428558892512	0.318122896088892	3.39616813801218e-06	Zooplankton_small	0.897141519591171
+Hexarthra	heterotroph-rotifera	7	2020-06	nutLow_Fishing	6.22244600895466	4.97854780360761e-06	0.192114155913619	8.00094978155379e-07	Zooplankton_small	0.897141519591171
+Hexarthra	heterotroph-rotifera	8	2020-06	nutHigh_Fishing	25.2985225662821	3.61239139344262e-05	0.20911	1.42790607e-06	Zooplankton_small	0.897141519591171
+Hexarthra	heterotroph-rotifera	9	2020-06	nutHigh_noFishing	37.6162074352789	6.69443026072719e-05	0.293083281583382	1.77966645687112e-06	Zooplankton_small	0.897141519591171
+Hexarthra	heterotroph-rotifera	10	2020-06	nutLow_noFishing	17.7940772316948	6.6204238579211e-05	0.39446749410456	3.72057723011835e-06	Zooplankton_small	0.897141519591171
+Hexarthra	heterotroph-rotifera	11	2020-06	nutHigh_Fishing	186.465008583602	0.000736743889859973	0.317588719951894	3.9511106960835e-06	Zooplankton_small	0.897141519591171
+Hexarthra	heterotroph-rotifera	12	2020-06	nutLow_Fishing	16.5981311012095	4.42866742387913e-05	0.304695353685892	2.66817233631588e-06	Zooplankton_small	0.897141519591171
+Hexarthra	heterotroph-rotifera	13	2020-06	nutLow_Fishing	14.7545203405447	5.81608926807883e-05	0.413613258577406	3.94190331765412e-06	Zooplankton_small	0.897141519591171
+Hexarthra	heterotroph-rotifera	15	2020-06	nutLow_noFishing	34.4417026839546	8.75182637588552e-05	0.359183180714211	2.5410550855149e-06	Zooplankton_small	0.897141519591171
+Hexarthra	heterotroph-rotifera	16	2020-06	nutHigh_noFishing	0.624781326535713	2.37454028589994e-06	0.36435	3.8005942e-06	Zooplankton_small	0.897141519591171
+Keratella cochlearis	heterotroph-rotifera	1	2020-06	nutHigh_Fishing	250.988220126782	9.86503913974006e-05	0.187465672134736	3.92655340106755e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	2	2020-06	nutLow_Fishing	11.0476100772135	2.68840211136284e-06	0.158364724135954	2.43346940430841e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	3	2020-06	nutHigh_noFishing	703.082930892038	0.000364916981782927	0.215999070604539	5.19024094810462e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	4	2020-06	nutLow_noFishing	1047.68580408365	0.000224146426610915	0.186338028165578	2.156611124291e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	5	2020-06	nutLow_noFishing	458.210120220463	0.000260177655694155	0.212763615244978	5.65553205189359e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	6	2020-06	nutHigh_noFishing	347.727897564061	0.000134155471035677	0.174894747254627	3.858058901097e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	7	2020-06	nutLow_Fishing	108.616398577797	3.35850708572811e-05	0.183487170204997	3.07391804942228e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	8	2020-06	nutHigh_Fishing	82.6733002055991	4.13674632297299e-05	0.209417244376022	5.00372709530813e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	9	2020-06	nutHigh_noFishing	1063.03651062859	0.000289135464863889	0.160943343024403	2.71323027981426e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	10	2020-06	nutLow_noFishing	409.732264390847	0.000105408742324717	0.202038725648943	2.57262489400069e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	11	2020-06	nutHigh_Fishing	1081.06470053233	0.000262783778408806	0.18631805031035	2.43495227385297e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	12	2020-06	nutLow_Fishing	196.913889810362	6.91978853598648e-05	0.198299946925987	3.51411906120516e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	13	2020-06	nutLow_Fishing	2879.67615060615	0.00107106795090912	0.189037248551106	3.74860887326356e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	14	2020-06	nutHigh_Fishing	231.879205227708	5.8342401384588e-05	0.163257687376441	2.51606871462643e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	15	2020-06	nutLow_noFishing	2295.54529083927	0.000460506575289298	0.188681721837206	1.96484385057687e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	16	2020-06	nutHigh_noFishing	103.210088431294	2.30729025590222e-05	0.178298149679994	2.27999403093747e-07	Zooplankton_small	1
+Keratella quadrata	heterotroph-rotifera	1	2020-06	nutHigh_Fishing	41.7448153386697	2.47514674067289e-05	0.203272926539424	5.92923149998958e-07	Zooplankton_small	0.893519779012909
+Keratella quadrata	heterotroph-rotifera	3	2020-06	nutHigh_noFishing	42.12083754729	2.22424897557154e-05	0.320657929450126	5.28063805254187e-07	Zooplankton_small	0.893519779012909
+Keratella quadrata	heterotroph-rotifera	4	2020-06	nutLow_noFishing	21.8579193634337	1.5477098285708e-05	0.24425126871575	7.08077380484794e-07	Zooplankton_small	0.893519779012909
+Keratella quadrata	heterotroph-rotifera	5	2020-06	nutLow_noFishing	10.7665805340224	9.02616239592306e-06	0.304995	8.38349963333333e-07	Zooplankton_small	0.893519779012909
+Keratella quadrata	heterotroph-rotifera	6	2020-06	nutHigh_noFishing	137.830294369965	0.000162496978880951	0.263989140839839	1.1789641720185e-06	Zooplankton_small	0.893519779012909
+Keratella quadrata	heterotroph-rotifera	7	2020-06	nutLow_Fishing	3.24039793833977	2.74212151499757e-06	0.215998933110797	8.46229866570805e-07	Zooplankton_small	0.893519779012909
+Keratella quadrata	heterotroph-rotifera	9	2020-06	nutHigh_noFishing	41.9254565095453	3.5201963583684e-05	0.26027824840152	8.39632207121452e-07	Zooplankton_small	0.893519779012909
+Keratella quadrata	heterotroph-rotifera	10	2020-06	nutLow_noFishing	5.25459368186264	3.5731963529388e-06	0.244075880228709	6.80013825859163e-07	Zooplankton_small	0.893519779012909
+Keratella quadrata	heterotroph-rotifera	11	2020-06	nutHigh_Fishing	51.4383748421349	2.15708698255263e-05	0.245055767487328	4.19353641940042e-07	Zooplankton_small	0.893519779012909
+Keratella quadrata	heterotroph-rotifera	12	2020-06	nutLow_Fishing	32.8451433520622	1.70638104027438e-05	0.244154416917729	5.19523091126118e-07	Zooplankton_small	0.893519779012909
+Keratella quadrata	heterotroph-rotifera	13	2020-06	nutLow_Fishing	21.7099606764067	2.33815157542318e-05	0.293138408761852	1.07699484594837e-06	Zooplankton_small	0.893519779012909
+Keratella quadrata	heterotroph-rotifera	14	2020-06	nutHigh_Fishing	5.94569147039895	5.10302548216394e-06	0.269893259734753	8.58272836316806e-07	Zooplankton_small	0.893519779012909
+Keratella quadrata	heterotroph-rotifera	15	2020-06	nutLow_noFishing	10.1302577017634	7.53481490076153e-06	0.247052635173591	7.43793013227092e-07	Zooplankton_small	0.893519779012909
+Keratella quadrata	heterotroph-rotifera	16	2020-06	nutHigh_noFishing	7.53133142530549	5.40668927960811e-06	0.271350111211302	7.1789288962128e-07	Zooplankton_small	0.893519779012909
+Nauplius de copepodes	heterotroph-copepoda	1	2020-06	nutHigh_Fishing	22.2563510013812	5.05977069844072e-05	0.241565179144496	2.27340532961882e-06	Zooplankton_small	0.913810503199737
+Nauplius de copepodes	heterotroph-copepoda	3	2020-06	nutHigh_noFishing	25.3024684421471	8.53277922237517e-05	0.315327343942758	3.37231098297188e-06	Zooplankton_small	0.913810503199737
+Nauplius de copepodes	heterotroph-copepoda	4	2020-06	nutLow_noFishing	68.0939285744427	0.000123040649428057	0.205784210479686	1.80692540442199e-06	Zooplankton_small	0.913810503199737
+Nauplius de copepodes	heterotroph-copepoda	5	2020-06	nutLow_noFishing	21.0446913823216	8.1887652018625e-05	0.295490199639207	3.89113104730126e-06	Zooplankton_small	0.913810503199737
+Nauplius de copepodes	heterotroph-copepoda	6	2020-06	nutHigh_noFishing	281.804877217107	0.00044226352229476	0.19977427336465	1.56939626688588e-06	Zooplankton_small	0.913810503199737
+Nauplius de copepodes	heterotroph-copepoda	7	2020-06	nutLow_Fishing	21.9372735507246	2.73742851148267e-05	0.205708268949954	1.24784354133754e-06	Zooplankton_small	0.913810503199737
+Nauplius de copepodes	heterotroph-copepoda	8	2020-06	nutHigh_Fishing	29.5754848672902	4.20792045150085e-05	0.185708857162183	1.422773107654e-06	Zooplankton_small	0.913810503199737
+Nauplius de copepodes	heterotroph-copepoda	9	2020-06	nutHigh_noFishing	82.9623944804809	0.000112137027767086	0.182524927962977	1.35166093588908e-06	Zooplankton_small	0.913810503199737
+Nauplius de copepodes	heterotroph-copepoda	10	2020-06	nutLow_noFishing	24.3379862177999	3.52270440223586e-05	0.231103054673006	1.44740997497134e-06	Zooplankton_small	0.913810503199737
+Nauplius de copepodes	heterotroph-copepoda	11	2020-06	nutHigh_Fishing	192.480008043601	0.000427252147026349	0.221752477963507	2.21972220060157e-06	Zooplankton_small	0.913810503199737
+Nauplius de copepodes	heterotroph-copepoda	12	2020-06	nutLow_Fishing	35.5388512541645	8.25067447560158e-05	0.233181179324785	2.32159290028677e-06	Zooplankton_small	0.913810503199737
+Nauplius de copepodes	heterotroph-copepoda	13	2020-06	nutLow_Fishing	102.303677218622	0.000119947584661528	0.195716736341282	1.1724660141512e-06	Zooplankton_small	0.913810503199737
+Nauplius de copepodes	heterotroph-copepoda	14	2020-06	nutHigh_Fishing	7.9991976268104	2.46416234127475e-05	0.267748761751568	3.08051189161245e-06	Zooplankton_small	0.913810503199737
+Nauplius de copepodes	heterotroph-copepoda	15	2020-06	nutLow_noFishing	124.420487606658	0.000256139348789609	0.218849815204761	2.05865893725932e-06	Zooplankton_small	0.913810503199737
+Trichocerca	heterotroph-rotifera	1	2020-06	nutHigh_Fishing	22.760942786627	2.80756881907985e-05	0.254342708393017	1.23350286734582e-06	Zooplankton_small	0.938693773410506
+Trichocerca	heterotroph-rotifera	2	2020-06	nutLow_Fishing	4.13120713872593	1.33375494138276e-05	0.37571	3.22848721111111e-06	Zooplankton_small	0.938693773410506
+Trichocerca	heterotroph-rotifera	3	2020-06	nutHigh_noFishing	5.05050505050505	8.1162829040404e-06	0.340605	1.607024015e-06	Zooplankton_small	0.938693773410506
+Trichocerca	heterotroph-rotifera	5	2020-06	nutLow_noFishing	61.9684605287615	0.000164974036819597	0.285312424051697	2.6622258389496e-06	Zooplankton_small	0.938693773410506
+Trichocerca	heterotroph-rotifera	6	2020-06	nutHigh_noFishing	124.706819846147	0.00011542138459703	0.243248982460431	9.2554188086447e-07	Zooplankton_small	0.938693773410506
+Trichocerca	heterotroph-rotifera	7	2020-06	nutLow_Fishing	2.00772377075718	6.42892752511577e-06	0.491083421052632	3.20209762854538e-06	Zooplankton_small	0.938693773410506
+Trichocerca	heterotroph-rotifera	8	2020-06	nutHigh_Fishing	36.6020635210403	3.93788772998708e-05	0.235350189697836	1.07586495163679e-06	Zooplankton_small	0.938693773410506
+Trichocerca	heterotroph-rotifera	9	2020-06	nutHigh_noFishing	13.0223792534087	7.61474015408795e-05	0.397396721221646	5.84742619294762e-06	Zooplankton_small	0.938693773410506
+Trichocerca	heterotroph-rotifera	10	2020-06	nutLow_noFishing	132.048946872553	0.000517212532502813	0.474561265063961	3.91682436515001e-06	Zooplankton_small	0.938693773410506
+Trichocerca	heterotroph-rotifera	11	2020-06	nutHigh_Fishing	53.2493638649008	0.000189729724520729	0.32343094202361	3.563042086326e-06	Zooplankton_small	0.938693773410506
+Trichocerca	heterotroph-rotifera	12	2020-06	nutLow_Fishing	10.6445690329812	2.04429176156788e-05	0.292690890162607	1.92050214079484e-06	Zooplankton_small	0.938693773410506
+Trichocerca	heterotroph-rotifera	13	2020-06	nutLow_Fishing	35.9212342747813	0.000134297823595418	0.408449711781526	3.7386750847173e-06	Zooplankton_small	0.938693773410506
+Trichocerca	heterotroph-rotifera	14	2020-06	nutHigh_Fishing	44.1211707596052	0.000146788021056746	0.3466408356552	3.3269294202668e-06	Zooplankton_small	0.938693773410506
+Trichocerca	heterotroph-rotifera	15	2020-06	nutLow_noFishing	183.995546156964	0.000177081429225868	0.251531584090363	9.62422367956682e-07	Zooplankton_small	0.938693773410506
+Trichocerca	heterotroph-rotifera	16	2020-06	nutHigh_noFishing	4.02576489533011	1.65847264492754e-06	0.18658	4.11964605e-07	Zooplankton_small	0.938693773410506
+Bosmines	heterotroph-cladocera	1	2020-06	nutHigh_Fishing	55.1234034868479	0.000348934039092517	0.398625643543003	6.33005251890461e-06	Zooplankton_large	1
+Bosmines	heterotroph-cladocera	2	2020-06	nutLow_Fishing	3.1957498900719	2.94965673549004e-05	0.431292966815255	9.22993612439326e-06	Zooplankton_large	1
+Bosmines	heterotroph-cladocera	3	2020-06	nutHigh_noFishing	17.7267108663895	0.000227304567003502	0.417239511885895	1.28227153202166e-05	Zooplankton_large	1
+Bosmines	heterotroph-cladocera	4	2020-06	nutLow_noFishing	58.0542524214254	0.000323618402152137	0.330928978356146	5.57441339185521e-06	Zooplankton_large	1
+Bosmines	heterotroph-cladocera	5	2020-06	nutLow_noFishing	30.3458628591745	0.000162121570995981	0.375570185487907	5.34246041209424e-06	Zooplankton_large	1
+Bosmines	heterotroph-cladocera	6	2020-06	nutHigh_noFishing	14.2121065484379	0.000148963034294558	0.371264630728719	1.04814183447654e-05	Zooplankton_large	1
+Bosmines	heterotroph-cladocera	7	2020-06	nutLow_Fishing	2.09384039333214	6.42010568636712e-06	0.260046376912378	3.06618675750646e-06	Zooplankton_large	1
+Bosmines	heterotroph-cladocera	8	2020-06	nutHigh_Fishing	9.72895750293739	4.49431279768681e-05	0.360629143570031	4.6195214608861e-06	Zooplankton_large	1
+Bosmines	heterotroph-cladocera	9	2020-06	nutHigh_noFishing	58.2114742245405	0.000249853265510728	0.304383889543407	4.2921652275454e-06	Zooplankton_large	1
+Bosmines	heterotroph-cladocera	10	2020-06	nutLow_noFishing	6.41101403264286	4.78044868147273e-05	0.527401633837604	7.45661865210744e-06	Zooplankton_large	1
+Bosmines	heterotroph-cladocera	11	2020-06	nutHigh_Fishing	73.6527345781669	0.000409966319652748	0.325791340959738	5.56620636016787e-06	Zooplankton_large	1
+Bosmines	heterotroph-cladocera	12	2020-06	nutLow_Fishing	40.8760184895384	0.000393687430817498	0.38079072321317	9.63125679469631e-06	Zooplankton_large	1
+Bosmines	heterotroph-cladocera	13	2020-06	nutLow_Fishing	36.3508578677342	0.000160818622850614	0.319741196917842	4.42406678367171e-06	Zooplankton_large	1
+Bosmines	heterotroph-cladocera	14	2020-06	nutHigh_Fishing	26.2659260356781	0.00016776745992086	0.348176658242806	6.38726613685636e-06	Zooplankton_large	1
+Bosmines	heterotroph-cladocera	15	2020-06	nutLow_noFishing	180.841118052497	0.00117216523727692	0.341276856597436	6.4817407119583e-06	Zooplankton_large	1
+Bosmines	heterotroph-cladocera	16	2020-06	nutHigh_noFishing	8.05152979066023	2.92261044082126e-05	0.3331775	3.6298821675e-06	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	1	2020-06	nutHigh_Fishing	2.27066303360581	0.000269824870917852	1.21213428571429	0.000118830873152222	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	2	2020-06	nutLow_Fishing	1.36836343732895	8.03562360563766e-05	1.0253	5.872433731e-05	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	3	2020-06	nutHigh_noFishing	6.86718857299821	0.000974240061933457	1.24868714285714	0.00014186883781875	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	4	2020-06	nutLow_noFishing	1.55630258079434	0.000175084980290539	1.08724	0.000112500603964286	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	5	2020-06	nutLow_noFishing	6.52980201640286	0.00111177032035209	1.255949	0.00017026095394	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	6	2020-06	nutHigh_noFishing	6.49215961286387	0.000790148649830433	1.22580622264145	0.000121708136729232	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	7	2020-06	nutLow_Fishing	3.89979333341853	0.000856648082455705	1.88458900256027	0.000219664994838271	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	8	2020-06	nutHigh_Fishing	4.7001316036849	0.000823811637443598	1.30961	0.0001752741639825	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	9	2020-06	nutHigh_noFishing	2.79642058165548	0.000297725960564877	1.07099285714286	0.000106466803498	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	10	2020-06	nutLow_noFishing	10.6483400101303	0.000898504891018557	0.978618918918919	8.43798085113514e-05	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	11	2020-06	nutHigh_Fishing	23.519863423692	0.0015989646383601	0.83484380638064	6.79835851746246e-05	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	12	2020-06	nutLow_Fishing	4.06295440937473	0.0013845706065606	1.46336473684211	0.000340779262343158	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	13	2020-06	nutLow_Fishing	10.586214008354	0.000420767078441697	0.913213562397947	3.97467005777187e-05	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	14	2020-06	nutHigh_Fishing	12.9363063317339	0.00265036949865933	1.409121	0.0002048783811	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	15	2020-06	nutLow_noFishing	9.3214019388516	0.000933875657298657	1.120545	0.000100186180515	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	16	2020-06	nutHigh_noFishing	17.109500805153	0.00278732884311594	1.38800647058824	0.000162911172854118	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	1	2020-06	nutHigh_Fishing	203.563796731669	0.00186938840328215	0.558198844963119	9.18330485723017e-06	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	2	2020-06	nutLow_Fishing	9.5872496702157	0.000223478820433813	0.55823612052171	2.33100031939384e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	3	2020-06	nutHigh_noFishing	148.222022449464	0.00326670489838156	0.546193098252634	2.20392681492073e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	4	2020-06	nutLow_noFishing	78.1240911254809	0.00119244445711644	0.475444482687134	1.52634666200617e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	5	2020-06	nutLow_noFishing	121.737781778674	0.00251224515556605	0.532482168251692	2.06365281086973e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	6	2020-06	nutHigh_noFishing	114.287069869557	0.00241623567044505	0.520887076025666	2.11418113457879e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	7	2020-06	nutLow_Fishing	49.9567935847626	0.000903097228015092	0.537792487141504	1.80775658966742e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	8	2020-06	nutHigh_Fishing	40.6321259742341	0.000683903791237081	0.515354755107753	1.68316024534567e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	9	2020-06	nutHigh_noFishing	124.743310552454	0.00204264440257418	0.526712007136258	1.63747810886841e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	10	2020-06	nutLow_noFishing	46.8366239748157	0.000853052592298971	0.545098687352051	1.82133663766557e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	11	2020-06	nutHigh_Fishing	106.740157057669	0.00135570895656136	0.416021182775044	1.27010208147708e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	12	2020-06	nutLow_Fishing	175.499379440006	0.00292769824632005	0.490800094251382	1.66821002767185e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	13	2020-06	nutLow_Fishing	191.542894967109	0.00229755810400966	0.48597149368848	1.19950056325722e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	14	2020-06	nutHigh_Fishing	123.577687907585	0.00219924212994946	0.53492512150672	1.77964337024506e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	15	2020-06	nutLow_noFishing	143.470650674641	0.00234679800254979	0.494463596711877	1.63573385324069e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	16	2020-06	nutHigh_noFishing	139.965957567025	0.00309466284948078	0.658105400728432	2.21101109389319e-05	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	1	2020-06	nutHigh_Fishing	1.79375881552362	2.76217690059666e-05	0.639945373287132	1.53988199343865e-05	Zooplankton_large	0.91618230515746
+Cyclopoides	heterotroph-copepoda	3	2020-06	nutHigh_noFishing	0.858398571624777	1.35422643438401e-05	1.04307	1.577619627e-05	Zooplankton_large	0.91618230515746
+Cyclopoides	heterotroph-copepoda	4	2020-06	nutLow_noFishing	14.3098287354648	0.000204110341576858	0.558619881738217	1.42636467109492e-05	Zooplankton_large	0.91618230515746
+Cyclopoides	heterotroph-copepoda	5	2020-06	nutLow_noFishing	2.61192080656115	5.82743733871389e-05	0.801406666666667	2.2310926595e-05	Zooplankton_large	0.91618230515746
+Cyclopoides	heterotroph-copepoda	6	2020-06	nutHigh_noFishing	14.2819134652982	0.000504121932895759	0.748292648478437	3.52979265783021e-05	Zooplankton_large	0.91618230515746
+Cyclopoides	heterotroph-copepoda	7	2020-06	nutLow_Fishing	7.05407464918334	0.00024795350441611	0.857270175159236	3.51503941689667e-05	Zooplankton_large	0.91618230515746
+Cyclopoides	heterotroph-copepoda	8	2020-06	nutHigh_Fishing	2.35006580184245	9.74315949426584e-05	0.863595	4.145909228e-05	Zooplankton_large	0.91618230515746
+Cyclopoides	heterotroph-copepoda	9	2020-06	nutHigh_noFishing	15.845227409182	0.000365996420873639	0.673639874565493	2.30982119361412e-05	Zooplankton_large	0.91618230515746
+Cyclopoides	heterotroph-copepoda	11	2020-06	nutHigh_Fishing	18.8433770263502	0.000308491934257437	0.564901323333734	1.63713719587549e-05	Zooplankton_large	0.91618230515746
+Cyclopoides	heterotroph-copepoda	12	2020-06	nutLow_Fishing	3.48334158345935	4.26950889507092e-05	0.548094316800248	1.22569343051072e-05	Zooplankton_large	0.91618230515746
+Cyclopoides	heterotroph-copepoda	13	2020-06	nutLow_Fishing	24.9382260952571	0.000418193560435412	0.581642145591973	1.67691783223887e-05	Zooplankton_large	0.91618230515746
+Cyclopoides	heterotroph-copepoda	14	2020-06	nutHigh_Fishing	1.68940438744231	9.27201831362816e-05	0.976151072972417	5.48833564216416e-05	Zooplankton_large	0.91618230515746
+Cyclopoides	heterotroph-copepoda	15	2020-06	nutLow_noFishing	14.4623162756283	0.000288378448110716	0.639294634523539	1.99399904285517e-05	Zooplankton_large	0.91618230515746
+Cyclopoides	heterotroph-copepoda	16	2020-06	nutHigh_noFishing	4.65054622186583	0.000161665445255356	0.835872313084112	3.47626789505374e-05	Zooplankton_large	0.91618230515746
+roach_size_2	zooplanktivore	1	2020-06	nutHigh_Fishing	0.0413333333333333	0.33470448738	84.632774596129	8.09768921080645	fish	0.825602080542792
+roach_size_2	zooplanktivore	2	2020-06	nutLow_Fishing	0.157333333333333	0.678692440689333	81.4241251955085	4.31372313997458	fish	0.825602080542792
+roach_size_2	zooplanktivore	3	2020-06	nutHigh_noFishing	0.00133333333333333	0.0306666666666667	114	23	fish	0.825602080542792
+roach_size_2	zooplanktivore	4	2020-06	nutLow_noFishing	0.00133333333333333	0.0253333333333333	109	19	fish	0.825602080542792
+roach_size_2	zooplanktivore	6	2020-06	nutHigh_noFishing	0.0226666666666667	0.422666666666667	107.764705882353	18.6470588235294	fish	0.825602080542792
+roach_size_2	zooplanktivore	7	2020-06	nutLow_Fishing	0.0373333333333333	0.513173333333333	99.9285714285714	13.7457142857143	fish	0.825602080542792
+roach_size_2	zooplanktivore	8	2020-06	nutHigh_Fishing	0.00133333333333333	0.016	95	12	fish	0.825602080542792
+roach_size_2	zooplanktivore	9	2020-06	nutHigh_noFishing	0.00266666666666667	0.04	100	15	fish	0.825602080542792
+roach_size_2	zooplanktivore	10	2020-06	nutLow_noFishing	0.0453333333333333	0.693333333333333	102.588235294118	15.2941176470588	fish	0.825602080542792
+roach_size_2	zooplanktivore	11	2020-06	nutHigh_Fishing	0.318666666666667	2.66	85.4100418410042	8.34728033472803	fish	0.825602080542792
+roach_size_2	zooplanktivore	12	2020-06	nutLow_Fishing	0.0493333333333333	0.695827547221333	101.393385269459	14.1046124436757	fish	0.825602080542792
+roach_size_2	zooplanktivore	14	2020-06	nutHigh_Fishing	0.0213333333333333	0.428	92.125	20.0625	fish	0.825602080542792
+roach_size_3	zooplanktivore	1	2020-06	nutHigh_Fishing	0.0946666666666667	6.684	166.788732394366	70.6056338028169	fish	1
+roach_size_3	zooplanktivore	2	2020-06	nutLow_Fishing	0.0373333333333333	2.06188	156.214285714286	55.2289285714286	fish	1
+roach_size_3	zooplanktivore	3	2020-06	nutHigh_noFishing	0.0773333333333333	4.86666666666667	156.086206896552	62.9310344827586	fish	1
+roach_size_3	zooplanktivore	4	2020-06	nutLow_noFishing	0.106666666666667	5.408	149.7	50.7	fish	1
+roach_size_3	zooplanktivore	5	2020-06	nutLow_noFishing	0.084	6.01066666666667	167.142857142857	71.5555555555556	fish	1
+roach_size_3	zooplanktivore	6	2020-06	nutHigh_noFishing	0.130666666666667	7.40933333333333	155.69387755102	56.7040816326531	fish	1
+roach_size_3	zooplanktivore	7	2020-06	nutLow_Fishing	0.0826666666666667	3.444	145.354838709677	41.6612903225806	fish	1
+roach_size_3	zooplanktivore	8	2020-06	nutHigh_Fishing	0.088	7.45333333333333	172.984848484848	84.6969696969697	fish	1
+roach_size_3	zooplanktivore	9	2020-06	nutHigh_noFishing	0.144	9.44	162.185185185185	65.5555555555556	fish	1
+roach_size_3	zooplanktivore	10	2020-06	nutLow_noFishing	0.0866666666666667	4.74533333333333	157.415384615385	54.7538461538462	fish	1
+roach_size_3	zooplanktivore	11	2020-06	nutHigh_Fishing	0.134666666666667	7.89466666666667	158.821782178218	58.6237623762376	fish	1
+roach_size_3	zooplanktivore	12	2020-06	nutLow_Fishing	0.114666666666667	5.76266666666667	151.093023255814	50.2558139534884	fish	1
+roach_size_3	zooplanktivore	13	2020-06	nutLow_Fishing	0.084	3.84666666666667	145.666666666667	45.7936507936508	fish	1
+roach_size_3	zooplanktivore	14	2020-06	nutHigh_Fishing	0.0893333333333333	6.83466666666667	167.597014925373	76.5074626865672	fish	1
+roach_size_3	zooplanktivore	15	2020-06	nutLow_noFishing	0.0786666666666667	4.45733333333333	155.271186440678	56.6610169491525	fish	1
+roach_size_3	zooplanktivore	16	2020-06	nutHigh_noFishing	0.108	7.62666666666667	164.864197530864	70.6172839506173	fish	1
+Closterium acutum var. variabile	autotroph	1	2020-07	nutHigh_Fishing	81740000	0.0766377892	0.0982	9.3758e-10	phytoplankton	0.907082897261469
+Closterium acutum var. variabile	autotroph	2	2020-07	nutLow_Fishing	77200000	0.03823	0.0982	4.9520725388601e-10	phytoplankton	0.907082897261469
+Closterium acutum var. variabile	autotroph	3	2020-07	nutHigh_noFishing	40870000	0.0383188946	0.0982	9.3758e-10	phytoplankton	0.907082897261469
+Closterium acutum var. variabile	autotroph	4	2020-07	nutLow_noFishing	81740000	0.0766377892	0.0982	9.3758e-10	phytoplankton	0.907082897261469
+Closterium acutum var. variabile	autotroph	5	2020-07	nutLow_noFishing	13620000	0.0127698396	0.0982	9.3758e-10	phytoplankton	0.907082897261469
+Closterium acutum var. variabile	autotroph	6	2020-07	nutHigh_noFishing	204360000	0.1012	0.0982	4.95204541006068e-10	phytoplankton	0.907082897261469
+Closterium acutum var. variabile	autotroph	7	2020-07	nutLow_Fishing	163490000	0.1532849542	0.0982	9.3758e-10	phytoplankton	0.907082897261469
+Closterium acutum var. variabile	autotroph	8	2020-07	nutHigh_Fishing	20440000	0.0191641352	0.0982	9.3758e-10	phytoplankton	0.907082897261469
+Closterium acutum var. variabile	autotroph	9	2020-07	nutHigh_noFishing	817450000	0.766424771	0.0982	9.3758e-10	phytoplankton	0.907082897261469
+Closterium acutum var. variabile	autotroph	10	2020-07	nutLow_noFishing	54500000	0.05109811	0.0982	9.3758e-10	phytoplankton	0.907082897261469
+Closterium acutum var. variabile	autotroph	12	2020-07	nutLow_Fishing	858320000	0.42504	0.0982	4.95199925435735e-10	phytoplankton	0.907082897261469
+Closterium acutum var. variabile	autotroph	13	2020-07	nutLow_Fishing	163490000	0.1532849542	0.0982	9.3758e-10	phytoplankton	0.907082897261469
+Closterium acutum var. variabile	autotroph	14	2020-07	nutHigh_Fishing	81740000	0.0766377892	0.0982	9.3758e-10	phytoplankton	0.907082897261469
+Closterium acutum var. variabile	autotroph	15	2020-07	nutLow_noFishing	245230000	0.12144	0.0982	4.95208579700689e-10	phytoplankton	0.907082897261469
+Closterium acutum var. variabile	autotroph	16	2020-07	nutHigh_noFishing	20440000	0.0191641352	0.0982	9.3758e-10	phytoplankton	0.907082897261469
+Oocystis 	autotroph	1	2020-07	nutHigh_Fishing	4577700000	1.37405	0.0091	3.00161653231972e-10	phytoplankton	0.902464411690602
+Oocystis 	autotroph	2	2020-07	nutLow_Fishing	158950000	0.03956	0.0091	2.48883296634162e-10	phytoplankton	0.902464411690602
+Oocystis 	autotroph	3	2020-07	nutHigh_noFishing	572210000	0.14677	0.0091	2.56496740707083e-10	phytoplankton	0.902464411690602
+Oocystis 	autotroph	4	2020-07	nutLow_noFishing	408720000	0.09993	0.0091	2.44495008807986e-10	phytoplankton	0.902464411690602
+Oocystis 	autotroph	5	2020-07	nutLow_noFishing	708450000	0.1628	0.0091	2.29797445126685e-10	phytoplankton	0.902464411690602
+Oocystis 	autotroph	6	2020-07	nutHigh_noFishing	449600000	0.10687	0.0091	2.37700177935943e-10	phytoplankton	0.902464411690602
+Oocystis 	autotroph	7	2020-07	nutLow_Fishing	735700000	0.19418	0.0091	2.63939105613701e-10	phytoplankton	0.902464411690602
+Oocystis 	autotroph	8	2020-07	nutHigh_Fishing	183930000	0.05465	0.0091	2.97123905833741e-10	phytoplankton	0.902464411690602
+Oocystis 	autotroph	10	2020-07	nutLow_noFishing	122620000	0.0229	0.0091	1.86755831022672e-10	phytoplankton	0.902464411690602
+Oocystis 	autotroph	11	2020-07	nutHigh_Fishing	204360000	0.03123	0.0091	1.52818555490311e-10	phytoplankton	0.902464411690602
+Oocystis 	autotroph	12	2020-07	nutLow_Fishing	1410100000	0.37162	0.0091	2.63541592794837e-10	phytoplankton	0.902464411690602
+Oocystis 	autotroph	13	2020-07	nutLow_Fishing	3351530000	0.73699	0.0091	2.19896584544969e-10	phytoplankton	0.902464411690602
+Oocystis 	autotroph	14	2020-07	nutHigh_Fishing	245230000	0.07183	0.0091	2.9290869795702e-10	phytoplankton	0.902464411690602
+Oocystis 	autotroph	15	2020-07	nutLow_noFishing	1042240000	0.24046	0.0091	2.30714614676082e-10	phytoplankton	0.902464411690602
+Oocystis 	autotroph	16	2020-07	nutHigh_noFishing	163490000	0.04684	0.0091	2.86500703406936e-10	phytoplankton	0.902464411690602
+Peridinium gatunense	autotroph	2	2020-07	nutLow_Fishing	3.2e+07	0.84948	0.0265	2.654625e-08	phytoplankton	0.904764933038743
+Peridinium gatunense	autotroph	3	2020-07	nutHigh_noFishing	4.44e+08	11.7866	0.0265	2.65463963963964e-08	phytoplankton	0.904764933038743
+Peridinium gatunense	autotroph	4	2020-07	nutLow_noFishing	1e+07	0.265464563667849	0.0265	2.65464563667849e-08	phytoplankton	0.904764933038743
+Peridinium gatunense	autotroph	5	2020-07	nutLow_noFishing	1.71e+08	4.53943	0.0265	2.65463742690058e-08	phytoplankton	0.904764933038743
+Peridinium gatunense	autotroph	6	2020-07	nutHigh_noFishing	3.77e+08	10.00799	0.0265	2.65463925729443e-08	phytoplankton	0.904764933038743
+Peridinium gatunense	autotroph	7	2020-07	nutLow_Fishing	7.6e+07	2.01753068387565	0.0265	2.65464563667849e-08	phytoplankton	0.904764933038743
+Peridinium gatunense	autotroph	8	2020-07	nutHigh_Fishing	1.31e+08	3.47758	0.0265	2.65464122137405e-08	phytoplankton	0.904764933038743
+Peridinium gatunense	autotroph	9	2020-07	nutHigh_noFishing	1e+08	2.65464563667849	0.0265	2.65464563667849e-08	phytoplankton	0.904764933038743
+Peridinium gatunense	autotroph	10	2020-07	nutLow_noFishing	2.4e+07	0.637114952802837	0.0265	2.65464563667849e-08	phytoplankton	0.904764933038743
+Peridinium gatunense	autotroph	11	2020-07	nutHigh_Fishing	3.02e+08	8.01701	0.0265	2.65463907284768e-08	phytoplankton	0.904764933038743
+Peridinium gatunense	autotroph	12	2020-07	nutLow_Fishing	2.3e+07	0.610568496436052	0.0265	2.65464563667849e-08	phytoplankton	0.904764933038743
+Peridinium gatunense	autotroph	13	2020-07	nutLow_Fishing	5.2e+07	1.38041573107281	0.0265	2.65464563667849e-08	phytoplankton	0.904764933038743
+Peridinium gatunense	autotroph	14	2020-07	nutHigh_Fishing	1.31e+08	3.47758	0.0265	2.65464122137405e-08	phytoplankton	0.904764933038743
+Peridinium gatunense	autotroph	15	2020-07	nutLow_noFishing	2e+07	0.530929127335698	0.0265	2.65464563667849e-08	phytoplankton	0.904764933038743
+Peridinium gatunense	autotroph	16	2020-07	nutHigh_noFishing	2.54e+08	6.74278	0.0265	2.65463779527559e-08	phytoplankton	0.904764933038743
+Siderocelis ornata	autotroph	1	2020-07	nutHigh_Fishing	81740000	0.015399816	0.0093	1.884e-10	phytoplankton	0.885197540554683
+Siderocelis ornata	autotroph	2	2020-07	nutLow_Fishing	22710000	0.00403	0.0093	1.7745486569793e-10	phytoplankton	0.885197540554683
+Siderocelis ornata	autotroph	4	2020-07	nutLow_noFishing	81740000	0.015399816	0.0093	1.884e-10	phytoplankton	0.885197540554683
+Siderocelis ornata	autotroph	5	2020-07	nutLow_noFishing	81740000	0.0145	0.0093	1.77391729875214e-10	phytoplankton	0.885197540554683
+Siderocelis ornata	autotroph	6	2020-07	nutHigh_noFishing	40870000	0.007699908	0.0093	1.884e-10	phytoplankton	0.885197540554683
+Siderocelis ornata	autotroph	7	2020-07	nutLow_Fishing	81740000	0.015399816	0.0093	1.884e-10	phytoplankton	0.885197540554683
+Siderocelis ornata	autotroph	8	2020-07	nutHigh_Fishing	20440000	0.003850896	0.0093	1.884e-10	phytoplankton	0.885197540554683
+Siderocelis ornata	autotroph	9	2020-07	nutHigh_noFishing	613090000	0.115506156	0.0093	1.884e-10	phytoplankton	0.885197540554683
+Siderocelis ornata	autotroph	10	2020-07	nutLow_noFishing	95370000	0.01692	0.0093	1.7741428122051e-10	phytoplankton	0.885197540554683
+Siderocelis ornata	autotroph	11	2020-07	nutHigh_Fishing	40870000	0.007699908	0.0093	1.884e-10	phytoplankton	0.885197540554683
+Siderocelis ornata	autotroph	12	2020-07	nutLow_Fishing	61310000	0.011550804	0.0093	1.884e-10	phytoplankton	0.885197540554683
+Siderocelis ornata	autotroph	13	2020-07	nutLow_Fishing	286110000	0.05075	0.0093	1.77379329628465e-10	phytoplankton	0.885197540554683
+Siderocelis ornata	autotroph	15	2020-07	nutLow_noFishing	102180000	0.01812	0.0093	1.77334116265414e-10	phytoplankton	0.885197540554683
+Siderocelis ornata	autotroph	16	2020-07	nutHigh_noFishing	102180000	0.01812	0.0093	1.77334116265414e-10	phytoplankton	0.885197540554683
+Sphaerocystis planctonica	autotroph	1	2020-07	nutHigh_Fishing	6784810000	1.62666	0.0053	2.39750265666983e-10	phytoplankton	1
+Sphaerocystis planctonica	autotroph	2	2020-07	nutLow_Fishing	840150000	0.10333	0.0053	1.22989942272213e-10	phytoplankton	1
+Sphaerocystis planctonica	autotroph	3	2020-07	nutHigh_noFishing	10463320000	2.16416	0.0053	2.06833012848694e-10	phytoplankton	1
+Sphaerocystis planctonica	autotroph	4	2020-07	nutLow_noFishing	5354280000	0.72822	0.0053	1.36007082184719e-10	phytoplankton	1
+Sphaerocystis planctonica	autotroph	5	2020-07	nutLow_noFishing	4087230000	0.75028	0.0053	1.83566865578888e-10	phytoplankton	1
+Sphaerocystis planctonica	autotroph	6	2020-07	nutHigh_noFishing	9359770000	1.10651	0.0053	1.18219785315237e-10	phytoplankton	1
+Sphaerocystis planctonica	autotroph	7	2020-07	nutLow_Fishing	8051850000	2.04279	0.0053	2.53704428174891e-10	phytoplankton	1
+Sphaerocystis planctonica	autotroph	8	2020-07	nutHigh_Fishing	3116520000	0.25692	0.0053	8.24381040391206e-11	phytoplankton	1
+Sphaerocystis planctonica	autotroph	9	2020-07	nutHigh_noFishing	7561380000	1.15064	0.0053	1.52173280538738e-10	phytoplankton	1
+Sphaerocystis planctonica	autotroph	10	2020-07	nutLow_noFishing	803820000	0.22277	0.0053	2.77139160508572e-10	phytoplankton	1
+Sphaerocystis planctonica	autotroph	11	2020-07	nutHigh_Fishing	11362510000	1.58884	0.0053	1.39831780126046e-10	phytoplankton	1
+Sphaerocystis planctonica	autotroph	12	2020-07	nutLow_Fishing	2901940000	0.54065	0.0053	1.8630640192423e-10	phytoplankton	1
+Sphaerocystis planctonica	autotroph	13	2020-07	nutLow_Fishing	1675770000	0.20176	0.0053	1.20398384026448e-10	phytoplankton	1
+Sphaerocystis planctonica	autotroph	14	2020-07	nutHigh_Fishing	13263080000	1.07971	0.0053	8.14071844548928e-11	phytoplankton	1
+Sphaerocystis planctonica	autotroph	15	2020-07	nutLow_noFishing	1941440000	0.39721	0.0053	2.04595557936377e-10	phytoplankton	1
+Sphaerocystis planctonica	autotroph	16	2020-07	nutHigh_noFishing	7438770000	0.60369	0.0053	8.11545457111861e-11	phytoplankton	1
+Tetraedron minimum	autotroph	1	2020-07	nutHigh_Fishing	81740000	0.10266544	0.0088	1.256e-09	phytoplankton	0.934375666220904
+Tetraedron minimum	autotroph	2	2020-07	nutLow_Fishing	22710000	0.00341	0.0088	1.50154117129018e-10	phytoplankton	0.934375666220904
+Tetraedron minimum	autotroph	3	2020-07	nutHigh_noFishing	20440000	0.02567264	0.0088	1.256e-09	phytoplankton	0.934375666220904
+Tetraedron minimum	autotroph	4	2020-07	nutLow_noFishing	245230000	0.03685	0.0088	1.50267096195408e-10	phytoplankton	0.934375666220904
+Tetraedron minimum	autotroph	5	2020-07	nutLow_noFishing	13620000	0.01710672	0.0088	1.256e-09	phytoplankton	0.934375666220904
+Tetraedron minimum	autotroph	6	2020-07	nutHigh_noFishing	40870000	0.05133272	0.0088	1.256e-09	phytoplankton	0.934375666220904
+Tetraedron minimum	autotroph	7	2020-07	nutLow_Fishing	40870000	0.05133272	0.0088	1.256e-09	phytoplankton	0.934375666220904
+Tetraedron minimum	autotroph	8	2020-07	nutHigh_Fishing	30650000	0.0384964	0.0088	1.256e-09	phytoplankton	0.934375666220904
+Tetraedron minimum	autotroph	9	2020-07	nutHigh_noFishing	1021810000	0.15355	0.0088	1.50272555563167e-10	phytoplankton	0.934375666220904
+Tetraedron minimum	autotroph	10	2020-07	nutLow_noFishing	54500000	0.068452	0.0088	1.256e-09	phytoplankton	0.934375666220904
+Tetraedron minimum	autotroph	11	2020-07	nutHigh_Fishing	163490000	0.20534344	0.0088	1.256e-09	phytoplankton	0.934375666220904
+Tetraedron minimum	autotroph	12	2020-07	nutLow_Fishing	449600000	0.06756	0.0088	1.50266903914591e-10	phytoplankton	0.934375666220904
+Tetraedron minimum	autotroph	13	2020-07	nutLow_Fishing	449600000	0.06756	0.0088	1.50266903914591e-10	phytoplankton	0.934375666220904
+Tetraedron minimum	autotroph	15	2020-07	nutLow_noFishing	143050000	0.0215	0.0088	1.50297098916463e-10	phytoplankton	0.934375666220904
+Tetraedron minimum	autotroph	16	2020-07	nutHigh_noFishing	163490000	0.02457	0.0088	1.50284421065509e-10	phytoplankton	0.934375666220904
+Hexarthra	heterotroph-rotifera	1	2020-07	nutHigh_Fishing	43.612026273593	0.00011501932770192	0.286753450311673	2.63733051476135e-06	Zooplankton_small	0.943075776274701
+Hexarthra	heterotroph-rotifera	3	2020-07	nutHigh_noFishing	7.29937763601626	1.35094948587864e-05	0.242155662954542	1.85077352240669e-06	Zooplankton_small	0.943075776274701
+Hexarthra	heterotroph-rotifera	4	2020-07	nutLow_noFishing	43.6420636603525	9.71834070004356e-05	0.259290096081621	2.22682886301556e-06	Zooplankton_small	0.943075776274701
+Hexarthra	heterotroph-rotifera	5	2020-07	nutLow_noFishing	4.3460984453385	1.56845272872895e-05	0.324165714285714	3.60887529e-06	Zooplankton_small	0.943075776274701
+Hexarthra	heterotroph-rotifera	6	2020-07	nutHigh_noFishing	27.8070483549936	9.8928927130898e-05	0.334357368421053	3.55769249105263e-06	Zooplankton_small	0.943075776274701
+Hexarthra	heterotroph-rotifera	7	2020-07	nutLow_Fishing	4.42147206850815	1.87595549198995e-05	0.328049135848875	4.24283013196309e-06	Zooplankton_small	0.943075776274701
+Hexarthra	heterotroph-rotifera	8	2020-07	nutHigh_Fishing	2.38047441207733	3.64868151924317e-06	0.297635824268845	1.53275393372498e-06	Zooplankton_small	0.943075776274701
+Hexarthra	heterotroph-rotifera	9	2020-07	nutHigh_noFishing	3.12559961080714	7.3534276294483e-06	0.284160872767702	2.35264542650406e-06	Zooplankton_small	0.943075776274701
+Hexarthra	heterotroph-rotifera	10	2020-07	nutLow_noFishing	23.5301555763159	3.52406091344124e-05	0.259317624273117	1.49767854360825e-06	Zooplankton_small	0.943075776274701
+Hexarthra	heterotroph-rotifera	11	2020-07	nutHigh_Fishing	35.0353581887673	0.000111634415056229	0.351936766028391	3.18633577127293e-06	Zooplankton_small	0.943075776274701
+Hexarthra	heterotroph-rotifera	12	2020-07	nutLow_Fishing	6.90383365821962	3.15670046743015e-05	0.388121470588235	4.57238778294118e-06	Zooplankton_small	0.943075776274701
+Hexarthra	heterotroph-rotifera	13	2020-07	nutLow_Fishing	52.922657224398	0.000229777231416354	0.395413945195905	4.3417553741127e-06	Zooplankton_small	0.943075776274701
+Hexarthra	heterotroph-rotifera	14	2020-07	nutHigh_Fishing	8.55067348017493	2.87309373355454e-05	0.334765965465715	3.36007887591068e-06	Zooplankton_small	0.943075776274701
+Hexarthra	heterotroph-rotifera	15	2020-07	nutLow_noFishing	4.79257725634537	1.76141687322675e-05	0.839075	3.675301991e-06	Zooplankton_small	0.943075776274701
+Hexarthra	heterotroph-rotifera	16	2020-07	nutHigh_noFishing	43.4911802004362	8.11664796361672e-05	0.307317547427712	1.8662744782298e-06	Zooplankton_small	0.943075776274701
+Keratella cochlearis	heterotroph-rotifera	1	2020-07	nutHigh_Fishing	155.11254734393	5.50819373053941e-05	0.164929613062265	3.55109488230256e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	2	2020-07	nutLow_Fishing	0.700221269921295	1.20515044253984e-07	0.13327	1.72109945e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	3	2020-07	nutHigh_noFishing	8.99382487442944	5.34590065350219e-06	0.184374161938466	5.94396792036861e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	4	2020-07	nutLow_noFishing	3947.99947662726	0.000935902735639543	0.171620634946787	2.29118411946194e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	5	2020-07	nutLow_noFishing	50.1700241313948	1.4530758320584e-05	0.170960602254063	2.96306329323916e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	6	2020-07	nutHigh_noFishing	3238.19985544667	0.00119560357343823	0.185241628634691	3.69094830315992e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	7	2020-07	nutLow_Fishing	48.7203539918214	1.08512872846289e-05	0.192588859167877	2.22725953232e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	8	2020-07	nutHigh_Fishing	125.775116188162	5.25742885231e-05	0.197205278440412	4.18002305356235e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	9	2020-07	nutHigh_noFishing	1748.38567245357	0.000428814917135523	0.17396441011658	2.43489921734703e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	10	2020-07	nutLow_noFishing	1840.62116676284	0.00046943284869947	0.168073354423915	2.5493103743459e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	11	2020-07	nutHigh_Fishing	4663.12749776291	0.00131705087042015	0.176658614347461	2.84072776489219e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	12	2020-07	nutLow_Fishing	918.301281283494	0.000234190534743836	0.194110044657889	3.09590686266568e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	13	2020-07	nutLow_Fishing	1537.651152042	0.000443035407825707	0.179763564742636	2.77400232472112e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	14	2020-07	nutHigh_Fishing	65.8247306888981	2.11958062923652e-05	0.161380780322699	3.17085716469453e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	15	2020-07	nutLow_noFishing	1406.06958588925	0.000368985083619217	0.186861866674602	2.5852810976435e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	16	2020-07	nutHigh_noFishing	844.08125804578	0.000195225369844884	0.147227243808738	2.31287412182176e-07	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	1	2020-07	nutHigh_Fishing	502.396185853783	0.000824286781065219	0.195529324105048	1.6407106667508e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	2	2020-07	nutLow_Fishing	1.37301846462611	1.19997571153469e-06	0.221590759168447	8.73969099797547e-07	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	3	2020-07	nutHigh_noFishing	12.5192646541393	2.5808571101621e-05	0.217693670013704	2.06150854819478e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	4	2020-07	nutLow_noFishing	218.135464769265	0.000395796856868432	0.200884419358572	1.81445441385284e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	5	2020-07	nutLow_noFishing	28.4861926199214	5.51117045696976e-05	0.230833434374234	1.93468131403268e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	6	2020-07	nutHigh_noFishing	924.812484614781	0.0014851725436801	0.21250781657745	1.60591748963978e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	7	2020-07	nutLow_Fishing	25.4987423650401	4.48299856897103e-05	0.248735708279623	1.75812536351495e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	8	2020-07	nutHigh_Fishing	19.9466589780398	2.88110440704194e-05	0.212747193493079	1.44440450413971e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	9	2020-07	nutHigh_noFishing	461.844445133849	0.000712595864678346	0.190237056103202	1.54293479587445e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	10	2020-07	nutLow_noFishing	117.303166648701	0.000322431214308564	0.236109659412888	2.74870000120439e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	11	2020-07	nutHigh_Fishing	404.570510808674	0.000687290844907794	0.206712683612884	1.69881597038303e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	12	2020-07	nutLow_Fishing	638.543591996687	0.00122859237026174	0.229769216874517	1.92405402804217e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	13	2020-07	nutLow_Fishing	332.520294224082	0.000582375031313297	0.220402057743187	1.75139695660452e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	14	2020-07	nutHigh_Fishing	11.1959600837748	2.17470135244786e-05	0.212624984303635	1.94239827239062e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	15	2020-07	nutLow_noFishing	249.960807469452	0.000488652464211306	0.23323825685954	1.95491632931705e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	16	2020-07	nutHigh_noFishing	20.6428768050675	4.44727187511736e-05	0.222057548587355	2.15438570753163e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	1	2020-07	nutHigh_Fishing	13.4141648474105	3.2065738408815e-05	0.330235274189894	2.3904386723714e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	2	2020-07	nutLow_Fishing	3.74152068370121	2.27307448121765e-05	0.363240356714662	6.075269050682e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	3	2020-07	nutHigh_noFishing	5.72071673093638	2.84595347431295e-06	0.19946765509826	4.97481977900191e-07	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	4	2020-07	nutLow_noFishing	51.7832179992909	0.000112578109273625	0.301407176298934	2.17402690723405e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	5	2020-07	nutLow_noFishing	22.2735187306845	8.37990361988054e-05	0.329810936139214	3.78218053846843e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	6	2020-07	nutHigh_noFishing	314.658370336907	0.000695365108603342	0.25044937367414	2.20990500859332e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	7	2020-07	nutLow_Fishing	9.86772742861501	2.34389085390878e-05	0.301825753877251	2.37530968590785e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	8	2020-07	nutHigh_Fishing	10.5026316570416	9.77184113879567e-06	0.209661032169767	9.30418342553607e-07	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	9	2020-07	nutHigh_noFishing	14.3282814947284	2.3283695461951e-05	0.282565586122784	1.62501661280995e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	10	2020-07	nutLow_noFishing	53.2545190953545	0.000278145643682865	0.411515150302596	5.22294912070906e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	11	2020-07	nutHigh_Fishing	57.4939501312607	9.52635717967383e-05	0.274281400512979	1.65693210466924e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	12	2020-07	nutLow_Fishing	55.9292589562565	0.000142481056133975	0.321809932844244	2.54752268835553e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	13	2020-07	nutLow_Fishing	35.2883660082207	0.000191728273093935	0.510284812018447	5.43318647990872e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	14	2020-07	nutHigh_Fishing	27.5316637557749	9.40587215085256e-05	0.353032181715052	3.41638349003867e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	15	2020-07	nutLow_noFishing	128.00602633719	0.000155501354385247	0.251489372194019	1.21479713756311e-06	Zooplankton_small	1
+Trichocerca	heterotroph-rotifera	16	2020-07	nutHigh_noFishing	7.22366048730045	1.47919212116977e-05	0.334851531574961	2.04770437892294e-06	Zooplankton_small	1
+Calanoides	heterotroph-copepoda	1	2020-07	nutHigh_Fishing	50.2226490150541	0.00272933864370175	0.820304120928785	4.5181448843777e-05	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	2	2020-07	nutLow_Fishing	1.05033190488194	3.71988815645744e-05	0.80022	3.541631116e-05	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	3	2020-07	nutHigh_noFishing	24.0027930522824	0.00569642126972593	1.34597744186047	0.000237323267226364	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	4	2020-07	nutLow_noFishing	43.5307475171767	0.00228612547365028	0.809873370360825	5.25174871565944e-05	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	5	2020-07	nutLow_noFishing	1.86261361943078	0.000268235927240103	1.665	0.000144010504616667	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	6	2020-07	nutHigh_noFishing	5.52242102937928	0.0015522718768224	1.6561175	0.000281085391455	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	7	2020-07	nutLow_Fishing	38.5962486750541	0.00413459032219803	1.11373266666667	0.000109318399548065	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	8	2020-07	nutHigh_Fishing	3.17581300813008	0.000455631220507283	1.27407333333333	0.000143469158713333	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	9	2020-07	nutHigh_noFishing	7.67553959043321	0.00185171384684996	1.5718895	0.000241248686823	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	10	2020-07	nutLow_noFishing	20.3164966372695	0.00203615722789952	0.989590062281634	0.000100221867197531	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	11	2020-07	nutHigh_Fishing	101.581356020276	0.00653712563103639	0.940893958253109	6.19575222780561e-05	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	12	2020-07	nutLow_Fishing	9.1374269005848	0.00142501321389701	1.46598333333333	0.000155953446128889	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	13	2020-07	nutLow_Fishing	17.7953643913341	0.00162693687807437	0.993702969702694	9.14247577232329e-05	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	14	2020-07	nutHigh_Fishing	7.58955676988464	0.00112929404987029	1.26308818181818	0.000148795784010909	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	15	2020-07	nutLow_noFishing	52.6737041381335	0.00165045960319377	0.703080646915354	3.13336536740523e-05	Zooplankton_large	1
+Calanoides	heterotroph-copepoda	16	2020-07	nutHigh_noFishing	6.57919714722072	0.000521696505925446	0.853027163812332	7.92948583621376e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	1	2020-07	nutHigh_Fishing	209.34266817775	0.00235431337214066	0.431522937631094	1.12462184256754e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	2	2020-07	nutLow_Fishing	7.86057607757955	6.63884632244679e-05	0.446472510842396	8.44575035840253e-06	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	3	2020-07	nutHigh_noFishing	145.117364853173	0.00222762815404808	0.517763535832937	1.53505278730905e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	4	2020-07	nutLow_noFishing	293.538040039312	0.00251616291914499	0.415368427788709	8.57184615257365e-06	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	5	2020-07	nutLow_noFishing	98.4721830480981	0.00259138274888208	0.589762236567402	2.63158860570435e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	6	2020-07	nutHigh_noFishing	366.541239624657	0.00505301044170859	0.530094466150287	1.39983578822075e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	7	2020-07	nutLow_Fishing	24.4889167785742	0.00019392921253631	0.423395436524517	7.91906045864726e-06	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	8	2020-07	nutHigh_Fishing	67.5941084444156	0.00102312385051394	0.489401713800132	1.51362873785854e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	9	2020-07	nutHigh_noFishing	316.500679539368	0.00499657458366114	0.492439779405971	1.5786931613964e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	10	2020-07	nutLow_noFishing	37.4007064532164	0.000406389553886797	0.405401899640591	1.08658256066671e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	11	2020-07	nutHigh_Fishing	208.350783634875	0.00166792335277841	0.391055178945921	8.00536155266579e-06	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	12	2020-07	nutLow_Fishing	511.2897985705	0.005345262442154	0.485893484537702	1.04544672260207e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	13	2020-07	nutLow_Fishing	189.528362280116	0.00175787775371837	0.462552925108995	9.27501157383662e-06	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	14	2020-07	nutHigh_Fishing	141.260022019652	0.00144134283193039	0.438357373198528	1.02034730798065e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	15	2020-07	nutLow_noFishing	284.419415164166	0.00267229879605151	0.454406938525494	9.39562720958788e-06	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	16	2020-07	nutHigh_noFishing	53.8797220383599	0.0010454852615007	0.512524822532371	1.94040581864243e-05	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	1	2020-07	nutHigh_Fishing	149.732667843193	0.00218345042057226	0.562371638960111	1.4613645001614e-05	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	2	2020-07	nutLow_Fishing	1.75055317480324	2.75429360277848e-05	0.730326666666667	1.573384712e-05	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	3	2020-07	nutHigh_noFishing	1.41570589106743	6.21121731812979e-05	1.14511374294027	4.38736418158617e-05	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	4	2020-07	nutLow_noFishing	59.8421561631909	0.000592572406283167	0.514383915305477	9.90225694186567e-06	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	5	2020-07	nutLow_noFishing	0.620871206476928	1.25370449262405e-05	0.77297	2.019266604e-05	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	6	2020-07	nutHigh_noFishing	151.982962312764	0.00416793633241733	0.691411008243693	2.7423707690604e-05	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	7	2020-07	nutLow_Fishing	2.81797198664391	7.87010192939652e-05	0.962217975259728	2.79282475720048e-05	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	8	2020-07	nutHigh_Fishing	6.35162601626016	0.000233765165322239	0.964885	3.68039876283333e-05	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	9	2020-07	nutHigh_noFishing	225.666945314382	0.00205607291806001	0.486356984947564	9.1110947382907e-06	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	10	2020-07	nutLow_noFishing	27.4264303263533	0.000263772222463939	0.534326219702179	9.61744635832129e-06	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	11	2020-07	nutHigh_Fishing	71.4645592131388	0.000747229471070182	0.51132680989891	1.04559445870451e-05	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	12	2020-07	nutLow_Fishing	26.600064977258	0.000659661503460039	0.685959007633588	2.47992440629008e-05	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	13	2020-07	nutLow_Fishing	87.1985741029384	0.00110741678668445	0.581774583860022	1.26999414620832e-05	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	14	2020-07	nutHigh_Fishing	4.31579734015138	9.9109937073886e-05	0.658721233552632	2.29644557569539e-05	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	15	2020-07	nutLow_noFishing	99.0620479852516	0.00101990293631752	0.487919891061702	1.02955971238286e-05	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	16	2020-07	nutHigh_noFishing	5.76136794529785	0.000102097946327504	0.659788501999662	1.77211293041665e-05	Zooplankton_large	1
+roach_size_2	zooplanktivore	1	2020-07	nutHigh_Fishing	0.0413333333333333	0.33470448738	84.632774596129	8.09768921080645	fish	0.797828380585677
+roach_size_2	zooplanktivore	2	2020-07	nutLow_Fishing	0.157333333333333	0.678692440689333	81.4241251955085	4.31372313997458	fish	0.797828380585677
+roach_size_2	zooplanktivore	3	2020-07	nutHigh_noFishing	0.00133333333333333	0.0306666666666667	114	23	fish	0.797828380585677
+roach_size_2	zooplanktivore	4	2020-07	nutLow_noFishing	0.00133333333333333	0.0253333333333333	109	19	fish	0.797828380585677
+roach_size_2	zooplanktivore	6	2020-07	nutHigh_noFishing	0.0226666666666667	0.422666666666667	107.764705882353	18.6470588235294	fish	0.797828380585677
+roach_size_2	zooplanktivore	7	2020-07	nutLow_Fishing	0.0373333333333333	0.513173333333333	99.9285714285714	13.7457142857143	fish	0.797828380585677
+roach_size_2	zooplanktivore	8	2020-07	nutHigh_Fishing	0.00133333333333333	0.016	95	12	fish	0.797828380585677
+roach_size_2	zooplanktivore	9	2020-07	nutHigh_noFishing	0.00266666666666667	0.04	100	15	fish	0.797828380585677
+roach_size_2	zooplanktivore	10	2020-07	nutLow_noFishing	0.0453333333333333	0.693333333333333	102.588235294118	15.2941176470588	fish	0.797828380585677
+roach_size_2	zooplanktivore	11	2020-07	nutHigh_Fishing	0.318666666666667	2.66	85.4100418410042	8.34728033472803	fish	0.797828380585677
+roach_size_2	zooplanktivore	12	2020-07	nutLow_Fishing	0.0493333333333333	0.695827547221333	101.393385269459	14.1046124436757	fish	0.797828380585677
+roach_size_2	zooplanktivore	14	2020-07	nutHigh_Fishing	0.0213333333333333	0.428	92.125	20.0625	fish	0.797828380585677
+roach_size_3	zooplanktivore	1	2020-07	nutHigh_Fishing	0.0946666666666667	6.684	166.788732394366	70.6056338028169	fish	1
+roach_size_3	zooplanktivore	2	2020-07	nutLow_Fishing	0.0373333333333333	2.06188	156.214285714286	55.2289285714286	fish	1
+roach_size_3	zooplanktivore	3	2020-07	nutHigh_noFishing	0.0773333333333333	4.86666666666667	156.086206896552	62.9310344827586	fish	1
+roach_size_3	zooplanktivore	4	2020-07	nutLow_noFishing	0.106666666666667	5.408	149.7	50.7	fish	1
+roach_size_3	zooplanktivore	5	2020-07	nutLow_noFishing	0.084	6.01066666666667	167.142857142857	71.5555555555556	fish	1
+roach_size_3	zooplanktivore	6	2020-07	nutHigh_noFishing	0.130666666666667	7.40933333333333	155.69387755102	56.7040816326531	fish	1
+roach_size_3	zooplanktivore	7	2020-07	nutLow_Fishing	0.0826666666666667	3.444	145.354838709677	41.6612903225806	fish	1
+roach_size_3	zooplanktivore	8	2020-07	nutHigh_Fishing	0.088	7.45333333333333	172.984848484848	84.6969696969697	fish	1
+roach_size_3	zooplanktivore	9	2020-07	nutHigh_noFishing	0.144	9.44	162.185185185185	65.5555555555556	fish	1
+roach_size_3	zooplanktivore	10	2020-07	nutLow_noFishing	0.0866666666666667	4.74533333333333	157.415384615385	54.7538461538462	fish	1
+roach_size_3	zooplanktivore	11	2020-07	nutHigh_Fishing	0.134666666666667	7.89466666666667	158.821782178218	58.6237623762376	fish	1
+roach_size_3	zooplanktivore	12	2020-07	nutLow_Fishing	0.114666666666667	5.76266666666667	151.093023255814	50.2558139534884	fish	1
+roach_size_3	zooplanktivore	13	2020-07	nutLow_Fishing	0.084	3.84666666666667	145.666666666667	45.7936507936508	fish	1
+roach_size_3	zooplanktivore	14	2020-07	nutHigh_Fishing	0.0893333333333333	6.83466666666667	167.597014925373	76.5074626865672	fish	1
+roach_size_3	zooplanktivore	15	2020-07	nutLow_noFishing	0.0786666666666667	4.45733333333333	155.271186440678	56.6610169491525	fish	1
+roach_size_3	zooplanktivore	16	2020-07	nutHigh_noFishing	0.108	7.62666666666667	164.864197530864	70.6172839506173	fish	1
+Botryococcus braunii	autotroph	1	2021-06	nutHigh_Fishing	2e+06	0.00019076	0.0063	9.538e-11	phytoplankton	0.871188935990523
+Botryococcus braunii	autotroph	2	2021-06	nutLow_Fishing	2500000	0.00023845	0.0063	9.538e-11	phytoplankton	0.871188935990523
+Botryococcus braunii	autotroph	3	2021-06	nutHigh_noFishing	3500000	0.00033383	0.0063	9.538e-11	phytoplankton	0.871188935990523
+Botryococcus braunii	autotroph	5	2021-06	nutLow_noFishing	3e+06	0.00028614	0.0063	9.538e-11	phytoplankton	0.871188935990523
+Botryococcus braunii	autotroph	6	2021-06	nutHigh_noFishing	12500000	0.00119225	0.0063	9.538e-11	phytoplankton	0.871188935990523
+Botryococcus braunii	autotroph	7	2021-06	nutLow_Fishing	4e+06	0.00038152	0.0063	9.538e-11	phytoplankton	0.871188935990523
+Botryococcus braunii	autotroph	8	2021-06	nutHigh_Fishing	3e+06	0.00028614	0.0063	9.538e-11	phytoplankton	0.871188935990523
+Botryococcus braunii	autotroph	9	2021-06	nutHigh_noFishing	1.1e+07	0.00104918	0.0063	9.538e-11	phytoplankton	0.871188935990523
+Botryococcus braunii	autotroph	10	2021-06	nutLow_noFishing	9500000	0.00090611	0.0063	9.538e-11	phytoplankton	0.871188935990523
+Botryococcus braunii	autotroph	11	2021-06	nutHigh_Fishing	250000	2.3845e-05	0.0063	9.538e-11	phytoplankton	0.871188935990523
+Botryococcus braunii	autotroph	13	2021-06	nutLow_Fishing	9e+06	0.00085842	0.0063	9.538e-11	phytoplankton	0.871188935990523
+Botryococcus braunii	autotroph	14	2021-06	nutHigh_Fishing	2e+06	0.00019076	0.0063	9.538e-11	phytoplankton	0.871188935990523
+Botryococcus braunii	autotroph	15	2021-06	nutLow_noFishing	9e+06	0.00085842	0.0063	9.538e-11	phytoplankton	0.871188935990523
+Botryococcus braunii	autotroph	16	2021-06	nutHigh_noFishing	1e+07	0.0009538	0.0063	9.538e-11	phytoplankton	0.871188935990523
+Ceratium hirundinella	autotroph	1	2021-06	nutHigh_Fishing	2.28e+08	14.82906	0.1305	6.50397368421053e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	2	2021-06	nutLow_Fishing	14500000	0.569125	0.1305	3.925e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	3	2021-06	nutHigh_noFishing	420500000	27.34921	0.1305	6.50397384066587e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	4	2021-06	nutLow_noFishing	187500000	12.19495	0.1305	6.50397333333333e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	5	2021-06	nutLow_noFishing	1e+06	0.03925	0.1305	3.925e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	6	2021-06	nutHigh_noFishing	3.67e+08	23.86959	0.1305	6.50397547683924e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	7	2021-06	nutLow_Fishing	1.5e+07	0.58875	0.1305	3.925e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	8	2021-06	nutHigh_Fishing	3.86e+08	25.10534	0.1305	6.50397409326425e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	9	2021-06	nutHigh_noFishing	2.41e+08	15.67458	0.1305	6.50397510373444e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	10	2021-06	nutLow_noFishing	1.4e+07	0.5495	0.1305	3.925e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	11	2021-06	nutHigh_Fishing	256500000	16.68269	0.1305	6.50397270955166e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	12	2021-06	nutLow_Fishing	8e+06	0.314	0.1305	3.925e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	13	2021-06	nutLow_Fishing	1.2e+07	0.471	0.1305	3.925e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	14	2021-06	nutHigh_Fishing	3.3e+07	1.29525	0.1305	3.925e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	15	2021-06	nutLow_noFishing	3e+06	0.11775	0.1305	3.925e-08	phytoplankton	1
+Ceratium hirundinella	autotroph	16	2021-06	nutHigh_noFishing	6e+06	0.2355	0.1305	3.925e-08	phytoplankton	1
+Elakatothrix gelatinosa	autotroph	2	2021-06	nutLow_Fishing	112400000	0.01767	0.0167	1.5720640569395e-10	phytoplankton	0.834169264744662
+Elakatothrix gelatinosa	autotroph	3	2021-06	nutHigh_noFishing	102180000	0.01683	0.0167	1.64709336465062e-10	phytoplankton	0.834169264744662
+Elakatothrix gelatinosa	autotroph	4	2021-06	nutLow_noFishing	429160000	0.07571	0.0167	1.7641439090316e-10	phytoplankton	0.834169264744662
+Elakatothrix gelatinosa	autotroph	5	2021-06	nutLow_noFishing	367850000	0.11778	0.0167	3.20184857958407e-10	phytoplankton	0.834169264744662
+Elakatothrix gelatinosa	autotroph	6	2021-06	nutHigh_noFishing	408720000	0.05216	0.0167	1.27617929144647e-10	phytoplankton	0.834169264744662
+Elakatothrix gelatinosa	autotroph	7	2021-06	nutLow_Fishing	163490000	0.041068688	0.0167	2.512e-10	phytoplankton	0.834169264744662
+Elakatothrix gelatinosa	autotroph	8	2021-06	nutHigh_Fishing	40870000	0.010266544	0.0167	2.512e-10	phytoplankton	0.834169264744662
+Elakatothrix gelatinosa	autotroph	9	2021-06	nutHigh_noFishing	40870000	0.010266544	0.0167	2.512e-10	phytoplankton	0.834169264744662
+Elakatothrix gelatinosa	autotroph	11	2021-06	nutHigh_Fishing	51090000	0.00505	0.0167	9.8845175181053e-11	phytoplankton	0.834169264744662
+Elakatothrix gelatinosa	autotroph	12	2021-06	nutLow_Fishing	81740000	0.020533088	0.0167	2.512e-10	phytoplankton	0.834169264744662
+Elakatothrix gelatinosa	autotroph	14	2021-06	nutHigh_Fishing	143050000	0.03029	0.0167	2.11744145403705e-10	phytoplankton	0.834169264744662
+Elakatothrix gelatinosa	autotroph	15	2021-06	nutLow_noFishing	326980000	0.04711	0.0167	1.44076090280751e-10	phytoplankton	0.834169264744662
+Elakatothrix gelatinosa	autotroph	16	2021-06	nutHigh_noFishing	40870000	0.010266544	0.0167	2.512e-10	phytoplankton	0.834169264744662
+Nephrodiella lunaris	autotroph	1	2021-06	nutHigh_Fishing	449600000	0.0237	0.0123	5.27135231316726e-11	phytoplankton	0.940697313415567
+Nephrodiella lunaris	autotroph	2	2021-06	nutLow_Fishing	143050000	0.00754	0.0123	5.27088430618665e-11	phytoplankton	0.940697313415567
+Nephrodiella lunaris	autotroph	3	2021-06	nutHigh_noFishing	163490000	0.00862	0.0123	5.27249373050339e-11	phytoplankton	0.940697313415567
+Nephrodiella lunaris	autotroph	4	2021-06	nutLow_noFishing	51090000	0.00269	0.0123	5.26521824231748e-11	phytoplankton	0.940697313415567
+Nephrodiella lunaris	autotroph	6	2021-06	nutHigh_noFishing	20440000	0.0020538112	0.0123	1.0048e-10	phytoplankton	0.940697313415567
+Nephrodiella lunaris	autotroph	7	2021-06	nutLow_Fishing	286110000	0.01508	0.0123	5.27070008038866e-11	phytoplankton	0.940697313415567
+Nephrodiella lunaris	autotroph	8	2021-06	nutHigh_Fishing	40870000	0.0041066176	0.0123	1.0048e-10	phytoplankton	0.940697313415567
+Nephrodiella lunaris	autotroph	9	2021-06	nutHigh_noFishing	653960000	0.03447	0.0123	5.27096458498991e-11	phytoplankton	0.940697313415567
+Nephrodiella lunaris	autotroph	10	2021-06	nutLow_noFishing	163490000	0.00862	0.0123	5.27249373050339e-11	phytoplankton	0.940697313415567
+Nephrodiella lunaris	autotroph	11	2021-06	nutHigh_Fishing	255450000	0.01347	0.0123	5.2730475631239e-11	phytoplankton	0.940697313415567
+Nephrodiella lunaris	autotroph	12	2021-06	nutLow_Fishing	286110000	0.01508	0.0123	5.27070008038866e-11	phytoplankton	0.940697313415567
+Nephrodiella lunaris	autotroph	13	2021-06	nutLow_Fishing	1634890000	0.08618	0.0123	5.27130265644783e-11	phytoplankton	0.940697313415567
+Nephrodiella lunaris	autotroph	14	2021-06	nutHigh_Fishing	122620000	0.00646	0.0123	5.26830859566139e-11	phytoplankton	0.940697313415567
+Nephrodiella lunaris	autotroph	15	2021-06	nutLow_noFishing	163490000	0.0164274752	0.0123	1.0048e-10	phytoplankton	0.940697313415567
+Nephrodiella lunaris	autotroph	16	2021-06	nutHigh_noFishing	367850000	0.01939	0.0123	5.27117031398668e-11	phytoplankton	0.940697313415567
+Peridinium gatunense	autotroph	1	2021-06	nutHigh_Fishing	4.3e+07	1.14149762377175	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	2	2021-06	nutLow_Fishing	20030000	0.531725521026701	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	3	2021-06	nutHigh_noFishing	9500000	0.252191335484456	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	4	2021-06	nutLow_noFishing	4500000	0.119459053650532	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	5	2021-06	nutLow_noFishing	1e+06	0.0265464563667849	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	6	2021-06	nutHigh_noFishing	28500000	0.756574006453369	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	7	2021-06	nutLow_Fishing	1e+06	0.0265464563667849	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	8	2021-06	nutHigh_Fishing	2e+06	0.0530929127335698	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	9	2021-06	nutHigh_noFishing	1.9e+07	0.504382670968913	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	10	2021-06	nutLow_noFishing	45500000	1.20786376468871	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	11	2021-06	nutHigh_Fishing	190750000	5.06372	0.0265	2.6546369593709e-08	phytoplankton	1
+Peridinium gatunense	autotroph	12	2021-06	nutLow_Fishing	9.1e+07	2.41572752937742	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	13	2021-06	nutLow_Fishing	4e+06	0.10618582546714	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	14	2021-06	nutHigh_Fishing	220500000	5.85348	0.0265	2.65463945578231e-08	phytoplankton	1
+Peridinium gatunense	autotroph	15	2021-06	nutLow_noFishing	8e+06	0.212371650934279	0.0265	2.65464563667849e-08	phytoplankton	1
+Peridinium gatunense	autotroph	16	2021-06	nutHigh_noFishing	4.5e+07	1.19459053650532	0.0265	2.65464563667849e-08	phytoplankton	1
+Sphaerocystis planctonica	autotroph	1	2021-06	nutHigh_Fishing	7397900000	0.97096	0.0053	1.31248056881007e-10	phytoplankton	0.970463894571037
+Sphaerocystis planctonica	autotroph	2	2021-06	nutLow_Fishing	623300000	0.26875	0.0053	4.31172789988769e-10	phytoplankton	0.970463894571037
+Sphaerocystis planctonica	autotroph	3	2021-06	nutHigh_noFishing	7173100000	1.59041	0.0053	2.21718643264418e-10	phytoplankton	0.970463894571037
+Sphaerocystis planctonica	autotroph	4	2021-06	nutLow_noFishing	2421690000	1.008	0.0053	4.16238246844146e-10	phytoplankton	0.970463894571037
+Sphaerocystis planctonica	autotroph	5	2021-06	nutLow_noFishing	16021960000	1.76853	0.0053	1.10381626218016e-10	phytoplankton	0.970463894571037
+Sphaerocystis planctonica	autotroph	6	2021-06	nutHigh_noFishing	4720760000	1.10966	0.0053	2.35059609046001e-10	phytoplankton	0.970463894571037
+Sphaerocystis planctonica	autotroph	7	2021-06	nutLow_Fishing	4904680000	0.80072	0.0053	1.63256318455027e-10	phytoplankton	0.970463894571037
+Sphaerocystis planctonica	autotroph	8	2021-06	nutHigh_Fishing	24686900000	6.03064	0.0053	2.44285025661383e-10	phytoplankton	0.970463894571037
+Sphaerocystis planctonica	autotroph	9	2021-06	nutHigh_noFishing	4618580000	1.47219	0.0053	3.18753816107981e-10	phytoplankton	0.970463894571037
+Sphaerocystis planctonica	autotroph	10	2021-06	nutLow_noFishing	408720000	0.13398	0.0053	3.27803875513799e-10	phytoplankton	0.970463894571037
+Sphaerocystis planctonica	autotroph	11	2021-06	nutHigh_Fishing	1461190000	0.24195	0.0053	1.65584215605089e-10	phytoplankton	0.970463894571037
+Sphaerocystis planctonica	autotroph	12	2021-06	nutLow_Fishing	25586090000	2.95385	0.0053	1.15447495103785e-10	phytoplankton	0.970463894571037
+Sphaerocystis planctonica	autotroph	14	2021-06	nutHigh_Fishing	2268420000	0.28057	0.0053	1.23685208206593e-10	phytoplankton	0.970463894571037
+Sphaerocystis planctonica	autotroph	15	2021-06	nutLow_noFishing	613090000	0.09457	0.0053	1.54251414963545e-10	phytoplankton	0.970463894571037
+Sphaerocystis planctonica	autotroph	16	2021-06	nutHigh_noFishing	11362510000	1.27044	0.0053	1.11809802587632e-10	phytoplankton	0.970463894571037
+Tetrastrum triangulare	autotroph	1	2021-06	nutHigh_Fishing	163490000	0.0085554317	0.0029	5.233e-11	phytoplankton	0.89948892964766
+Tetrastrum triangulare	autotroph	2	2021-06	nutLow_Fishing	15330000	0.0008022189	0.0029	5.233e-11	phytoplankton	0.89948892964766
+Tetrastrum triangulare	autotroph	4	2021-06	nutLow_noFishing	61310000	0.00177	0.0029	2.88696786821073e-11	phytoplankton	0.89948892964766
+Tetrastrum triangulare	autotroph	5	2021-06	nutLow_noFishing	204360000	0.00589	0.0029	2.88216872186338e-11	phytoplankton	0.89948892964766
+Tetrastrum triangulare	autotroph	6	2021-06	nutHigh_noFishing	204360000	0.00589	0.0029	2.88216872186338e-11	phytoplankton	0.89948892964766
+Tetrastrum triangulare	autotroph	7	2021-06	nutLow_Fishing	613090000	0.01766	0.0029	2.8804906294345e-11	phytoplankton	0.89948892964766
+Tetrastrum triangulare	autotroph	8	2021-06	nutHigh_Fishing	408720000	0.01178	0.0029	2.88216872186338e-11	phytoplankton	0.89948892964766
+Tetrastrum triangulare	autotroph	9	2021-06	nutHigh_noFishing	6743940000	0.19431	0.0029	2.88125339193409e-11	phytoplankton	0.89948892964766
+Tetrastrum triangulare	autotroph	10	2021-06	nutLow_noFishing	1001370000	0.02885	0.0029	2.8810529574483e-11	phytoplankton	0.89948892964766
+Tetrastrum triangulare	autotroph	12	2021-06	nutLow_Fishing	1021810000	0.02944	0.0029	2.88116185983696e-11	phytoplankton	0.89948892964766
+Tetrastrum triangulare	autotroph	13	2021-06	nutLow_Fishing	41362820000	1.19177	0.0029	2.88125906309096e-11	phytoplankton	0.89948892964766
+Tetrastrum triangulare	autotroph	14	2021-06	nutHigh_Fishing	40870000	0.0021387271	0.0029	5.233e-11	phytoplankton	0.89948892964766
+Tetrastrum triangulare	autotroph	15	2021-06	nutLow_noFishing	16430680000	0.47341	0.0029	2.88125628397607e-11	phytoplankton	0.89948892964766
+Tetrastrum triangulare	autotroph	16	2021-06	nutHigh_noFishing	286110000	0.00824	0.0029	2.88001118450945e-11	phytoplankton	0.89948892964766
+Amibe a theque	heterotroph	1	2021-06	nutHigh_Fishing	2.71570453134699	4.8163962600869e-07	0.0789442857142857	1.77353471428571e-07	Zooplankton_small	0.892061344372852
+Amibe a theque	heterotroph	2	2021-06	nutLow_Fishing	3.91737891737892	5.64579248575498e-07	0.0667172727272727	1.44121684545455e-07	Zooplankton_small	0.892061344372852
+Amibe a theque	heterotroph	4	2021-06	nutLow_noFishing	2.1043771043771	1.23051374859708e-07	0.0514433333333333	5.84740133333333e-08	Zooplankton_small	0.892061344372852
+Amibe a theque	heterotroph	6	2021-06	nutHigh_noFishing	2.6168787194619	2.99800180954939e-07	0.0664890678121002	1.14564033375069e-07	Zooplankton_small	0.892061344372852
+Amibe a theque	heterotroph	7	2021-06	nutLow_Fishing	19.6418986240431	3.23657074380982e-06	0.06027	1.64778915e-07	Zooplankton_small	0.892061344372852
+Amibe a theque	heterotroph	8	2021-06	nutHigh_Fishing	12.1638289834801	7.83492440953602e-07	0.0563059214358018	6.44116619871653e-08	Zooplankton_small	0.892061344372852
+Amibe a theque	heterotroph	9	2021-06	nutHigh_noFishing	26.4654920877723	1.97375008529491e-07	0.028305	7.457825e-09	Zooplankton_small	0.892061344372852
+Amibe a theque	heterotroph	10	2021-06	nutLow_noFishing	80.9717604882552	1.33326631182508e-05	0.07168125	1.64658185e-07	Zooplankton_small	0.892061344372852
+Amibe a theque	heterotroph	11	2021-06	nutHigh_Fishing	3.97962432346386	3.8101882362305e-07	0.061305	9.574241e-08	Zooplankton_small	0.892061344372852
+Amibe a theque	heterotroph	12	2021-06	nutLow_Fishing	23.4620875659594	8.20771159248575e-07	0.04798	3.498287e-08	Zooplankton_small	0.892061344372852
+Amibe a theque	heterotroph	13	2021-06	nutLow_Fishing	19.3244584242209	1.87211681566751e-07	0.03013	9.68781e-09	Zooplankton_small	0.892061344372852
+Amibe a theque	heterotroph	14	2021-06	nutHigh_Fishing	3.04055448278157	4.78631179525696e-07	0.07305	1.57415755e-07	Zooplankton_small	0.892061344372852
+Amibe a theque	heterotroph	15	2021-06	nutLow_noFishing	1.17702448210923	7.07183380414312e-09	0.02648	6.00823e-09	Zooplankton_small	0.892061344372852
+Amibe a theque	heterotroph	16	2021-06	nutHigh_noFishing	19.8180097815134	8.20914347306485e-06	0.124975900303386	4.14226431592666e-07	Zooplankton_small	0.892061344372852
+Keratella cochlearis	heterotroph-rotifera	1	2021-06	nutHigh_Fishing	14.4363710092014	8.51284965687289e-06	0.193681470229805	5.83266222571379e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	2	2021-06	nutLow_Fishing	386.58425308386	0.000160223125635499	0.189338791441148	3.94198657054855e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	3	2021-06	nutHigh_noFishing	7.71604938271605	1.48864212962963e-06	0.13058	1.7695533e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	4	2021-06	nutLow_noFishing	558.508947337791	0.000107394432124908	0.137901373665142	1.83462798588565e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	5	2021-06	nutLow_noFishing	3.20230627868827	1.00023469806617e-06	0.1617	3.1234823e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	6	2021-06	nutHigh_noFishing	38.1770275720975	1.79608117726893e-05	0.152713732818752	4.81482795617677e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	7	2021-06	nutLow_Fishing	88.388543808194	7.45504707091905e-06	0.1054675	7.359707e-08	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	8	2021-06	nutHigh_Fishing	49.8664939899176	9.14957221099173e-06	0.127238583694064	1.73104793892894e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	9	2021-06	nutHigh_noFishing	5.44662309368192	1.22516996187364e-06	0.165255	2.24941205e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	10	2021-06	nutLow_noFishing	809.717604882552	0.000106864029286865	0.121538536585366	1.30755772727273e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	11	2021-06	nutHigh_Fishing	143.576720739067	3.22349143309473e-05	0.122834248768016	2.24513515596516e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	12	2021-06	nutLow_Fishing	3918.16862351522	0.00115093174055248	0.140051008403361	2.51586525939394e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	13	2021-06	nutLow_Fishing	115.946750545325	1.34383010481669e-05	0.123883333333333	1.15900626666667e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	14	2021-06	nutHigh_Fishing	8.45527800639886	1.20498572634312e-06	0.132074121086179	1.42512845282106e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	15	2021-06	nutLow_noFishing	1599.58411866428	0.000605076487838706	0.164447485587166	3.78933572159973e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	16	2021-06	nutHigh_noFishing	769.82826609114	0.000260736476454505	0.152192125456809	3.38694339944691e-07	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	1	2021-06	nutHigh_Fishing	12.4965820582393	9.28500192115536e-06	0.163812027595655	7.43003317057687e-07	Zooplankton_small	0.922100984333127
+Nauplius de copepodes	heterotroph-copepoda	2	2021-06	nutLow_Fishing	167.015772705631	0.00026998910375503	0.204952903889925	1.61654854138173e-06	Zooplankton_small	0.922100984333127
+Nauplius de copepodes	heterotroph-copepoda	3	2021-06	nutHigh_noFishing	27.1239751201583	2.35333090834394e-05	0.184493811074919	8.67620213452769e-07	Zooplankton_small	0.922100984333127
+Nauplius de copepodes	heterotroph-copepoda	4	2021-06	nutLow_noFishing	19.1713504054154	9.83076747722249e-06	0.134051763753371	5.12784298932097e-07	Zooplankton_small	0.922100984333127
+Nauplius de copepodes	heterotroph-copepoda	5	2021-06	nutLow_noFishing	124.889944868843	0.000203542970102053	0.210910512820513	1.62977868487179e-06	Zooplankton_small	0.922100984333127
+Nauplius de copepodes	heterotroph-copepoda	6	2021-06	nutHigh_noFishing	58.6244330536271	7.79433705896198e-05	0.20310848293077	1.32953730261784e-06	Zooplankton_small	0.922100984333127
+Nauplius de copepodes	heterotroph-copepoda	8	2021-06	nutHigh_Fishing	6.33552965027876	8.52115398152841e-06	0.200794444444444	1.34497894444444e-06	Zooplankton_small	0.922100984333127
+Nauplius de copepodes	heterotroph-copepoda	9	2021-06	nutHigh_noFishing	42.2113289760349	5.06496107026144e-05	0.181765161290323	1.19990561612903e-06	Zooplankton_small	0.922100984333127
+Nauplius de copepodes	heterotroph-copepoda	11	2021-06	nutHigh_Fishing	15.9184972938555	1.37063796561605e-05	0.172363125	8.6103477e-07	Zooplankton_small	0.922100984333127
+Nauplius de copepodes	heterotroph-copepoda	12	2021-06	nutLow_Fishing	1642.34612961716	0.00314397048116086	0.203993714285714	1.91431661357143e-06	Zooplankton_small	0.922100984333127
+Nauplius de copepodes	heterotroph-copepoda	13	2021-06	nutLow_Fishing	19.3244584242209	1.05572125173406e-06	0.06301	5.463135e-08	Zooplankton_small	0.922100984333127
+Nauplius de copepodes	heterotroph-copepoda	14	2021-06	nutHigh_Fishing	14.2450142450142	1.24063555318139e-05	0.16802	8.70926158333333e-07	Zooplankton_small	0.922100984333127
+Nauplius de copepodes	heterotroph-copepoda	15	2021-06	nutLow_noFishing	416.96665050092	0.000740977176175095	0.201989079103365	1.7770658043873e-06	Zooplankton_small	0.922100984333127
+Nauplius de copepodes	heterotroph-copepoda	16	2021-06	nutHigh_noFishing	559.025238248982	0.00117885544817209	0.218376920545055	2.108769635991e-06	Zooplankton_small	0.922100984333127
+Bosmines	heterotroph-cladocera	1	2021-06	nutHigh_Fishing	18.3916971724824	0.00019924367761755	0.406268561372607	1.08333491873527e-05	Zooplankton_large	0.786737368121297
+Bosmines	heterotroph-cladocera	2	2021-06	nutLow_Fishing	37.8001628001628	0.000369732534768688	0.367398646887862	9.78124186192912e-06	Zooplankton_large	0.786737368121297
+Bosmines	heterotroph-cladocera	3	2021-06	nutHigh_noFishing	6.62637828668363	5.51588012881679e-05	0.48155	8.32412502e-06	Zooplankton_large	0.786737368121297
+Bosmines	heterotroph-cladocera	4	2021-06	nutLow_noFishing	0.888142134955127	5.49028381558691e-06	0.28609	6.18176258e-06	Zooplankton_large	0.786737368121297
+Bosmines	heterotroph-cladocera	5	2021-06	nutLow_noFishing	44.8322879016358	0.000478842443218027	0.385920909090909	1.06807496478571e-05	Zooplankton_large	0.786737368121297
+Bosmines	heterotroph-cladocera	6	2021-06	nutHigh_noFishing	14.3738690483355	0.0001496361365989	0.394266964410328	1.04102894005583e-05	Zooplankton_large	0.786737368121297
+Bosmines	heterotroph-cladocera	8	2021-06	nutHigh_Fishing	11.9671115616377	0.000157320019295208	0.432073076923077	1.31460309770588e-05	Zooplankton_large	0.786737368121297
+Bosmines	heterotroph-cladocera	9	2021-06	nutHigh_noFishing	38.1263616557734	0.000262296410893246	0.373472352941176	6.87966014857143e-06	Zooplankton_large	0.786737368121297
+Bosmines	heterotroph-cladocera	11	2021-06	nutHigh_Fishing	6.96434256606176	2.67745968839542e-05	0.3278475	3.84452611714286e-06	Zooplankton_large	0.786737368121297
+Bosmines	heterotroph-cladocera	12	2021-06	nutLow_Fishing	234.620875659594	0.00165902361094685	0.429668	7.071082683e-06	Zooplankton_large	0.786737368121297
+Bosmines	heterotroph-cladocera	15	2021-06	nutLow_noFishing	230.143613000756	0.00207517363425742	0.381670769514488	9.01686389294063e-06	Zooplankton_large	0.786737368121297
+Bosmines	heterotroph-cladocera	16	2021-06	nutHigh_noFishing	294.695706796163	0.00280764467671601	0.378417015948571	9.52726698070977e-06	Zooplankton_large	0.786737368121297
+Calanoides	heterotroph-copepoda	1	2021-06	nutHigh_Fishing	42.5979041363152	0.00722142699176687	1.19401510321732	0.000169525405960302	Zooplankton_large	0.786737368121297
+Calanoides	heterotroph-copepoda	2	2021-06	nutLow_Fishing	19.8243114909782	0.00157301854490351	0.918118952095808	7.93479534267493e-05	Zooplankton_large	0.786737368121297
+Calanoides	heterotroph-copepoda	3	2021-06	nutHigh_noFishing	13.2527565733673	0.000950010437022901	0.941784	7.1683987536e-05	Zooplankton_large	0.786737368121297
+Calanoides	heterotroph-copepoda	4	2021-06	nutLow_noFishing	19.5391269690128	0.00251536526493876	1.15194863636364	0.000128734782722273	Zooplankton_large	0.786737368121297
+Calanoides	heterotroph-copepoda	5	2021-06	nutLow_noFishing	669.282012245849	0.0608441009393554	0.965017311827957	9.09095117246412e-05	Zooplankton_large	0.786737368121297
+Calanoides	heterotroph-copepoda	6	2021-06	nutHigh_noFishing	36.8324125230203	0.00240457759192756	0.866146956521739	6.52842816208333e-05	Zooplankton_large	0.786737368121297
+Calanoides	heterotroph-copepoda	8	2021-06	nutHigh_Fishing	40.828968857352	0.00625397624178493	1.19766482142857	0.000153174973966034	Zooplankton_large	0.786737368121297
+Calanoides	heterotroph-copepoda	9	2021-06	nutHigh_noFishing	10.8932461873638	0.000886603458523965	1.00279166666667	8.13901974925e-05	Zooplankton_large	0.786737368121297
+Calanoides	heterotroph-copepoda	11	2021-06	nutHigh_Fishing	10.9439668895256	0.000914099155115807	1.085717	8.35253947990909e-05	Zooplankton_large	0.786737368121297
+Calanoides	heterotroph-copepoda	12	2021-06	nutLow_Fishing	211.158788093635	0.0330231347326296	1.17101	0.000156390056178889	Zooplankton_large	0.786737368121297
+Calanoides	heterotroph-copepoda	15	2021-06	nutLow_noFishing	3.88888888888889	0.000806062637370833	1.39504153846154	0.000207273249609643	Zooplankton_large	0.786737368121297
+Calanoides	heterotroph-copepoda	16	2021-06	nutHigh_noFishing	65.9835471479307	0.00635797801171321	1.00232834687489	9.63570205987724e-05	Zooplankton_large	0.786737368121297
+Ceriodaphnies	heterotroph-cladocera	1	2021-06	nutHigh_Fishing	150.000024285308	0.00289178279658847	0.54293015641807	1.92785488560199e-05	Zooplankton_large	0.786737368121297
+Ceriodaphnies	heterotroph-cladocera	2	2021-06	nutLow_Fishing	276.505901505901	0.00340020037875068	0.487054806432269	1.22970264295719e-05	Zooplankton_large	0.786737368121297
+Ceriodaphnies	heterotroph-cladocera	3	2021-06	nutHigh_noFishing	119.274809160305	0.00276979388103	0.589411111111111	2.32219518985556e-05	Zooplankton_large	0.786737368121297
+Ceriodaphnies	heterotroph-cladocera	4	2021-06	nutLow_noFishing	121.675472488852	0.001753052407037	0.526672717391304	1.44076071469343e-05	Zooplankton_large	0.786737368121297
+Ceriodaphnies	heterotroph-cladocera	5	2021-06	nutLow_noFishing	720.518912704861	0.0171698435906539	0.574473402777778	2.38298305400444e-05	Zooplankton_large	0.786737368121297
+Ceriodaphnies	heterotroph-cladocera	6	2021-06	nutHigh_noFishing	209.103182914254	0.00357124573850803	0.534354681845324	1.70788683784525e-05	Zooplankton_large	0.786737368121297
+Ceriodaphnies	heterotroph-cladocera	8	2021-06	nutHigh_Fishing	95.7368924931013	0.00190662362615447	0.55274175257732	1.99152445468382e-05	Zooplankton_large	0.786737368121297
+Ceriodaphnies	heterotroph-cladocera	9	2021-06	nutHigh_noFishing	183.823529411765	0.00474267854610566	0.558648415841584	2.58001712908148e-05	Zooplankton_large	0.786737368121297
+Ceriodaphnies	heterotroph-cladocera	11	2021-06	nutHigh_Fishing	58.699458771092	0.000736746318479385	0.466152857142857	1.25511603327119e-05	Zooplankton_large	0.786737368121297
+Ceriodaphnies	heterotroph-cladocera	12	2021-06	nutLow_Fishing	2815.45050791513	0.0344219627723384	0.446923372093023	1.22260940746667e-05	Zooplankton_large	0.786737368121297
+Ceriodaphnies	heterotroph-cladocera	15	2021-06	nutLow_noFishing	296.763038548753	0.00561686132609308	0.502453031181795	1.892709197736e-05	Zooplankton_large	0.786737368121297
+Ceriodaphnies	heterotroph-cladocera	16	2021-06	nutHigh_noFishing	240.819260225653	0.00275546106348451	0.437434599257606	1.14420294327895e-05	Zooplankton_large	0.786737368121297
+Cyclopoides	heterotroph-copepoda	1	2021-06	nutHigh_Fishing	36.7045538282457	0.00119785766082917	0.763685955589424	3.26351238713973e-05	Zooplankton_large	0.786737368121297
+Cyclopoides	heterotroph-copepoda	2	2021-06	nutLow_Fishing	22.3341473341473	0.000488623692011091	0.691491518156238	2.18778753762414e-05	Zooplankton_large	0.786737368121297
+Cyclopoides	heterotroph-copepoda	3	2021-06	nutHigh_noFishing	9.27692960135708	0.000677006296199109	1.04662285714286	7.29774101228571e-05	Zooplankton_large	0.786737368121297
+Cyclopoides	heterotroph-copepoda	4	2021-06	nutLow_noFishing	25.7561219136987	0.00083769623320914	0.823615833333333	3.25241601206897e-05	Zooplankton_large	0.786737368121297
+Cyclopoides	heterotroph-copepoda	5	2021-06	nutLow_noFishing	108.878413475401	0.0048442104707849	0.789697058823529	4.44919274276471e-05	Zooplankton_large	0.786737368121297
+Cyclopoides	heterotroph-copepoda	6	2021-06	nutHigh_noFishing	22.6742016634769	0.00113200254941647	0.884849488749472	4.99246926624928e-05	Zooplankton_large	0.786737368121297
+Cyclopoides	heterotroph-copepoda	8	2021-06	nutHigh_Fishing	2.11184321675959	7.08546012980796e-05	0.86004	3.35510708066667e-05	Zooplankton_large	0.786737368121297
+Cyclopoides	heterotroph-copepoda	9	2021-06	nutHigh_noFishing	14.9782135076253	0.000404090575299564	0.761125555555556	2.69785562272727e-05	Zooplankton_large	0.786737368121297
+Cyclopoides	heterotroph-copepoda	11	2021-06	nutHigh_Fishing	20.8930276981853	0.000612394619050462	0.782885789473684	2.93109561666667e-05	Zooplankton_large	0.786737368121297
+Cyclopoides	heterotroph-copepoda	12	2021-06	nutLow_Fishing	281.545050791513	0.0123948440346156	0.85649	4.40243719425e-05	Zooplankton_large	0.786737368121297
+Cyclopoides	heterotroph-copepoda	15	2021-06	nutLow_noFishing	25.8682917611489	0.000526820282734042	0.643312220601581	2.03654840295741e-05	Zooplankton_large	0.786737368121297
+Cyclopoides	heterotroph-copepoda	16	2021-06	nutHigh_noFishing	91.7409581793143	0.00212556950973204	0.669414490158855	2.31692534274327e-05	Zooplankton_large	0.786737368121297
+roach_size_1	zooplanktivore	1	2021-06	nutHigh_Fishing	0.024	0.0244	45.7222222222222	1.01666666666667	fish	0.926779014452626
+roach_size_1	zooplanktivore	2	2021-06	nutLow_Fishing	0.392	1.07324931696133	48.3916643103741	2.73788091061565	fish	0.926779014452626
+roach_size_1	zooplanktivore	3	2021-06	nutHigh_noFishing	0.00666666666666667	0.0164	59.8	2.46	fish	0.926779014452626
+roach_size_1	zooplanktivore	5	2021-06	nutLow_noFishing	0.112	0.245733333333333	49.4285714285714	2.19404761904762	fish	0.926779014452626
+roach_size_1	zooplanktivore	6	2021-06	nutHigh_noFishing	0.104	0.116395777748	46.4926931548718	1.11919017065385	fish	0.926779014452626
+roach_size_1	zooplanktivore	7	2021-06	nutLow_Fishing	0.012	0.0146666666666667	48	1.22222222222222	fish	0.926779014452626
+roach_size_1	zooplanktivore	8	2021-06	nutHigh_Fishing	0.00266666666666667	0.00213333333333333	43.5	0.8	fish	0.926779014452626
+roach_size_1	zooplanktivore	9	2021-06	nutHigh_noFishing	0.00133333333333333	0.00133333333333333	45	1	fish	0.926779014452626
+roach_size_1	zooplanktivore	11	2021-06	nutHigh_Fishing	0.00533333333333333	0.008	51.5	1.5	fish	0.926779014452626
+roach_size_1	zooplanktivore	12	2021-06	nutLow_Fishing	0.0626666666666667	0.0952	48.1489361702128	1.51914893617021	fish	0.926779014452626
+roach_size_1	zooplanktivore	13	2021-06	nutLow_Fishing	1.07466666666667	0.728443364618667	39.7743410618238	0.677831914967742	fish	0.926779014452626
+roach_size_1	zooplanktivore	14	2021-06	nutHigh_Fishing	0.434666666666667	0.552580501966667	44.7560683730982	1.27127416096626	fish	0.926779014452626
+roach_size_1	zooplanktivore	15	2021-06	nutLow_noFishing	0.108	0.1676	51.7654320987654	1.55185185185185	fish	0.926779014452626
+roach_size_1	zooplanktivore	16	2021-06	nutHigh_noFishing	0.44	0.513416015356	45.1028033515758	1.16685458035455	fish	0.926779014452626
+roach_size_2	zooplanktivore	1	2021-06	nutHigh_Fishing	0.0946666666666667	1.74133333333333	107.985915492958	18.3943661971831	fish	0.841265599112821
+roach_size_2	zooplanktivore	2	2021-06	nutLow_Fishing	0.214666666666667	1.71537226021333	85.3090564953416	7.99086456621118	fish	0.841265599112821
+roach_size_2	zooplanktivore	3	2021-06	nutHigh_noFishing	0.044	0.3	81.4545454545455	6.81818181818182	fish	0.841265599112821
+roach_size_2	zooplanktivore	5	2021-06	nutLow_noFishing	0.00133333333333333	0.00573333333333333	70	4.3	fish	0.841265599112821
+roach_size_2	zooplanktivore	6	2021-06	nutHigh_noFishing	0.00133333333333333	0.00666666666666667	78	5	fish	0.841265599112821
+roach_size_2	zooplanktivore	7	2021-06	nutLow_Fishing	0.112	1.6604	101.880952380952	14.825	fish	0.841265599112821
+roach_size_2	zooplanktivore	8	2021-06	nutHigh_Fishing	0.0826666666666667	1.03733333333333	98.2096774193548	12.5483870967742	fish	0.841265599112821
+roach_size_2	zooplanktivore	11	2021-06	nutHigh_Fishing	0.0226666666666667	0.518666666666667	117.352941176471	22.8823529411765	fish	0.841265599112821
+roach_size_2	zooplanktivore	12	2021-06	nutLow_Fishing	0.0906666666666667	0.9156	88.4705882352941	10.0985294117647	fish	0.841265599112821
+roach_size_2	zooplanktivore	13	2021-06	nutLow_Fishing	0.00133333333333333	0.024	109	18	fish	0.841265599112821
+roach_size_2	zooplanktivore	14	2021-06	nutHigh_Fishing	0.00266666666666667	0.0128	74	4.8	fish	0.841265599112821
+roach_size_2	zooplanktivore	15	2021-06	nutLow_noFishing	0.00266666666666667	0.028	94.5	10.5	fish	0.841265599112821
+roach_size_2	zooplanktivore	16	2021-06	nutHigh_noFishing	0.00666666666666667	0.148	76.6	22.2	fish	0.841265599112821
+roach_size_3	zooplanktivore	1	2021-06	nutHigh_Fishing	0.08	5.64533333333333	164.2	70.5666666666667	fish	1
+roach_size_3	zooplanktivore	2	2021-06	nutLow_Fishing	0.0506666666666667	3.43466666666667	159.447368421053	67.7894736842105	fish	1
+roach_size_3	zooplanktivore	3	2021-06	nutHigh_noFishing	0.076	5.216	162.140350877193	68.6315789473684	fish	1
+roach_size_3	zooplanktivore	4	2021-06	nutLow_noFishing	0.164	11.948	165.528455284553	72.8536585365854	fish	1
+roach_size_3	zooplanktivore	5	2021-06	nutLow_noFishing	0.068	5.11733333333333	171.490196078431	75.2549019607843	fish	1
+roach_size_3	zooplanktivore	6	2021-06	nutHigh_noFishing	0.0666666666666667	4.076	159.92	61.14	fish	1
+roach_size_3	zooplanktivore	7	2021-06	nutLow_Fishing	0.150666666666667	8.01333333333333	157.548672566372	53.1858407079646	fish	1
+roach_size_3	zooplanktivore	8	2021-06	nutHigh_Fishing	0.0813333333333333	6.52666666666667	172.393442622951	80.2459016393443	fish	1
+roach_size_3	zooplanktivore	9	2021-06	nutHigh_noFishing	0.0626666666666667	3.66133333333333	156.595744680851	58.4255319148936	fish	1
+roach_size_3	zooplanktivore	10	2021-06	nutLow_noFishing	0.0453333333333333	2.37733333333333	149.441176470588	52.4411764705882	fish	1
+roach_size_3	zooplanktivore	11	2021-06	nutHigh_Fishing	0.188	7.72666666666667	143.163120567376	41.0992907801418	fish	1
+roach_size_3	zooplanktivore	12	2021-06	nutLow_Fishing	0.154666666666667	7.71466666666667	150.594827586207	49.8793103448276	fish	1
+roach_size_3	zooplanktivore	13	2021-06	nutLow_Fishing	0.0893333333333333	4.44266666666667	151.626865671642	49.7313432835821	fish	1
+roach_size_3	zooplanktivore	14	2021-06	nutHigh_Fishing	0.064	4.35866666666667	164.729166666667	68.1041666666667	fish	1
+roach_size_3	zooplanktivore	15	2021-06	nutLow_noFishing	0.0453333333333333	2.48133333333333	154.176470588235	54.7352941176471	fish	1
+roach_size_3	zooplanktivore	16	2021-06	nutHigh_noFishing	0.0586666666666667	4.09733333333333	163.227272727273	69.8409090909091	fish	1
+Chlorolobion braunii	autotroph	1	2021-09	nutHigh_Fishing	694830000	0.08871	0.0189	1.27671516773887e-10	phytoplankton	0.962507984740128
+Chlorolobion braunii	autotroph	2	2021-09	nutLow_Fishing	2861060000	0.36528	0.0189	1.27672960371331e-10	phytoplankton	0.962507984740128
+Chlorolobion braunii	autotroph	3	2021-09	nutHigh_noFishing	1839260000	0.23482	0.0189	1.27670911127301e-10	phytoplankton	0.962507984740128
+Chlorolobion braunii	autotroph	4	2021-09	nutLow_noFishing	277930000	0.03548	0.0189	1.27658043392221e-10	phytoplankton	0.962507984740128
+Chlorolobion braunii	autotroph	5	2021-09	nutLow_noFishing	613090000	0.07827	0.0189	1.27664780048606e-10	phytoplankton	0.962507984740128
+Chlorolobion braunii	autotroph	6	2021-09	nutHigh_noFishing	1430530000	0.18264	0.0189	1.27672960371331e-10	phytoplankton	0.962507984740128
+Chlorolobion braunii	autotroph	7	2021-09	nutLow_Fishing	130790000	0.0167	0.0189	1.27685602874838e-10	phytoplankton	0.962507984740128
+Chlorolobion braunii	autotroph	8	2021-09	nutHigh_Fishing	572210000	0.07306	0.0189	1.27680397057024e-10	phytoplankton	0.962507984740128
+Chlorolobion braunii	autotroph	10	2021-09	nutLow_noFishing	81740000	0.0154423208	0.0189	1.8892e-10	phytoplankton	0.962507984740128
+Chlorolobion braunii	autotroph	11	2021-09	nutHigh_Fishing	286110000	0.03653	0.0189	1.27678165740449e-10	phytoplankton	0.962507984740128
+Chlorolobion braunii	autotroph	12	2021-09	nutLow_Fishing	490470000	0.06262	0.0189	1.27673456072747e-10	phytoplankton	0.962507984740128
+Chlorolobion braunii	autotroph	13	2021-09	nutLow_Fishing	708450000	0.09045	0.0189	1.2767308913826e-10	phytoplankton	0.962507984740128
+Chlorolobion braunii	autotroph	14	2021-09	nutHigh_Fishing	708450000	0.09045	0.0189	1.2767308913826e-10	phytoplankton	0.962507984740128
+Chlorolobion braunii	autotroph	15	2021-09	nutLow_noFishing	99910000	0.01276	0.0189	1.27714943449104e-10	phytoplankton	0.962507984740128
+Chlorolobion braunii	autotroph	16	2021-09	nutHigh_noFishing	817450000	0.10436	0.0189	1.27665300630008e-10	phytoplankton	0.962507984740128
+Crucigenia tetrapedia	autotroph	1	2021-09	nutHigh_Fishing	19414370000	2.02796	0.0058	1.04456647318455e-10	phytoplankton	0.962507984740128
+Crucigenia tetrapedia	autotroph	2	2021-09	nutLow_Fishing	65191400000	7.19393	0.0058	1.10350905180745e-10	phytoplankton	0.962507984740128
+Crucigenia tetrapedia	autotroph	3	2021-09	nutHigh_noFishing	82562140000	10.92965	0.0058	1.3238089516575e-10	phytoplankton	0.962507984740128
+Crucigenia tetrapedia	autotroph	4	2021-09	nutLow_noFishing	752050000	0.07856	0.0058	1.04461139551891e-10	phytoplankton	0.962507984740128
+Crucigenia tetrapedia	autotroph	5	2021-09	nutLow_noFishing	9451730000	0.9873	0.0058	1.04457067647933e-10	phytoplankton	0.962507984740128
+Crucigenia tetrapedia	autotroph	6	2021-09	nutHigh_noFishing	30858620000	3.28743	0.0058	1.06531983607822e-10	phytoplankton	0.962507984740128
+Crucigenia tetrapedia	autotroph	7	2021-09	nutLow_Fishing	1700290000	0.17761	0.0058	1.04458651171271e-10	phytoplankton	0.962507984740128
+Crucigenia tetrapedia	autotroph	8	2021-09	nutHigh_Fishing	4904680000	0.51233	0.0058	1.04457375404715e-10	phytoplankton	0.962507984740128
+Crucigenia tetrapedia	autotroph	10	2021-09	nutLow_noFishing	5599510000	0.58491	0.0058	1.04457354304216e-10	phytoplankton	0.962507984740128
+Crucigenia tetrapedia	autotroph	11	2021-09	nutHigh_Fishing	81740000	0.0043632812	0.0058	5.338e-11	phytoplankton	0.962507984740128
+Crucigenia tetrapedia	autotroph	12	2021-09	nutLow_Fishing	866490000	0.09051	0.0058	1.04455908319773e-10	phytoplankton	0.962507984740128
+Crucigenia tetrapedia	autotroph	13	2021-09	nutLow_Fishing	2861060000	0.29886	0.0058	1.04457788372142e-10	phytoplankton	0.962507984740128
+Crucigenia tetrapedia	autotroph	14	2021-09	nutHigh_Fishing	2479590000	0.25901	0.0058	1.04456785194326e-10	phytoplankton	0.962507984740128
+Crucigenia tetrapedia	autotroph	15	2021-09	nutLow_noFishing	118080000	0.01233	0.0058	1.04420731707317e-10	phytoplankton	0.962507984740128
+Crucigenia tetrapedia	autotroph	16	2021-09	nutHigh_noFishing	408720000	0.04269	0.0058	1.04448032883147e-10	phytoplankton	0.962507984740128
+Nephrodiella lunaris	autotroph	2	2021-09	nutLow_Fishing	613090000	0.0616032832	0.0123	1.0048e-10	phytoplankton	0.900276241615527
+Nephrodiella lunaris	autotroph	3	2021-09	nutHigh_noFishing	1226170000	0.06463	0.0123	5.27088413515255e-11	phytoplankton	0.900276241615527
+Nephrodiella lunaris	autotroph	4	2021-09	nutLow_noFishing	1013630000	0.05343	0.0123	5.27115416868088e-11	phytoplankton	0.900276241615527
+Nephrodiella lunaris	autotroph	5	2021-09	nutLow_noFishing	1890350000	0.09964	0.0123	5.27098156426059e-11	phytoplankton	0.900276241615527
+Nephrodiella lunaris	autotroph	7	2021-09	nutLow_Fishing	163490000	0.00862	0.0123	5.27249373050339e-11	phytoplankton	0.900276241615527
+Nephrodiella lunaris	autotroph	8	2021-09	nutHigh_Fishing	1634890000	0.08618	0.0123	5.27130265644783e-11	phytoplankton	0.900276241615527
+Nephrodiella lunaris	autotroph	9	2021-09	nutHigh_noFishing	190740000	0.01005	0.0123	5.26895250078641e-11	phytoplankton	0.900276241615527
+Nephrodiella lunaris	autotroph	10	2021-09	nutLow_noFishing	531340000	0.02801	0.0123	5.27157752098468e-11	phytoplankton	0.900276241615527
+Nephrodiella lunaris	autotroph	11	2021-09	nutHigh_Fishing	2452340000	0.12927	0.0123	5.27129190895226e-11	phytoplankton	0.900276241615527
+Nephrodiella lunaris	autotroph	12	2021-09	nutLow_Fishing	441420000	0.02327	0.0123	5.27162339721807e-11	phytoplankton	0.900276241615527
+Nephrodiella lunaris	autotroph	13	2021-09	nutLow_Fishing	2070870000	0.10916	0.0123	5.2712145137068e-11	phytoplankton	0.900276241615527
+Nephrodiella lunaris	autotroph	14	2021-09	nutHigh_Fishing	653960000	0.03447	0.0123	5.27096458498991e-11	phytoplankton	0.900276241615527
+Nephrodiella lunaris	autotroph	15	2021-09	nutLow_noFishing	163490000	0.00862	0.0123	5.27249373050339e-11	phytoplankton	0.900276241615527
+Nephrodiella lunaris	autotroph	16	2021-09	nutHigh_noFishing	7234410000	0.38134	0.0123	5.27119696008382e-11	phytoplankton	0.900276241615527
+Oocystis 	autotroph	1	2021-09	nutHigh_Fishing	776570000	0.18625	0.0091	2.39836717874757e-10	phytoplankton	0.906867675974819
+Oocystis 	autotroph	2	2021-09	nutLow_Fishing	5517770000	1.18994	0.0091	2.15655962463096e-10	phytoplankton	0.906867675974819
+Oocystis 	autotroph	3	2021-09	nutHigh_noFishing	204360000	0.0269509968	0.0091	1.3188e-10	phytoplankton	0.906867675974819
+Oocystis 	autotroph	5	2021-09	nutLow_noFishing	1941440000	0.59497	0.0091	3.06458092961925e-10	phytoplankton	0.906867675974819
+Oocystis 	autotroph	6	2021-09	nutHigh_noFishing	3474150000	1.0606	0.0091	3.05283306708116e-10	phytoplankton	0.906867675974819
+Oocystis 	autotroph	7	2021-09	nutLow_Fishing	114440000	0.02069	0.0091	1.80793428871024e-10	phytoplankton	0.906867675974819
+Oocystis 	autotroph	8	2021-09	nutHigh_Fishing	326980000	0.0431221224	0.0091	1.3188e-10	phytoplankton	0.906867675974819
+Oocystis 	autotroph	9	2021-09	nutHigh_noFishing	435970000	0.16211	0.0091	3.71837511755396e-10	phytoplankton	0.906867675974819
+Oocystis 	autotroph	10	2021-09	nutLow_noFishing	858320000	0.15521	0.0091	1.80829993475627e-10	phytoplankton	0.906867675974819
+Oocystis 	autotroph	12	2021-09	nutLow_Fishing	752050000	0.16763	0.0091	2.22897413735789e-10	phytoplankton	0.906867675974819
+Oocystis 	autotroph	13	2021-09	nutLow_Fishing	463220000	0.08623	0.0091	1.86153447605889e-10	phytoplankton	0.906867675974819
+Oocystis 	autotroph	14	2021-09	nutHigh_Fishing	190740000	0.04484	0.0091	2.35084408094789e-10	phytoplankton	0.906867675974819
+Oocystis 	autotroph	15	2021-09	nutLow_noFishing	236150000	0.04139	0.0091	1.75269955536735e-10	phytoplankton	0.906867675974819
+Oocystis 	autotroph	16	2021-09	nutHigh_noFishing	694830000	0.18108	0.0091	2.60610509045378e-10	phytoplankton	0.906867675974819
+Tetraedron minimum	autotroph	1	2021-09	nutHigh_Fishing	81740000	0.10266544	0.0088	1.256e-09	phytoplankton	0.908861769843913
+Tetraedron minimum	autotroph	2	2021-09	nutLow_Fishing	408720000	0.51335232	0.0088	1.256e-09	phytoplankton	0.908861769843913
+Tetraedron minimum	autotroph	3	2021-09	nutHigh_noFishing	408720000	0.51335232	0.0088	1.256e-09	phytoplankton	0.908861769843913
+Tetraedron minimum	autotroph	5	2021-09	nutLow_noFishing	510900000	0.07677	0.0088	1.50264239577217e-10	phytoplankton	0.908861769843913
+Tetraedron minimum	autotroph	7	2021-09	nutLow_Fishing	866490000	0.13021	0.0088	1.50272940253205e-10	phytoplankton	0.908861769843913
+Tetraedron minimum	autotroph	8	2021-09	nutHigh_Fishing	408720000	0.06142	0.0088	1.50274026228225e-10	phytoplankton	0.908861769843913
+Tetraedron minimum	autotroph	9	2021-09	nutHigh_noFishing	81740000	0.10266544	0.0088	1.256e-09	phytoplankton	0.908861769843913
+Tetraedron minimum	autotroph	10	2021-09	nutLow_noFishing	81740000	0.10266544	0.0088	1.256e-09	phytoplankton	0.908861769843913
+Tetraedron minimum	autotroph	11	2021-09	nutHigh_Fishing	81740000	0.10266544	0.0088	1.256e-09	phytoplankton	0.908861769843913
+Tetraedron minimum	autotroph	12	2021-09	nutLow_Fishing	343330000	0.05159	0.0088	1.50263594792182e-10	phytoplankton	0.908861769843913
+Tetraedron minimum	autotroph	13	2021-09	nutLow_Fishing	681210000	0.10237	0.0088	1.50276713495104e-10	phytoplankton	0.908861769843913
+Tetraedron minimum	autotroph	14	2021-09	nutHigh_Fishing	517720000	0.0778	0.0088	1.50274279533338e-10	phytoplankton	0.908861769843913
+Tetraedron minimum	autotroph	15	2021-09	nutLow_noFishing	108990000	0.01638	0.0088	1.5028901734104e-10	phytoplankton	0.908861769843913
+Tetraedron minimum	autotroph	16	2021-09	nutHigh_noFishing	122620000	0.15401072	0.0088	1.256e-09	phytoplankton	0.908861769843913
+cellules vertes indeterminees	autotroph	1	2021-09	nutHigh_Fishing	122620000	0.0331212760391182	0.0059	2.70113162935232e-10	phytoplankton	1
+cellules vertes indeterminees	autotroph	2	2021-09	nutLow_Fishing	1021810000	0.11149	0.0059	1.09110304264002e-10	phytoplankton	1
+cellules vertes indeterminees	autotroph	3	2021-09	nutHigh_noFishing	3065430000	0.33448	0.0059	1.09113566449079e-10	phytoplankton	1
+cellules vertes indeterminees	autotroph	4	2021-09	nutLow_noFishing	817450000	0.08919	0.0059	1.09107590678329e-10	phytoplankton	1
+cellules vertes indeterminees	autotroph	5	2021-09	nutLow_noFishing	2452340000	0.26758	0.0059	1.09112113328494e-10	phytoplankton	1
+cellules vertes indeterminees	autotroph	6	2021-09	nutHigh_noFishing	56812570000	6.19898	0.0059	1.09112824855485e-10	phytoplankton	1
+cellules vertes indeterminees	autotroph	7	2021-09	nutLow_Fishing	752050000	0.08206	0.0059	1.09115085433149e-10	phytoplankton	1
+cellules vertes indeterminees	autotroph	8	2021-09	nutHigh_Fishing	4087230000	0.44597	0.0059	1.09113017862954e-10	phytoplankton	1
+cellules vertes indeterminees	autotroph	9	2021-09	nutHigh_noFishing	435970000	0.04757	0.0059	1.09113012363236e-10	phytoplankton	1
+cellules vertes indeterminees	autotroph	10	2021-09	nutLow_noFishing	245230000	0.02676	0.0059	1.09122048688986e-10	phytoplankton	1
+cellules vertes indeterminees	autotroph	11	2021-09	nutHigh_Fishing	1716640000	0.18731	0.0059	1.09114316338895e-10	phytoplankton	1
+cellules vertes indeterminees	autotroph	12	2021-09	nutLow_Fishing	294280000	0.03211	0.0059	1.09113769199402e-10	phytoplankton	1
+cellules vertes indeterminees	autotroph	13	2021-09	nutLow_Fishing	871940000	0.09514	0.0059	1.09113012363236e-10	phytoplankton	1
+cellules vertes indeterminees	autotroph	14	2021-09	nutHigh_Fishing	1171670000	0.12784	0.0059	1.09109220172916e-10	phytoplankton	1
+cellules vertes indeterminees	autotroph	15	2021-09	nutLow_noFishing	145320000	0.01586	0.0059	1.09138453069089e-10	phytoplankton	1
+cellules vertes indeterminees	autotroph	16	2021-09	nutHigh_noFishing	3106300000	0.33894	0.0059	1.09113736599813e-10	phytoplankton	1
+Amibe a theque	heterotroph	1	2021-09	nutHigh_Fishing	12.0772946859903	4.07867995169082e-07	0.04718	3.377147e-08	Zooplankton_small	1
+Amibe a theque	heterotroph	2	2021-09	nutLow_Fishing	6.91900691900692	1.0642711882716e-06	0.0650832843137255	1.5381848879902e-07	Zooplankton_small	1
+Amibe a theque	heterotroph	3	2021-09	nutHigh_noFishing	2.5025025025025	4.59587262262262e-07	0.07397	1.8365107e-07	Zooplankton_small	1
+Amibe a theque	heterotroph	4	2021-09	nutLow_noFishing	7.80505926767416	2.83918204196286e-07	0.0411551013047873	3.63761753062115e-08	Zooplankton_small	1
+Amibe a theque	heterotroph	5	2021-09	nutLow_noFishing	156.338123124603	1.64245341702525e-05	0.0600744805518182	1.05057767369779e-07	Zooplankton_small	1
+Amibe a theque	heterotroph	6	2021-09	nutHigh_noFishing	49.8049123882019	2.81145367051116e-06	0.055153472778457	5.64493246890472e-08	Zooplankton_small	1
+Amibe a theque	heterotroph	7	2021-09	nutLow_Fishing	3.78000386620012	4.16433503067661e-06	0.107707848016495	1.10167480724374e-06	Zooplankton_small	1
+Amibe a theque	heterotroph	8	2021-09	nutHigh_Fishing	18.7333280464824	6.89404183001917e-06	0.0970282608959942	3.6800945421514e-07	Zooplankton_small	1
+Amibe a theque	heterotroph	9	2021-09	nutHigh_noFishing	18.008899587847	7.7032177724283e-07	0.0464214852320675	4.27745056540084e-08	Zooplankton_small	1
+Amibe a theque	heterotroph	10	2021-09	nutLow_noFishing	16.6292211328976	9.97022185627723e-07	0.0512751381780962	5.99560362845445e-08	Zooplankton_small	1
+Amibe a theque	heterotroph	11	2021-09	nutHigh_Fishing	71.6182999519589	8.85973680414107e-06	0.062005607685895	1.23707722887644e-07	Zooplankton_small	1
+Amibe a theque	heterotroph	12	2021-09	nutLow_Fishing	19.128182612437	1.92297498666323e-05	0.15184609634266	1.00530982248827e-06	Zooplankton_small	1
+Amibe a theque	heterotroph	13	2021-09	nutLow_Fishing	7.39770018039578	5.4682536349127e-07	0.0571949119246381	7.39182921930765e-08	Zooplankton_small	1
+Amibe a theque	heterotroph	14	2021-09	nutHigh_Fishing	13.5211291299374	1.41085692741161e-06	0.0597460013824089	1.04344608638327e-07	Zooplankton_small	1
+Amibe a theque	heterotroph	15	2021-09	nutLow_noFishing	112.356599448607	1.56499483450835e-05	0.0650174365428945	1.39288198662883e-07	Zooplankton_small	1
+Amibe a theque	heterotroph	16	2021-09	nutHigh_noFishing	8.9821335419927	4.60410630542514e-07	0.0534537568058076	5.12584931397459e-08	Zooplankton_small	1
+Ascomorpha	heterotroph-rotifera	1	2021-09	nutHigh_Fishing	11.2600008290843	9.23213359577305e-06	0.181997182083141	8.19905232327044e-07	Zooplankton_small	0.909944503389253
+Ascomorpha	heterotroph-rotifera	3	2021-09	nutHigh_noFishing	52.4521002065892	3.25769441920467e-05	0.15651452334957	6.21079881715667e-07	Zooplankton_small	0.909944503389253
+Ascomorpha	heterotroph-rotifera	5	2021-09	nutLow_noFishing	13.8823866000832	7.36445468099771e-06	0.139737845433255	5.30489093348946e-07	Zooplankton_small	0.909944503389253
+Ascomorpha	heterotroph-rotifera	6	2021-09	nutHigh_noFishing	15.7529665677709	4.48160263520934e-06	0.121925333053325	2.84492613878727e-07	Zooplankton_small	0.909944503389253
+Ascomorpha	heterotroph-rotifera	7	2021-09	nutLow_Fishing	56.3790045402315	1.793045503261e-05	0.117781510850785	3.18034260782575e-07	Zooplankton_small	0.909944503389253
+Ascomorpha	heterotroph-rotifera	8	2021-09	nutHigh_Fishing	17.2847011913421	7.60813414377735e-06	0.114522619017025	4.40165789362228e-07	Zooplankton_small	0.909944503389253
+Ascomorpha	heterotroph-rotifera	9	2021-09	nutHigh_noFishing	14.2022666097048	6.81881685883231e-06	0.132167625074686	4.80121733116377e-07	Zooplankton_small	0.909944503389253
+Ascomorpha	heterotroph-rotifera	10	2021-09	nutLow_noFishing	66.3716148604144	3.20939852879585e-05	0.146126250176761	4.83549863227753e-07	Zooplankton_small	0.909944503389253
+Ascomorpha	heterotroph-rotifera	11	2021-09	nutHigh_Fishing	3.59822261671686	2.36566768799943e-06	0.184970602248394	6.57454510182013e-07	Zooplankton_small	0.909944503389253
+Ascomorpha	heterotroph-rotifera	12	2021-09	nutLow_Fishing	43.6077109214745	1.91977416995506e-05	0.13327675230782	4.40237317985356e-07	Zooplankton_small	0.909944503389253
+Ascomorpha	heterotroph-rotifera	13	2021-09	nutLow_Fishing	6.82983652294772	9.92303751397485e-06	0.142999690085426	1.45289531903644e-06	Zooplankton_small	0.909944503389253
+Ascomorpha	heterotroph-rotifera	14	2021-09	nutHigh_Fishing	21.6450216450216	3.25048336940837e-06	0.08279	1.50172331666667e-07	Zooplankton_small	0.909944503389253
+Ascomorpha	heterotroph-rotifera	15	2021-09	nutLow_noFishing	56.1965097332184	2.12889283713069e-05	0.134220693245109	3.78830081661153e-07	Zooplankton_small	0.909944503389253
+Ascomorpha	heterotroph-rotifera	16	2021-09	nutHigh_noFishing	283.793897115472	0.000144902636953948	0.138400217212582	5.10591095956474e-07	Zooplankton_small	0.909944503389253
+Bosmines	heterotroph-cladocera	1	2021-09	nutHigh_Fishing	42.2678663791656	0.000133925877620517	0.293638441218538	3.16850338314051e-06	Zooplankton_small	1
+Bosmines	heterotroph-cladocera	2	2021-09	nutLow_Fishing	0.742721330956625	8.1903354352347e-06	0.3753	1.102746763e-05	Zooplankton_small	1
+Bosmines	heterotroph-cladocera	3	2021-09	nutHigh_noFishing	11.4310677353535	9.6532380950725e-05	0.364542798454642	8.44473877555409e-06	Zooplankton_small	1
+Bosmines	heterotroph-cladocera	4	2021-09	nutLow_noFishing	107.060932863743	0.000443243031465974	0.293752811427521	4.14010059140894e-06	Zooplankton_small	1
+Bosmines	heterotroph-cladocera	5	2021-09	nutLow_noFishing	6.24668117734423	5.35217208135036e-05	0.497741701096049	8.56802505106532e-06	Zooplankton_small	1
+Bosmines	heterotroph-cladocera	6	2021-09	nutHigh_noFishing	8.44706380809416	4.2500237214647e-05	0.297354699159488	5.03136216088748e-06	Zooplankton_small	1
+Bosmines	heterotroph-cladocera	7	2021-09	nutLow_Fishing	13.5672150874668	6.02873484939619e-05	0.29204583320848	4.44360527236384e-06	Zooplankton_small	1
+Bosmines	heterotroph-cladocera	8	2021-09	nutHigh_Fishing	150.771189514144	0.000569493313360442	0.292322963494001	3.7772024960181e-06	Zooplankton_small	1
+Bosmines	heterotroph-cladocera	9	2021-09	nutHigh_noFishing	13.996334870484	5.79485858735832e-05	0.338292446905884	4.14026860673272e-06	Zooplankton_small	1
+Bosmines	heterotroph-cladocera	10	2021-09	nutLow_noFishing	31.7143087855297	0.000183153479922346	0.321751595283562	5.77510552605559e-06	Zooplankton_small	1
+Bosmines	heterotroph-cladocera	11	2021-09	nutHigh_Fishing	183.699660278088	0.000301250486864915	0.243532761618481	1.63990769721009e-06	Zooplankton_small	1
+Bosmines	heterotroph-cladocera	12	2021-09	nutLow_Fishing	267.223918759047	0.00118601400321891	0.303922626306519	4.43827786347345e-06	Zooplankton_small	1
+Bosmines	heterotroph-cladocera	13	2021-09	nutLow_Fishing	40.2279062027971	0.000176650608342259	0.332544810023604	4.39124540690054e-06	Zooplankton_small	1
+Bosmines	heterotroph-cladocera	14	2021-09	nutHigh_Fishing	209.871790751616	0.000984393990322445	0.305811802636136	4.69045404719246e-06	Zooplankton_small	1
+Bosmines	heterotroph-cladocera	15	2021-09	nutLow_noFishing	46.210781714314	0.000226773586934408	0.327071496814163	4.90737396169527e-06	Zooplankton_small	1
+Bosmines	heterotroph-cladocera	16	2021-09	nutHigh_noFishing	67.2765346050379	0.000260108035169671	0.292397315940273	3.8662519806749e-06	Zooplankton_small	1
+Hexarthra	heterotroph-rotifera	1	2021-09	nutHigh_Fishing	66.5009520622704	0.000138191631047378	0.237321451320904	2.07803988908276e-06	Zooplankton_small	1
+Hexarthra	heterotroph-rotifera	2	2021-09	nutLow_Fishing	70.1197313942412	0.000225693302191837	0.28701167817236	3.21868463703745e-06	Zooplankton_small	1
+Hexarthra	heterotroph-rotifera	3	2021-09	nutHigh_noFishing	26.4905779286837	8.03656909135779e-05	0.281061496454069	3.03374622969471e-06	Zooplankton_small	1
+Hexarthra	heterotroph-rotifera	4	2021-09	nutLow_noFishing	108.424765387541	0.000101262502340166	0.189296340662238	9.33942554343789e-07	Zooplankton_small	1
+Hexarthra	heterotroph-rotifera	5	2021-09	nutLow_noFishing	57.424139657177	9.29256593907838e-05	0.223936020058109	1.61823337616465e-06	Zooplankton_small	1
+Hexarthra	heterotroph-rotifera	6	2021-09	nutHigh_noFishing	36.186719718448	7.4568531956743e-05	0.263054050496378	2.06066016861782e-06	Zooplankton_small	1
+Hexarthra	heterotroph-rotifera	7	2021-09	nutLow_Fishing	12.5003736837068	2.07127806916556e-05	0.2540948390482	1.6569729206298e-06	Zooplankton_small	1
+Hexarthra	heterotroph-rotifera	8	2021-09	nutHigh_Fishing	49.9141371545158	0.000134561391313562	0.271602142537025	2.69585730585724e-06	Zooplankton_small	1
+Hexarthra	heterotroph-rotifera	9	2021-09	nutHigh_noFishing	1.38358514582987	3.88594104543694e-06	0.316558333333333	2.80860275e-06	Zooplankton_small	1
+Hexarthra	heterotroph-rotifera	10	2021-09	nutLow_noFishing	131.621447028424	0.000266058543440461	0.253435337934561	2.02139202574642e-06	Zooplankton_small	1
+Hexarthra	heterotroph-rotifera	11	2021-09	nutHigh_Fishing	28.1111743882058	5.12057779492884e-05	0.287242162222351	1.82154531298315e-06	Zooplankton_small	1
+Hexarthra	heterotroph-rotifera	12	2021-09	nutLow_Fishing	163.382502565285	0.000326014505905314	0.236885717379321	1.99540648959667e-06	Zooplankton_small	1
+Hexarthra	heterotroph-rotifera	13	2021-09	nutLow_Fishing	405.317031389929	0.000816290677565851	0.249618319309869	2.01395602540213e-06	Zooplankton_small	1
+Hexarthra	heterotroph-rotifera	14	2021-09	nutHigh_Fishing	298.311708430479	0.000836747603479528	0.274283371237305	2.8049438886658e-06	Zooplankton_small	1
+Hexarthra	heterotroph-rotifera	15	2021-09	nutLow_noFishing	5.27593630408305	2.32946787825629e-05	0.333993268839104	4.41526914654659e-06	Zooplankton_small	1
+Hexarthra	heterotroph-rotifera	16	2021-09	nutHigh_noFishing	130.710612483356	0.00025985721570843	0.266502504206485	1.9880345656059e-06	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	1	2021-09	nutHigh_Fishing	40.9713636957928	6.00635445238012e-06	0.114692588992679	1.46598841497602e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	2	2021-09	nutLow_Fishing	240.404910993146	6.28576642890414e-05	0.139644721545357	2.61465807954453e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	3	2021-09	nutHigh_noFishing	931.329961492122	0.000240788025609452	0.14777102139462	2.58542123162961e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	4	2021-09	nutLow_noFishing	176.621582068488	4.76932297912486e-05	0.171655906846452	2.70030588746254e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	5	2021-09	nutLow_noFishing	104.491169989581	2.34211270934217e-05	0.147965501833064	2.24144557820121e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	6	2021-09	nutHigh_noFishing	164.557739783058	4.13207849166693e-05	0.137663775024631	2.51102044614516e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	7	2021-09	nutLow_Fishing	82.543531492795	1.51916765456386e-05	0.122334356492012	1.84044422026754e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	8	2021-09	nutHigh_Fishing	242.626095774541	6.01456602895251e-05	0.13575123362202	2.47894440610441e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	9	2021-09	nutHigh_noFishing	14.6057711847186	2.56913574716634e-06	0.144219710144928	1.75898671468599e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	10	2021-09	nutLow_noFishing	135.564311318843	2.76312638330056e-05	0.129341832038371	2.03824026871038e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	11	2021-09	nutHigh_Fishing	165.799559521472	3.37242628196054e-05	0.131466350637126	2.03403814322184e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	12	2021-09	nutLow_Fishing	1160.44268566135	0.000222468056797341	0.129019324096189	1.91709646280854e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	13	2021-09	nutLow_Fishing	218.948506234215	5.26180723520719e-05	0.126465303875105	2.40321677718069e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	14	2021-09	nutHigh_Fishing	1630.9789962891	0.00061661564023877	0.155736882573567	3.22583630001548e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	15	2021-09	nutLow_noFishing	1857.31304756841	0.000482472635245781	0.148506430791622	2.58903589868493e-07	Zooplankton_small	1
+Keratella cochlearis	heterotroph-rotifera	16	2021-09	nutHigh_noFishing	4476.41427045193	0.00117635709079478	0.149069269744573	2.6344150832828e-07	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	1	2021-09	nutHigh_Fishing	278.153785888091	0.000630253374943011	0.221085021046218	2.26584503579822e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	2	2021-09	nutLow_Fishing	1607.47271972762	0.00229962194887178	0.193318546147597	1.43058225539369e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	3	2021-09	nutHigh_noFishing	419.098785411363	0.000806114744709579	0.209718029181206	1.92344805752263e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	4	2021-09	nutLow_noFishing	146.564779301327	0.000243506894051924	0.209919128355246	1.66142844967747e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	5	2021-09	nutLow_noFishing	1099.4340194244	0.00183782246033092	0.203388357053181	1.67160777987668e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	6	2021-09	nutHigh_noFishing	370.918213101784	0.000727911314440102	0.212530100740944	1.96245772984018e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	7	2021-09	nutLow_Fishing	750.114829012749	0.00116376161678816	0.199727263751715	1.55144462124529e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	8	2021-09	nutHigh_Fishing	444.460567397247	0.00108397676373223	0.232730876148366	2.4388592447694e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	9	2021-09	nutHigh_noFishing	9.55078854381527	3.4846440840844e-05	0.298201489118732	3.64854071273615e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	10	2021-09	nutLow_noFishing	276.532891903531	0.000608208650571571	0.231462421705803	2.19940798501375e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	11	2021-09	nutHigh_Fishing	126.65784543515	0.00019421571789466	0.206410665636308	1.5333887705685e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	12	2021-09	nutLow_Fishing	1018.44706544599	0.00161829337209484	0.204496109112721	1.58898132951678e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	13	2021-09	nutLow_Fishing	823.031055402955	0.00144559383261183	0.205630834457592	1.75642683604942e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	14	2021-09	nutHigh_Fishing	71.3849455979308	0.000195110869413675	0.240496140235795	2.73322151861849e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	15	2021-09	nutLow_noFishing	753.887702624565	0.00123432666267612	0.207138620726634	1.63728186357062e-06	Zooplankton_small	1
+Nauplius de copepodes	heterotroph-copepoda	16	2021-09	nutHigh_noFishing	522.29049482351	0.00100690877961906	0.227447311215382	1.92787115522619e-06	Zooplankton_small	1
+Pompholyx	heterotroph-rotifera	1	2021-09	nutHigh_Fishing	2009.24552711742	0.00197055663477389	0.153170738333123	9.8074456714156e-07	Zooplankton_small	0.938150272967886
+Pompholyx	heterotroph-rotifera	2	2021-09	nutLow_Fishing	142.338162926398	0.000160757777573223	0.158729038109408	1.12940742151034e-06	Zooplankton_small	0.938150272967886
+Pompholyx	heterotroph-rotifera	3	2021-09	nutHigh_noFishing	21.6019629427451	1.95408930534092e-05	0.154103679286769	9.04588768400414e-07	Zooplankton_small	0.938150272967886
+Pompholyx	heterotroph-rotifera	4	2021-09	nutLow_noFishing	5.2330640096828	9.7748862172659e-06	0.16442406662014	1.86790878139066e-06	Zooplankton_small	0.938150272967886
+Pompholyx	heterotroph-rotifera	5	2021-09	nutLow_noFishing	288.50770943877	0.000286016204418503	0.157286459999565	9.91364164842895e-07	Zooplankton_small	0.938150272967886
+Pompholyx	heterotroph-rotifera	6	2021-09	nutHigh_noFishing	140.464629660877	0.000154369770941812	0.160582157213773	1.09899389842486e-06	Zooplankton_small	0.938150272967886
+Pompholyx	heterotroph-rotifera	7	2021-09	nutLow_Fishing	16.7325787991417	5.86581206135677e-06	0.10412252091676	3.5056234497803e-07	Zooplankton_small	0.938150272967886
+Pompholyx	heterotroph-rotifera	8	2021-09	nutHigh_Fishing	19.5526098133962	1.27404063557424e-05	0.122475186203801	6.51596205178377e-07	Zooplankton_small	0.938150272967886
+Pompholyx	heterotroph-rotifera	9	2021-09	nutHigh_noFishing	8.97514055408792	9.73137025940414e-06	0.166325550314465	1.08425825765723e-06	Zooplankton_small	0.938150272967886
+Pompholyx	heterotroph-rotifera	10	2021-09	nutLow_noFishing	83.3432290875006	2.71618809010876e-05	0.109779786989499	3.2590387003809e-07	Zooplankton_small	0.938150272967886
+Pompholyx	heterotroph-rotifera	12	2021-09	nutLow_Fishing	46.9680859948915	1.7311676982218e-05	0.106483570089381	3.68583829115388e-07	Zooplankton_small	0.938150272967886
+Pompholyx	heterotroph-rotifera	13	2021-09	nutLow_Fishing	110.326272967059	9.70535635338759e-05	0.149446723795929	8.79695841468825e-07	Zooplankton_small	0.938150272967886
+Pompholyx	heterotroph-rotifera	14	2021-09	nutHigh_Fishing	146.863759247745	0.000122973160152694	0.15320824139093	8.37328152177082e-07	Zooplankton_small	0.938150272967886
+Pompholyx	heterotroph-rotifera	15	2021-09	nutLow_noFishing	23.8237045860631	6.0370348809642e-05	0.151415868055556	2.53404539128472e-06	Zooplankton_small	0.938150272967886
+Pompholyx	heterotroph-rotifera	16	2021-09	nutHigh_noFishing	27.3865414710485	8.0409946400626e-06	0.0966642857142857	2.93611175714286e-07	Zooplankton_small	0.938150272967886
+Trichocerca	heterotroph-rotifera	1	2021-09	nutHigh_Fishing	18.8917443159193	2.52426765335059e-05	0.235484694185914	1.33617500382084e-06	Zooplankton_small	0.909944503389253
+Trichocerca	heterotroph-rotifera	3	2021-09	nutHigh_noFishing	4.49877586477241	5.83435151108022e-06	0.233092703781614	1.29687534708408e-06	Zooplankton_small	0.909944503389253
+Trichocerca	heterotroph-rotifera	5	2021-09	nutLow_noFishing	25.3801357095831	4.46282319603215e-05	0.251423978723043	1.75839217216914e-06	Zooplankton_small	0.909944503389253
+Trichocerca	heterotroph-rotifera	6	2021-09	nutHigh_noFishing	14.0832837494659	1.94359767163265e-05	0.231655674971775	1.38007421153207e-06	Zooplankton_small	0.909944503389253
+Trichocerca	heterotroph-rotifera	7	2021-09	nutLow_Fishing	4.71702750711345	5.92470409832966e-06	0.246179965680098	1.25602492022677e-06	Zooplankton_small	0.909944503389253
+Trichocerca	heterotroph-rotifera	8	2021-09	nutHigh_Fishing	19.6841575735812	3.71553675539939e-05	0.242878736386935	1.88757722625943e-06	Zooplankton_small	0.909944503389253
+Trichocerca	heterotroph-rotifera	9	2021-09	nutHigh_noFishing	3.95225459562169	8.00511888251567e-06	0.309892770637862	2.02545627788851e-06	Zooplankton_small	0.909944503389253
+Trichocerca	heterotroph-rotifera	10	2021-09	nutLow_noFishing	27.5759043927649	8.35268991986299e-05	0.322450244021474	3.02898131676672e-06	Zooplankton_small	0.909944503389253
+Trichocerca	heterotroph-rotifera	11	2021-09	nutHigh_Fishing	3.59822261671686	7.51774322330246e-06	0.341756172376874	2.08929352741435e-06	Zooplankton_small	0.909944503389253
+Trichocerca	heterotroph-rotifera	12	2021-09	nutLow_Fishing	18.6844033221186	2.85247884489193e-05	0.26368042155029	1.52666306529316e-06	Zooplankton_small	0.909944503389253
+Trichocerca	heterotroph-rotifera	13	2021-09	nutLow_Fishing	0.941619585687382	2.20028698681733e-06	0.30225	2.33670478e-06	Zooplankton_small	0.909944503389253
+Trichocerca	heterotroph-rotifera	14	2021-09	nutHigh_Fishing	6.87027288372266	2.95383688975443e-05	0.333163196358268	4.29944623706693e-06	Zooplankton_small	0.909944503389253
+Trichocerca	heterotroph-rotifera	15	2021-09	nutLow_noFishing	13.5184560350705	3.32842833835723e-05	0.267130404709104	2.46213645235993e-06	Zooplankton_small	0.909944503389253
+Trichocerca	heterotroph-rotifera	16	2021-09	nutHigh_noFishing	24.871097252792	8.96882644601624e-05	0.334375092696917	3.60612415079893e-06	Zooplankton_small	0.909944503389253
+Calanoides	heterotroph-copepoda	2	2021-09	nutLow_Fishing	3.82914108404304	0.000756498616927291	1.4070702247537	0.000197563526734443	Zooplankton_large	0.888899413117972
+Calanoides	heterotroph-copepoda	3	2021-09	nutHigh_noFishing	12.3731160920738	0.0013873153334693	1.13364036538082	0.000112123358670983	Zooplankton_large	0.888899413117972
+Calanoides	heterotroph-copepoda	4	2021-09	nutLow_noFishing	2.55588460941097	0.000157281552181642	0.842046673341325	6.15370316807414e-05	Zooplankton_large	0.888899413117972
+Calanoides	heterotroph-copepoda	5	2021-09	nutLow_noFishing	120.93653250774	0.0141495130501213	1.11167499277366	0.000116999493508842	Zooplankton_large	0.888899413117972
+Calanoides	heterotroph-copepoda	6	2021-09	nutHigh_noFishing	11.0501731065207	0.00165479334946108	1.27358297266197	0.000149752708261609	Zooplankton_large	0.888899413117972
+Calanoides	heterotroph-copepoda	7	2021-09	nutLow_Fishing	0.0767341927562922	2.08836615408226e-06	1.02885	2.721558772e-05	Zooplankton_large	0.888899413117972
+Calanoides	heterotroph-copepoda	8	2021-09	nutHigh_Fishing	26.9831120562484	0.00274247171334547	1.01846961556098	0.000101636598018367	Zooplankton_large	0.888899413117972
+Calanoides	heterotroph-copepoda	9	2021-09	nutHigh_noFishing	32.8292970041268	0.00350522292906193	1.08540608268233	0.00010677118454962	Zooplankton_large	0.888899413117972
+Calanoides	heterotroph-copepoda	10	2021-09	nutLow_noFishing	11.0895779500431	0.000761980036511157	0.872802284789643	6.87113648457828e-05	Zooplankton_large	0.888899413117972
+Calanoides	heterotroph-copepoda	11	2021-09	nutHigh_Fishing	13.2670012166153	0.000724904360704202	0.91512183938294	5.46396543475361e-05	Zooplankton_large	0.888899413117972
+Calanoides	heterotroph-copepoda	12	2021-09	nutLow_Fishing	24.371063086256	0.000677831338726372	0.669472377133009	2.78129573719183e-05	Zooplankton_large	0.888899413117972
+Calanoides	heterotroph-copepoda	13	2021-09	nutLow_Fishing	4.67298981465221	9.30290864400864e-05	0.648007654534096	1.9907829918309e-05	Zooplankton_large	0.888899413117972
+Calanoides	heterotroph-copepoda	15	2021-09	nutLow_noFishing	13.0615688872341	0.00103651089106292	0.927999938814335	7.93557726496365e-05	Zooplankton_large	0.888899413117972
+Calanoides	heterotroph-copepoda	16	2021-09	nutHigh_noFishing	5.78703703703704	0.000589056893321759	0.99829	0.000101789031166	Zooplankton_large	0.888899413117972
+Ceriodaphnies	heterotroph-cladocera	1	2021-09	nutHigh_Fishing	140.87133654421	0.00110305244647595	0.382588610563076	7.83021211791919e-06	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	2	2021-09	nutLow_Fishing	84.8199549179941	0.000741944273834293	0.368413961878574	8.74728446332731e-06	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	3	2021-09	nutHigh_noFishing	75.7867519682958	0.000597919353530151	0.380929135730583	7.88949701631601e-06	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	4	2021-09	nutLow_noFishing	7.30290263965516	6.06555234383286e-05	0.358829184970539	8.30567329611732e-06	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	5	2021-09	nutLow_noFishing	584.174428787109	0.00679361471947757	0.440109423592192	1.16294284458544e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	6	2021-09	nutHigh_noFishing	322.150984596002	0.00332452712946737	0.406601973822799	1.03197795084704e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	7	2021-09	nutLow_Fishing	17.477101703804	0.00013644614156243	0.358161553185126	7.80713781237148e-06	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	8	2021-09	nutHigh_Fishing	144.398863919382	0.00103951680266333	0.365846637212769	7.19892646277112e-06	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	9	2021-09	nutHigh_noFishing	173.568886834701	0.00310446604281978	0.537001418221592	1.78860745115934e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	10	2021-09	nutLow_noFishing	475.647340654608	0.00580247952050906	0.469587040150995	1.21991211230645e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	11	2021-09	nutHigh_Fishing	68.0657357517704	0.000604023245727573	0.384071799227417	8.87411616221106e-06	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	12	2021-09	nutLow_Fishing	145.741735873636	0.00106270653265335	0.373761852322104	7.29171041008292e-06	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	13	2021-09	nutLow_Fishing	13.5226160015869	8.50585093015529e-05	0.371243295127238	6.29009278172e-06	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	14	2021-09	nutHigh_Fishing	19.0271671979016	0.000118378081990837	0.324380539314816	6.22152949830033e-06	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	15	2021-09	nutLow_noFishing	203.31024708252	0.00272351203491612	0.468827643717306	1.33958424329232e-05	Zooplankton_large	1
+Ceriodaphnies	heterotroph-cladocera	16	2021-09	nutHigh_noFishing	67.9898304393902	0.000462139021681688	0.31559726283789	6.79717861767083e-06	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	1	2021-09	nutHigh_Fishing	54.0911808368431	0.000439694172661316	0.474161662656263	8.12875899284911e-06	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	2	2021-09	nutLow_Fishing	15.6313367097681	0.000322152390100291	0.674394788021344	2.06093948381891e-05	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	3	2021-09	nutHigh_noFishing	81.4767995577847	0.00103363432272121	0.547264107362641	1.26862410935537e-05	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	4	2021-09	nutLow_noFishing	20.3049542160995	0.000279276053697192	0.575317279135596	1.37540843837884e-05	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	5	2021-09	nutLow_noFishing	243.020149092775	0.00323718421586398	0.552929512425163	1.33206412223381e-05	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	6	2021-09	nutHigh_noFishing	27.9039182516355	0.000372915857061488	0.561356354477041	1.33642828830904e-05	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	7	2021-09	nutLow_Fishing	2.45396964781546	5.09995468815935e-05	0.663177316851713	2.07824684901843e-05	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	8	2021-09	nutHigh_Fishing	129.088277742654	0.00115281886634319	0.490262482364366	8.93046902865503e-06	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	9	2021-09	nutHigh_noFishing	13.1060414557011	0.000427128979478927	0.693937020271326	3.25902356499206e-05	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	10	2021-09	nutLow_noFishing	93.0232558139535	0.00131072970587223	0.593174420988475	1.40903443381264e-05	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	11	2021-09	nutHigh_Fishing	46.7008074041713	0.000760105089159565	0.605939974311699	1.62760588394382e-05	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	12	2021-09	nutLow_Fishing	59.9438331485229	0.000760604048711497	0.548034774865355	1.26886121350789e-05	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	13	2021-09	nutLow_Fishing	65.0043200914058	0.000451070379834872	0.461001424643672	6.93908311325461e-06	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	14	2021-09	nutHigh_Fishing	65.9292272864768	0.000619137292270261	0.502867514158258	9.39093809760541e-06	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	15	2021-09	nutLow_noFishing	30.7335378161599	0.000587348244750148	0.628540927312843	1.91109871002653e-05	Zooplankton_large	1
+Cyclopoides	heterotroph-copepoda	16	2021-09	nutHigh_noFishing	89.6375098502758	0.000881247220339342	0.523686833028083	9.83123272624725e-06	Zooplankton_large	1
+roach_size_1	zooplanktivore	1	2021-09	nutHigh_Fishing	0.024	0.0244	45.7222222222222	1.01666666666667	fish	0.884197756382585
+roach_size_1	zooplanktivore	2	2021-09	nutLow_Fishing	0.392	1.07324931696133	48.3916643103741	2.73788091061565	fish	0.884197756382585
+roach_size_1	zooplanktivore	3	2021-09	nutHigh_noFishing	0.00666666666666667	0.0164	59.8	2.46	fish	0.884197756382585
+roach_size_1	zooplanktivore	5	2021-09	nutLow_noFishing	0.112	0.245733333333333	49.4285714285714	2.19404761904762	fish	0.884197756382585
+roach_size_1	zooplanktivore	6	2021-09	nutHigh_noFishing	0.104	0.116395777748	46.4926931548718	1.11919017065385	fish	0.884197756382585
+roach_size_1	zooplanktivore	7	2021-09	nutLow_Fishing	0.012	0.0146666666666667	48	1.22222222222222	fish	0.884197756382585
+roach_size_1	zooplanktivore	8	2021-09	nutHigh_Fishing	0.00266666666666667	0.00213333333333333	43.5	0.8	fish	0.884197756382585
+roach_size_1	zooplanktivore	9	2021-09	nutHigh_noFishing	0.00133333333333333	0.00133333333333333	45	1	fish	0.884197756382585
+roach_size_1	zooplanktivore	11	2021-09	nutHigh_Fishing	0.00533333333333333	0.008	51.5	1.5	fish	0.884197756382585
+roach_size_1	zooplanktivore	12	2021-09	nutLow_Fishing	0.0626666666666667	0.0952	48.1489361702128	1.51914893617021	fish	0.884197756382585
+roach_size_1	zooplanktivore	13	2021-09	nutLow_Fishing	1.07466666666667	0.728443364618667	39.7743410618238	0.677831914967742	fish	0.884197756382585
+roach_size_1	zooplanktivore	14	2021-09	nutHigh_Fishing	0.434666666666667	0.552580501966667	44.7560683730982	1.27127416096626	fish	0.884197756382585
+roach_size_1	zooplanktivore	15	2021-09	nutLow_noFishing	0.108	0.1676	51.7654320987654	1.55185185185185	fish	0.884197756382585
+roach_size_1	zooplanktivore	16	2021-09	nutHigh_noFishing	0.44	0.513416015356	45.1028033515758	1.16685458035455	fish	0.884197756382585
+roach_size_2	zooplanktivore	1	2021-09	nutHigh_Fishing	0.0946666666666667	1.74133333333333	107.985915492958	18.3943661971831	fish	0.84597403150822
+roach_size_2	zooplanktivore	2	2021-09	nutLow_Fishing	0.214666666666667	1.71537226021333	85.3090564953416	7.99086456621118	fish	0.84597403150822
+roach_size_2	zooplanktivore	3	2021-09	nutHigh_noFishing	0.044	0.3	81.4545454545455	6.81818181818182	fish	0.84597403150822
+roach_size_2	zooplanktivore	5	2021-09	nutLow_noFishing	0.00133333333333333	0.00573333333333333	70	4.3	fish	0.84597403150822
+roach_size_2	zooplanktivore	6	2021-09	nutHigh_noFishing	0.00133333333333333	0.00666666666666667	78	5	fish	0.84597403150822
+roach_size_2	zooplanktivore	7	2021-09	nutLow_Fishing	0.112	1.6604	101.880952380952	14.825	fish	0.84597403150822
+roach_size_2	zooplanktivore	8	2021-09	nutHigh_Fishing	0.0826666666666667	1.03733333333333	98.2096774193548	12.5483870967742	fish	0.84597403150822
+roach_size_2	zooplanktivore	11	2021-09	nutHigh_Fishing	0.0226666666666667	0.518666666666667	117.352941176471	22.8823529411765	fish	0.84597403150822
+roach_size_2	zooplanktivore	12	2021-09	nutLow_Fishing	0.0906666666666667	0.9156	88.4705882352941	10.0985294117647	fish	0.84597403150822
+roach_size_2	zooplanktivore	13	2021-09	nutLow_Fishing	0.00133333333333333	0.024	109	18	fish	0.84597403150822
+roach_size_2	zooplanktivore	14	2021-09	nutHigh_Fishing	0.00266666666666667	0.0128	74	4.8	fish	0.84597403150822
+roach_size_2	zooplanktivore	15	2021-09	nutLow_noFishing	0.00266666666666667	0.028	94.5	10.5	fish	0.84597403150822
+roach_size_2	zooplanktivore	16	2021-09	nutHigh_noFishing	0.00666666666666667	0.148	76.6	22.2	fish	0.84597403150822
+roach_size_3	zooplanktivore	1	2021-09	nutHigh_Fishing	0.08	5.64533333333333	164.2	70.5666666666667	fish	1
+roach_size_3	zooplanktivore	2	2021-09	nutLow_Fishing	0.0506666666666667	3.43466666666667	159.447368421053	67.7894736842105	fish	1
+roach_size_3	zooplanktivore	3	2021-09	nutHigh_noFishing	0.076	5.216	162.140350877193	68.6315789473684	fish	1
+roach_size_3	zooplanktivore	4	2021-09	nutLow_noFishing	0.164	11.948	165.528455284553	72.8536585365854	fish	1
+roach_size_3	zooplanktivore	5	2021-09	nutLow_noFishing	0.068	5.11733333333333	171.490196078431	75.2549019607843	fish	1
+roach_size_3	zooplanktivore	6	2021-09	nutHigh_noFishing	0.0666666666666667	4.076	159.92	61.14	fish	1
+roach_size_3	zooplanktivore	7	2021-09	nutLow_Fishing	0.150666666666667	8.01333333333333	157.548672566372	53.1858407079646	fish	1
+roach_size_3	zooplanktivore	8	2021-09	nutHigh_Fishing	0.0813333333333333	6.52666666666667	172.393442622951	80.2459016393443	fish	1
+roach_size_3	zooplanktivore	9	2021-09	nutHigh_noFishing	0.0626666666666667	3.66133333333333	156.595744680851	58.4255319148936	fish	1
+roach_size_3	zooplanktivore	10	2021-09	nutLow_noFishing	0.0453333333333333	2.37733333333333	149.441176470588	52.4411764705882	fish	1
+roach_size_3	zooplanktivore	11	2021-09	nutHigh_Fishing	0.188	7.72666666666667	143.163120567376	41.0992907801418	fish	1
+roach_size_3	zooplanktivore	12	2021-09	nutLow_Fishing	0.154666666666667	7.71466666666667	150.594827586207	49.8793103448276	fish	1
+roach_size_3	zooplanktivore	13	2021-09	nutLow_Fishing	0.0893333333333333	4.44266666666667	151.626865671642	49.7313432835821	fish	1
+roach_size_3	zooplanktivore	14	2021-09	nutHigh_Fishing	0.064	4.35866666666667	164.729166666667	68.1041666666667	fish	1
+roach_size_3	zooplanktivore	15	2021-09	nutLow_noFishing	0.0453333333333333	2.48133333333333	154.176470588235	54.7352941176471	fish	1
+roach_size_3	zooplanktivore	16	2021-09	nutHigh_noFishing	0.0586666666666667	4.09733333333333	163.227272727273	69.8409090909091	fish	1

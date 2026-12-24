@@ -1,0 +1,1361 @@
+date	samplingType	taxon	lakeNr	totDensity_nr_m3
+2019-07	Zooplankton_large	Bosmines	1	-0.03754254728229148
+2019-07	Zooplankton_large	Bosmines	2	-0.1618718235550307
+2019-07	Zooplankton_large	Bosmines	3	-0.0922114604249187
+2019-07	Zooplankton_large	Bosmines	4	-0.12356772025708396
+2019-07	Zooplankton_large	Bosmines	5	-0.1618718235550307
+2019-07	Zooplankton_large	Bosmines	6	-0.13389069732873574
+2019-07	Zooplankton_large	Bosmines	7	0.08792012449337339
+2019-07	Zooplankton_large	Bosmines	8	-0.1618718235550307
+2019-07	Zooplankton_large	Bosmines	9	-0.1618718235550307
+2019-07	Zooplankton_large	Bosmines	10	0.02303460443520508
+2019-07	Zooplankton_large	Bosmines	11	0.08195926612778795
+2019-07	Zooplankton_large	Bosmines	12	-0.1618718235550307
+2019-07	Zooplankton_large	Bosmines	13	-0.1618718235550307
+2019-07	Zooplankton_large	Bosmines	14	0.22504329879574303
+2019-07	Zooplankton_large	Bosmines	15	0.10235789632613546
+2019-07	Zooplankton_large	Bosmines	16	0.8381281764449693
+2019-07	Zooplankton_large	Calanoides	1	-0.43279148834245673
+2019-07	Zooplankton_large	Calanoides	2	0.5672085116575433
+2019-07	Zooplankton_large	Calanoides	3	0.5672085116575433
+2019-07	Zooplankton_large	Calanoides	4	-0.3555177021931671
+2019-07	Zooplankton_large	Calanoides	5	-0.43279148834245673
+2019-07	Zooplankton_large	Calanoides	6	0.05446285601847939
+2019-07	Zooplankton_large	Calanoides	7	-0.43279148834245673
+2019-07	Zooplankton_large	Calanoides	8	-0.43279148834245673
+2019-07	Zooplankton_large	Calanoides	9	0.06120401260926811
+2019-07	Zooplankton_large	Calanoides	10	0.4085429298837443
+2019-07	Zooplankton_large	Calanoides	11	0.16421818147525358
+2019-07	Zooplankton_large	Calanoides	12	0.5672085116575433
+2019-07	Zooplankton_large	Calanoides	13	-0.390749622695509
+2019-07	Zooplankton_large	Calanoides	14	-0.13904724753156283
+2019-07	Zooplankton_large	Calanoides	15	0.5672085116575433
+2019-07	Zooplankton_large	Calanoides	16	-0.3407815008268523
+2019-07	Zooplankton_large	Ceriodaphnies	1	0.1977532947121654
+2019-07	Zooplankton_large	Ceriodaphnies	2	-0.02509955166229183
+2019-07	Zooplankton_large	Ceriodaphnies	3	-0.04913240051377499
+2019-07	Zooplankton_large	Ceriodaphnies	4	0.1977532947121654
+2019-07	Zooplankton_large	Ceriodaphnies	5	0.1977532947121654
+2019-07	Zooplankton_large	Ceriodaphnies	6	0.1977532947121654
+2019-07	Zooplankton_large	Ceriodaphnies	7	0.1977532947121654
+2019-07	Zooplankton_large	Ceriodaphnies	8	0.1977532947121654
+2019-07	Zooplankton_large	Ceriodaphnies	9	0.1977532947121654
+2019-07	Zooplankton_large	Ceriodaphnies	10	0.1977532947121654
+2019-07	Zooplankton_large	Ceriodaphnies	11	0.1977532947121654
+2019-07	Zooplankton_large	Ceriodaphnies	12	0.11454746593256526
+2019-07	Zooplankton_large	Ceriodaphnies	13	-0.7691071472573854
+2019-07	Zooplankton_large	Ceriodaphnies	14	0.1977532947121654
+2019-07	Zooplankton_large	Ceriodaphnies	15	-0.44649460833293214
+2019-07	Zooplankton_large	Ceriodaphnies	16	-0.8022467052878346
+2019-07	Zooplankton_large	Cyclopoides	1	-0.12522980326982183
+2019-07	Zooplankton_large	Cyclopoides	2	-0.10658497192036384
+2019-07	Zooplankton_large	Cyclopoides	3	-0.12522980326982183
+2019-07	Zooplankton_large	Cyclopoides	4	-0.12522980326982183
+2019-07	Zooplankton_large	Cyclopoides	5	0.37544617690142834
+2019-07	Zooplankton_large	Cyclopoides	6	-0.12522980326982183
+2019-07	Zooplankton_large	Cyclopoides	7	0.0073504502124903115
+2019-07	Zooplankton_large	Cyclopoides	8	0.1512332943053881
+2019-07	Zooplankton_large	Cyclopoides	9	-0.12522980326982183
+2019-07	Zooplankton_large	Cyclopoides	10	-0.12522980326982183
+2019-07	Zooplankton_large	Cyclopoides	11	-0.12522980326982183
+2019-07	Zooplankton_large	Cyclopoides	12	-0.04991711353090254
+2019-07	Zooplankton_large	Cyclopoides	13	0.8747701967301782
+2019-07	Zooplankton_large	Cyclopoides	14	-0.12522980326982183
+2019-07	Zooplankton_large	Cyclopoides	15	-0.12522980326982183
+2019-07	Zooplankton_large	Cyclopoides	16	-0.12522980326982183
+2019-07	Zooplankton_small	Keratella cochlearis	1	0.0625
+2019-07	Zooplankton_small	Keratella cochlearis	2	0.0625
+2019-07	Zooplankton_small	Keratella cochlearis	3	0.0625
+2019-07	Zooplankton_small	Keratella cochlearis	4	0.0625
+2019-07	Zooplankton_small	Keratella cochlearis	5	0.0625
+2019-07	Zooplankton_small	Keratella cochlearis	6	0.0625
+2019-07	Zooplankton_small	Keratella cochlearis	7	0.0625
+2019-07	Zooplankton_small	Keratella cochlearis	8	0.0625
+2019-07	Zooplankton_small	Keratella cochlearis	9	0.0625
+2019-07	Zooplankton_small	Keratella cochlearis	10	0.0625
+2019-07	Zooplankton_small	Keratella cochlearis	11	0.0625
+2019-07	Zooplankton_small	Keratella cochlearis	12	-0.9375
+2019-07	Zooplankton_small	Keratella cochlearis	13	0.0625
+2019-07	Zooplankton_small	Keratella cochlearis	14	0.0625
+2019-07	Zooplankton_small	Keratella cochlearis	15	0.0625
+2019-07	Zooplankton_small	Keratella cochlearis	16	0.0625
+2019-07	Zooplankton_small	Nauplius de copepodes	1	-0.20468211118378976
+2019-07	Zooplankton_small	Nauplius de copepodes	2	0.07163210444055473
+2019-07	Zooplankton_small	Nauplius de copepodes	3	-0.20468211118378976
+2019-07	Zooplankton_small	Nauplius de copepodes	4	-0.20468211118378976
+2019-07	Zooplankton_small	Nauplius de copepodes	5	0.10849721080820296
+2019-07	Zooplankton_small	Nauplius de copepodes	6	-0.20468211118378976
+2019-07	Zooplankton_small	Nauplius de copepodes	7	0.21404068349600103
+2019-07	Zooplankton_small	Nauplius de copepodes	8	0.20350611559355064
+2019-07	Zooplankton_small	Nauplius de copepodes	9	-0.17512150442316785
+2019-07	Zooplankton_small	Nauplius de copepodes	10	0.07204797060577162
+2019-07	Zooplankton_small	Nauplius de copepodes	11	0.03190272713713502
+2019-07	Zooplankton_small	Nauplius de copepodes	12	0.7953178888162102
+2019-07	Zooplankton_small	Nauplius de copepodes	13	0.030338266117806906
+2019-07	Zooplankton_small	Nauplius de copepodes	14	-0.20468211118378976
+2019-07	Zooplankton_small	Nauplius de copepodes	15	-0.1949487909581807
+2019-07	Zooplankton_small	Nauplius de copepodes	16	-0.13380211571493572
+2019-07	Zooplankton_small	Trichocerca	1	0.004867533676459611
+2019-07	Zooplankton_small	Trichocerca	2	-0.044149468265458014
+2019-07	Zooplankton_small	Trichocerca	3	0.008532413073284312
+2019-07	Zooplankton_small	Trichocerca	4	-0.03551392301049392
+2019-07	Zooplankton_small	Trichocerca	5	-0.044149468265458014
+2019-07	Zooplankton_small	Trichocerca	6	0.05963891819840991
+2019-07	Zooplankton_small	Trichocerca	7	-0.044149468265458014
+2019-07	Zooplankton_small	Trichocerca	8	-0.044149468265458014
+2019-07	Zooplankton_small	Trichocerca	9	-0.044149468265458014
+2019-07	Zooplankton_small	Trichocerca	10	-0.044149468265458014
+2019-07	Zooplankton_small	Trichocerca	11	-0.044149468265458014
+2019-07	Zooplankton_small	Trichocerca	12	0.37425074786538276
+2019-07	Zooplankton_small	Trichocerca	13	-0.044149468265458014
+2019-07	Zooplankton_small	Trichocerca	14	0.02971899285153741
+2019-07	Zooplankton_small	Trichocerca	15	-0.044149468265458014
+2019-07	Zooplankton_small	Trichocerca	16	-0.044149468265458014
+2019-07	fish	perch_size_3	1	-0.037037083513196074
+2019-07	fish	perch_size_3	2	-0.037037083513196074
+2019-07	fish	perch_size_3	3	-0.037037083513196074
+2019-07	fish	perch_size_3	4	-0.037037083513196074
+2019-07	fish	perch_size_3	5	-0.037037083513196074
+2019-07	fish	perch_size_3	6	0.174230522120606
+2019-07	fish	perch_size_3	7	-0.037037083513196074
+2019-07	fish	perch_size_3	8	0.1268973427163125
+2019-07	fish	perch_size_3	9	-0.037037083513196074
+2019-07	fish	perch_size_3	10	-0.037037083513196074
+2019-07	fish	perch_size_3	11	-0.037037083513196074
+2019-07	fish	perch_size_3	12	-0.037037083513196074
+2019-07	fish	perch_size_3	13	-0.037037083513196074
+2019-07	fish	perch_size_3	14	-0.037037083513196074
+2019-07	fish	perch_size_3	15	0.1803542208346305
+2019-07	fish	perch_size_3	16	-0.037037083513196074
+2019-07	fish	roach_size_1	1	-0.17747609629156788
+2019-07	fish	roach_size_1	2	-0.3942318895179491
+2019-07	fish	roach_size_1	3	-0.1785456150081451
+2019-07	fish	roach_size_1	4	-0.35904521210725826
+2019-07	fish	roach_size_1	5	-0.4138397326552039
+2019-07	fish	roach_size_1	6	-0.4138397326552039
+2019-07	fish	roach_size_1	7	-0.2320215508370219
+2019-07	fish	roach_size_1	8	-0.4138397326552039
+2019-07	fish	roach_size_1	9	0.5861602673447961
+2019-07	fish	roach_size_1	10	0.5861602673447961
+2019-07	fish	roach_size_1	11	0.19400340459969612
+2019-07	fish	roach_size_1	12	0.5861602673447961
+2019-07	fish	roach_size_1	13	-0.12812544694091882
+2019-07	fish	roach_size_1	14	0.5861602673447961
+2019-07	fish	roach_size_1	15	-0.4138397326552039
+2019-07	fish	roach_size_1	16	0.5861602673447961
+2019-07	fish	roach_size_3	1	0.1600463180977807
+2019-07	fish	roach_size_3	2	0.1600463180977807
+2019-07	fish	roach_size_3	3	0.1600463180977807
+2019-07	fish	roach_size_3	4	0.1600463180977807
+2019-07	fish	roach_size_3	5	0.1600463180977807
+2019-07	fish	roach_size_3	6	0.1600463180977807
+2019-07	fish	roach_size_3	7	0.1600463180977807
+2019-07	fish	roach_size_3	8	0.1600463180977807
+2019-07	fish	roach_size_3	9	-0.5300945269726423
+2019-07	fish	roach_size_3	10	-0.3599536819022181
+2019-07	fish	roach_size_3	11	0.1600463180977807
+2019-07	fish	roach_size_3	12	0.10876426681572293
+2019-07	fish	roach_size_3	13	0.1600463180977807
+2019-07	fish	roach_size_3	14	-0.7130423669175103
+2019-07	fish	roach_size_3	15	0.1600463180977807
+2019-07	fish	roach_size_3	16	-0.2661831900989394
+2019-07	phytoplankton	Botryococcus braunii	1	-0.01562683285896096
+2019-07	phytoplankton	Botryococcus braunii	2	-0.014961533751570597
+2019-07	phytoplankton	Botryococcus braunii	3	-0.01562683285896096
+2019-07	phytoplankton	Botryococcus braunii	4	-0.01562683285896096
+2019-07	phytoplankton	Botryococcus braunii	5	0.10606628883416072
+2019-07	phytoplankton	Botryococcus braunii	6	-0.01562683285896096
+2019-07	phytoplankton	Botryococcus braunii	7	-0.01562683285896096
+2019-07	phytoplankton	Botryococcus braunii	8	-0.01562683285896096
+2019-07	phytoplankton	Botryococcus braunii	9	-0.01562683285896096
+2019-07	phytoplankton	Botryococcus braunii	10	0.01856120132907323
+2019-07	phytoplankton	Botryococcus braunii	11	-0.01562683285896096
+2019-07	phytoplankton	Botryococcus braunii	12	-0.01562683285896096
+2019-07	phytoplankton	Botryococcus braunii	13	0.0728085412906989
+2019-07	phytoplankton	Botryococcus braunii	14	-0.01562683285896096
+2019-07	phytoplankton	Botryococcus braunii	15	-0.013802930620120963
+2019-07	phytoplankton	Botryococcus braunii	16	-0.012403238492631698
+2019-07	phytoplankton	Ceratium hirundinella	1	0.3523487792585247
+2019-07	phytoplankton	Ceratium hirundinella	2	-0.6396676314527909
+2019-07	phytoplankton	Ceratium hirundinella	3	0.3523487792585247
+2019-07	phytoplankton	Ceratium hirundinella	4	-0.6453532004476581
+2019-07	phytoplankton	Ceratium hirundinella	5	0.3523487792585247
+2019-07	phytoplankton	Ceratium hirundinella	6	-0.4190648640814485
+2019-07	phytoplankton	Ceratium hirundinella	7	0.3523487792585247
+2019-07	phytoplankton	Ceratium hirundinella	8	0.3523487792585247
+2019-07	phytoplankton	Ceratium hirundinella	9	0.26583858163721596
+2019-07	phytoplankton	Ceratium hirundinella	10	0.3523487792585247
+2019-07	phytoplankton	Ceratium hirundinella	11	0.3523487792585247
+2019-07	phytoplankton	Ceratium hirundinella	12	-0.6454190337530846
+2019-07	phytoplankton	Ceratium hirundinella	13	0.3523487792585247
+2019-07	phytoplankton	Ceratium hirundinella	14	0.3523487792585247
+2019-07	phytoplankton	Ceratium hirundinella	15	-0.49535538379833544
+2019-07	phytoplankton	Ceratium hirundinella	16	-0.5921174814306212
+2019-07	phytoplankton	Closterium acutum var. variabile	1	-0.4944330851538389
+2019-07	phytoplankton	Closterium acutum var. variabile	2	0.40105037540595756
+2019-07	phytoplankton	Closterium acutum var. variabile	3	0.2204392642948465
+2019-07	phytoplankton	Closterium acutum var. variabile	4	0.40105037540595756
+2019-07	phytoplankton	Closterium acutum var. variabile	5	-0.5199284605728784
+2019-07	phytoplankton	Closterium acutum var. variabile	6	0.40105037540595756
+2019-07	phytoplankton	Closterium acutum var. variabile	7	-0.5989496245940424
+2019-07	phytoplankton	Closterium acutum var. variabile	8	-0.4676705548266006
+2019-07	phytoplankton	Closterium acutum var. variabile	9	0.40105037540595756
+2019-07	phytoplankton	Closterium acutum var. variabile	10	-0.2873256929701108
+2019-07	phytoplankton	Closterium acutum var. variabile	11	-0.5822499152881812
+2019-07	phytoplankton	Closterium acutum var. variabile	12	0.40105037540595756
+2019-07	phytoplankton	Closterium acutum var. variabile	13	0.1875809876508555
+2019-07	phytoplankton	Closterium acutum var. variabile	14	-0.2648155463817519
+2019-07	phytoplankton	Closterium acutum var. variabile	15	0.40105037540595756
+2019-07	phytoplankton	Closterium acutum var. variabile	16	0.40105037540595756
+2019-07	phytoplankton	Elakatothrix gelatinosa	1	-0.12062419111382225
+2019-07	phytoplankton	Elakatothrix gelatinosa	2	-0.11215541100801486
+2019-07	phytoplankton	Elakatothrix gelatinosa	3	-0.12114581961254998
+2019-07	phytoplankton	Elakatothrix gelatinosa	4	-0.11832155267144863
+2019-07	phytoplankton	Elakatothrix gelatinosa	5	-0.042124655591385965
+2019-07	phytoplankton	Elakatothrix gelatinosa	6	-0.042087595401989294
+2019-07	phytoplankton	Elakatothrix gelatinosa	7	0.22617976178279886
+2019-07	phytoplankton	Elakatothrix gelatinosa	8	0.8022456532556671
+2019-07	phytoplankton	Elakatothrix gelatinosa	9	-0.1069158794566839
+2019-07	phytoplankton	Elakatothrix gelatinosa	10	0.08569178722505684
+2019-07	phytoplankton	Elakatothrix gelatinosa	11	-0.11825712262774149
+2019-07	phytoplankton	Elakatothrix gelatinosa	12	-0.11777649279550194
+2019-07	phytoplankton	Elakatothrix gelatinosa	13	-0.029717248183978556
+2019-07	phytoplankton	Elakatothrix gelatinosa	14	-0.015363696707522051
+2019-07	phytoplankton	Elakatothrix gelatinosa	15	-0.09025803519779461
+2019-07	phytoplankton	Elakatothrix gelatinosa	16	-0.07936950189508923
+2019-07	phytoplankton	Peridinium gatunense	1	0.0583934868162643
+2019-07	phytoplankton	Peridinium gatunense	2	-0.08410015186058048
+2019-07	phytoplankton	Peridinium gatunense	3	0.49923318147275286
+2019-07	phytoplankton	Peridinium gatunense	4	-0.08321924408128388
+2019-07	phytoplankton	Peridinium gatunense	5	-0.08410015186058048
+2019-07	phytoplankton	Peridinium gatunense	6	-0.03577046502388911
+2019-07	phytoplankton	Peridinium gatunense	7	0.0205510109301172
+2019-07	phytoplankton	Peridinium gatunense	8	0.21822542953476834
+2019-07	phytoplankton	Peridinium gatunense	9	-0.055459382479070354
+2019-07	phytoplankton	Peridinium gatunense	10	-0.08410015186058048
+2019-07	phytoplankton	Peridinium gatunense	11	-0.04700320110830297
+2019-07	phytoplankton	Peridinium gatunense	12	-0.08401511616578464
+2019-07	phytoplankton	Peridinium gatunense	13	-0.08410015186058048
+2019-07	phytoplankton	Peridinium gatunense	14	0.013665211267911134
+2019-07	phytoplankton	Peridinium gatunense	15	-0.08410015186058048
+2019-07	phytoplankton	Peridinium gatunense	16	-0.08410015186058048
+2019-07	phytoplankton	Trachelomonas volvocinopsis	1	-0.11785371644018883
+2019-07	phytoplankton	Trachelomonas volvocinopsis	2	-0.13275631416798642
+2019-07	phytoplankton	Trachelomonas volvocinopsis	3	0.2295186330084965
+2019-07	phytoplankton	Trachelomonas volvocinopsis	4	-0.13444465709609618
+2019-07	phytoplankton	Trachelomonas volvocinopsis	5	0.1055133420032055
+2019-07	phytoplankton	Trachelomonas volvocinopsis	6	-0.13570358921372572
+2019-07	phytoplankton	Trachelomonas volvocinopsis	7	0.21162199218162314
+2019-07	phytoplankton	Trachelomonas volvocinopsis	8	-0.004424519446283859
+2019-07	phytoplankton	Trachelomonas volvocinopsis	9	-0.12147364905785964
+2019-07	phytoplankton	Trachelomonas volvocinopsis	10	-0.06860957211970863
+2019-07	phytoplankton	Trachelomonas volvocinopsis	11	-0.06376591209098954
+2019-07	phytoplankton	Trachelomonas volvocinopsis	12	-0.13494103162064405
+2019-07	phytoplankton	Trachelomonas volvocinopsis	13	0.6508270230311722
+2019-07	phytoplankton	Trachelomonas volvocinopsis	14	-0.029921466308697783
+2019-07	phytoplankton	Trachelomonas volvocinopsis	15	-0.13570358921372572
+2019-07	phytoplankton	Trachelomonas volvocinopsis	16	-0.11788297344859094
+2020-06	Zooplankton_large	Bosmines	1	-0.016983865741510062
+2020-06	Zooplankton_large	Bosmines	2	-0.05895299066508636
+2020-06	Zooplankton_large	Bosmines	3	-0.1668256301189779
+2020-06	Zooplankton_large	Bosmines	4	0.45658853301620544
+2020-06	Zooplankton_large	Bosmines	5	-0.048480802361451
+2020-06	Zooplankton_large	Bosmines	6	-0.20967591469118424
+2020-06	Zooplankton_large	Bosmines	7	-0.2812929040016298
+2020-06	Zooplankton_large	Bosmines	8	-0.08854226132810758
+2020-06	Zooplankton_large	Bosmines	9	0.17312666878251204
+2020-06	Zooplankton_large	Bosmines	10	-0.2812929040016298
+2020-06	Zooplankton_large	Bosmines	11	0.34227211774646377
+2020-06	Zooplankton_large	Bosmines	12	-0.063913888811995
+2020-06	Zooplankton_large	Bosmines	13	-0.13891272923896011
+2020-06	Zooplankton_large	Bosmines	14	-0.07966136946472424
+2020-06	Zooplankton_large	Bosmines	15	0.7187070959983701
+2020-06	Zooplankton_large	Bosmines	16	-0.2561591551182949
+2020-06	Zooplankton_large	Calanoides	1	-0.030191691513640383
+2020-06	Zooplankton_large	Calanoides	2	-0.0325552942715503
+2020-06	Zooplankton_large	Calanoides	3	0.008219965207373552
+2020-06	Zooplankton_large	Calanoides	4	-0.0325552942715503
+2020-06	Zooplankton_large	Calanoides	5	0.0003332924540380075
+2020-06	Zooplankton_large	Calanoides	6	-0.0325552942715503
+2020-06	Zooplankton_large	Calanoides	7	0.005176454809276032
+2020-06	Zooplankton_large	Calanoides	8	0.02883288053564767
+2020-06	Zooplankton_large	Calanoides	9	-0.0325552942715503
+2020-06	Zooplankton_large	Calanoides	10	0.07226256706804998
+2020-06	Zooplankton_large	Calanoides	11	0.020649002810498737
+2020-06	Zooplankton_large	Calanoides	12	-0.02918576644648349
+2020-06	Zooplankton_large	Calanoides	13	-0.0325552942715503
+2020-06	Zooplankton_large	Calanoides	14	0.059716921067612956
+2020-06	Zooplankton_large	Calanoides	15	-0.0325552942715503
+2020-06	Zooplankton_large	Calanoides	16	0.059518139636928764
+2020-06	Zooplankton_large	Ceriodaphnies	1	0.013617409496925914
+2020-06	Zooplankton_large	Ceriodaphnies	2	0.013617409496925914
+2020-06	Zooplankton_large	Ceriodaphnies	3	0.013617409496925914
+2020-06	Zooplankton_large	Ceriodaphnies	4	0.013617409496925914
+2020-06	Zooplankton_large	Ceriodaphnies	5	0.013617409496925914
+2020-06	Zooplankton_large	Ceriodaphnies	6	0.013617409496925914
+2020-06	Zooplankton_large	Ceriodaphnies	7	0.013617409496925914
+2020-06	Zooplankton_large	Ceriodaphnies	8	0.013617409496925914
+2020-06	Zooplankton_large	Ceriodaphnies	9	0.013617409496925914
+2020-06	Zooplankton_large	Ceriodaphnies	10	0.013617409496925914
+2020-06	Zooplankton_large	Ceriodaphnies	11	0.013617409496925914
+2020-06	Zooplankton_large	Ceriodaphnies	12	0.013617409496925914
+2020-06	Zooplankton_large	Ceriodaphnies	13	0.013617409496925914
+2020-06	Zooplankton_large	Ceriodaphnies	14	0.013617409496925914
+2020-06	Zooplankton_large	Ceriodaphnies	15	-0.2042611424538895
+2020-06	Zooplankton_large	Ceriodaphnies	16	0.013617409496925914
+2020-06	Zooplankton_large	Cyclopoides	1	-0.03492202863321478
+2020-06	Zooplankton_large	Cyclopoides	2	-0.03492202863321478
+2020-06	Zooplankton_large	Cyclopoides	3	-0.03492202863321478
+2020-06	Zooplankton_large	Cyclopoides	4	0.13164313404256545
+2020-06	Zooplankton_large	Cyclopoides	5	-0.03492202863321478
+2020-06	Zooplankton_large	Cyclopoides	6	0.037342550778600755
+2020-06	Zooplankton_large	Cyclopoides	7	0.06871207509650025
+2020-06	Zooplankton_large	Cyclopoides	8	-0.03492202863321478
+2020-06	Zooplankton_large	Cyclopoides	9	0.07208198623466086
+2020-06	Zooplankton_large	Cyclopoides	10	-0.03492202863321478
+2020-06	Zooplankton_large	Cyclopoides	11	-0.03492202863321478
+2020-06	Zooplankton_large	Cyclopoides	12	-0.03492202863321478
+2020-06	Zooplankton_large	Cyclopoides	13	0.04438983767015933
+2020-06	Zooplankton_large	Cyclopoides	14	-0.03492202863321478
+2020-06	Zooplankton_large	Cyclopoides	15	-0.004949297490338841
+2020-06	Zooplankton_large	Cyclopoides	16	-0.03492202863321478
+2020-06	Zooplankton_small	Amibe a theque	1	-0.0017749576066125466
+2020-06	Zooplankton_small	Amibe a theque	2	-0.0017749576066125466
+2020-06	Zooplankton_small	Amibe a theque	3	0.011895282218725356
+2020-06	Zooplankton_small	Amibe a theque	4	-0.0017749576066125466
+2020-06	Zooplankton_small	Amibe a theque	5	-0.0017749576066125466
+2020-06	Zooplankton_small	Amibe a theque	6	-0.0017749576066125466
+2020-06	Zooplankton_small	Amibe a theque	7	-0.0017749576066125466
+2020-06	Zooplankton_small	Amibe a theque	8	-0.0017749576066125466
+2020-06	Zooplankton_small	Amibe a theque	9	-0.0017749576066125466
+2020-06	Zooplankton_small	Amibe a theque	10	0.010887602539240504
+2020-06	Zooplankton_small	Amibe a theque	11	-0.0017749576066125466
+2020-06	Zooplankton_small	Amibe a theque	12	-0.0017749576066125466
+2020-06	Zooplankton_small	Amibe a theque	13	-0.0017749576066125466
+2020-06	Zooplankton_small	Amibe a theque	14	0.00029156412799724606
+2020-06	Zooplankton_small	Amibe a theque	15	-0.0017749576066125466
+2020-06	Zooplankton_small	Amibe a theque	16	-0.0017749576066125466
+2020-06	Zooplankton_small	Hexarthra	1	-0.06116383903951351
+2020-06	Zooplankton_small	Hexarthra	2	-0.06447857891915579
+2020-06	Zooplankton_small	Hexarthra	3	0.05916068977686981
+2020-06	Zooplankton_small	Hexarthra	4	-0.016089417400072005
+2020-06	Zooplankton_small	Hexarthra	5	0.15405724132212004
+2020-06	Zooplankton_small	Hexarthra	6	0.03758869438361609
+2020-06	Zooplankton_small	Hexarthra	7	-0.024944064060716108
+2020-06	Zooplankton_small	Hexarthra	8	0.1524942668944616
+2020-06	Zooplankton_small	Hexarthra	9	-0.03805647559728425
+2020-06	Zooplankton_small	Hexarthra	10	-0.03347690822655004
+2020-06	Zooplankton_small	Hexarthra	11	0.08156943448054246
+2020-06	Zooplankton_small	Hexarthra	12	-0.003075085757345851
+2020-06	Zooplankton_small	Hexarthra	13	-0.06146464226387134
+2020-06	Zooplankton_small	Hexarthra	14	-0.06447857891915579
+2020-06	Zooplankton_small	Hexarthra	15	-0.053164157754789526
+2020-06	Zooplankton_small	Hexarthra	16	-0.06447857891915579
+2020-06	Zooplankton_small	Keratella cochlearis	1	0.0
+2020-06	Zooplankton_small	Keratella cochlearis	2	0.0
+2020-06	Zooplankton_small	Keratella cochlearis	3	0.0
+2020-06	Zooplankton_small	Keratella cochlearis	4	0.0
+2020-06	Zooplankton_small	Keratella cochlearis	5	0.0
+2020-06	Zooplankton_small	Keratella cochlearis	6	0.0
+2020-06	Zooplankton_small	Keratella cochlearis	7	0.0
+2020-06	Zooplankton_small	Keratella cochlearis	8	0.0
+2020-06	Zooplankton_small	Keratella cochlearis	9	0.0
+2020-06	Zooplankton_small	Keratella cochlearis	10	0.0
+2020-06	Zooplankton_small	Keratella cochlearis	11	0.0
+2020-06	Zooplankton_small	Keratella cochlearis	12	0.0
+2020-06	Zooplankton_small	Keratella cochlearis	13	0.0
+2020-06	Zooplankton_small	Keratella cochlearis	14	0.0
+2020-06	Zooplankton_small	Keratella cochlearis	15	0.0
+2020-06	Zooplankton_small	Keratella cochlearis	16	0.0
+2020-06	Zooplankton_small	Keratella quadrata	1	0.103458821876593
+2020-06	Zooplankton_small	Keratella quadrata	2	-0.05695526760231789
+2020-06	Zooplankton_small	Keratella quadrata	3	-0.0038483758241977667
+2020-06	Zooplankton_small	Keratella quadrata	4	-0.04001270806266094
+2020-06	Zooplankton_small	Keratella quadrata	5	-0.0348517980073159
+2020-06	Zooplankton_small	Keratella quadrata	6	0.3231119849385961
+2020-06	Zooplankton_small	Keratella quadrata	7	-0.045392660996300946
+2020-06	Zooplankton_small	Keratella quadrata	8	-0.05695526760231789
+2020-06	Zooplankton_small	Keratella quadrata	9	-0.026441778887626072
+2020-06	Zooplankton_small	Keratella quadrata	10	-0.05695526760231789
+2020-06	Zooplankton_small	Keratella quadrata	11	-0.03979871612152858
+2020-06	Zooplankton_small	Keratella quadrata	12	0.08901869823683989
+2020-06	Zooplankton_small	Keratella quadrata	13	-0.051520853888944694
+2020-06	Zooplankton_small	Keratella quadrata	14	-0.05695526760231789
+2020-06	Zooplankton_small	Keratella quadrata	15	-0.056271219668290025
+2020-06	Zooplankton_small	Keratella quadrata	16	0.010369676814107477
+2020-06	Zooplankton_small	Nauplius de copepodes	1	-0.04317664169535315
+2020-06	Zooplankton_small	Nauplius de copepodes	2	-0.12539357082959673
+2020-06	Zooplankton_small	Nauplius de copepodes	3	-0.0963806444354873
+2020-06	Zooplankton_small	Nauplius de copepodes	4	-0.06414274715606699
+2020-06	Zooplankton_small	Nauplius de copepodes	5	-0.08082709071775224
+2020-06	Zooplankton_small	Nauplius de copepodes	6	0.6799027331653698
+2020-06	Zooplankton_small	Nauplius de copepodes	7	0.06154759334901838
+2020-06	Zooplankton_small	Nauplius de copepodes	8	0.14994948149138104
+2020-06	Zooplankton_small	Nauplius de copepodes	9	-0.05591785791138974
+2020-06	Zooplankton_small	Nauplius de copepodes	10	-0.07821323451464729
+2020-06	Zooplankton_small	Nauplius de copepodes	11	0.026396139984591865
+2020-06	Zooplankton_small	Nauplius de copepodes	12	0.03460193614082607
+2020-06	Zooplankton_small	Nauplius de copepodes	13	-0.091912731225581
+2020-06	Zooplankton_small	Nauplius de copepodes	14	-0.11630458654275355
+2020-06	Zooplankton_small	Nauplius de copepodes	15	-0.07473520827296229
+2020-06	Zooplankton_small	Nauplius de copepodes	16	-0.12539357082959673
+2020-06	Zooplankton_small	Trichocerca	1	-0.014873984507650762
+2020-06	Zooplankton_small	Trichocerca	2	-0.09911558033992508
+2020-06	Zooplankton_small	Trichocerca	3	-0.09911558033992508
+2020-06	Zooplankton_small	Trichocerca	4	-0.09911558033992508
+2020-06	Zooplankton_small	Trichocerca	5	0.03489059061524534
+2020-06	Zooplankton_small	Trichocerca	6	0.2421914791642128
+2020-06	Zooplankton_small	Trichocerca	7	-0.09911558033992508
+2020-06	Zooplankton_small	Trichocerca	8	0.27212330135577756
+2020-06	Zooplankton_small	Trichocerca	9	-0.09604390945829612
+2020-06	Zooplankton_small	Trichocerca	10	0.214361188274867
+2020-06	Zooplankton_small	Trichocerca	11	-0.08023032529750866
+2020-06	Zooplankton_small	Trichocerca	12	-0.06870212709745913
+2020-06	Zooplankton_small	Trichocerca	13	-0.08873567647063281
+2020-06	Zooplankton_small	Trichocerca	14	0.06985217771571776
+2020-06	Zooplankton_small	Trichocerca	15	-0.02240754825221468
+2020-06	Zooplankton_small	Trichocerca	16	-0.06596284468235793
+2020-06	fish	roach_size_2	1	-0.125
+2020-06	fish	roach_size_2	2	0.875
+2020-06	fish	roach_size_2	3	-0.125
+2020-06	fish	roach_size_2	4	-0.125
+2020-06	fish	roach_size_2	5	-0.125
+2020-06	fish	roach_size_2	6	-0.125
+2020-06	fish	roach_size_2	7	-0.125
+2020-06	fish	roach_size_2	8	-0.125
+2020-06	fish	roach_size_2	9	-0.125
+2020-06	fish	roach_size_2	10	-0.125
+2020-06	fish	roach_size_2	11	0.875
+2020-06	fish	roach_size_2	12	-0.125
+2020-06	fish	roach_size_2	13	-0.125
+2020-06	fish	roach_size_2	14	-0.125
+2020-06	fish	roach_size_2	15	-0.125
+2020-06	fish	roach_size_2	16	-0.125
+2020-06	fish	roach_size_3	1	0.375
+2020-06	fish	roach_size_3	2	-0.625
+2020-06	fish	roach_size_3	3	0.375
+2020-06	fish	roach_size_3	4	0.375
+2020-06	fish	roach_size_3	5	-0.625
+2020-06	fish	roach_size_3	6	0.375
+2020-06	fish	roach_size_3	7	0.375
+2020-06	fish	roach_size_3	8	0.375
+2020-06	fish	roach_size_3	9	0.375
+2020-06	fish	roach_size_3	10	0.375
+2020-06	fish	roach_size_3	11	-0.625
+2020-06	fish	roach_size_3	12	0.375
+2020-06	fish	roach_size_3	13	-0.625
+2020-06	fish	roach_size_3	14	0.375
+2020-06	fish	roach_size_3	15	-0.625
+2020-06	fish	roach_size_3	16	-0.625
+2020-06	phytoplankton	Closterium acutum var. variabile	1	-0.0038667502202805563
+2020-06	phytoplankton	Closterium acutum var. variabile	2	0.041096112148382505
+2020-06	phytoplankton	Closterium acutum var. variabile	3	-0.008518214706135837
+2020-06	phytoplankton	Closterium acutum var. variabile	4	-0.0076559258279275365
+2020-06	phytoplankton	Closterium acutum var. variabile	5	0.02818129821164379
+2020-06	phytoplankton	Closterium acutum var. variabile	6	0.004582534564412478
+2020-06	phytoplankton	Closterium acutum var. variabile	7	-0.008518214706135837
+2020-06	phytoplankton	Closterium acutum var. variabile	8	-0.008518214706135837
+2020-06	phytoplankton	Closterium acutum var. variabile	9	-0.008518214706135837
+2020-06	phytoplankton	Closterium acutum var. variabile	10	-0.006458813002448973
+2020-06	phytoplankton	Closterium acutum var. variabile	11	-0.008518214706135837
+2020-06	phytoplankton	Closterium acutum var. variabile	12	-0.005537395865173005
+2020-06	phytoplankton	Closterium acutum var. variabile	13	-0.008518214706135837
+2020-06	phytoplankton	Closterium acutum var. variabile	14	0.014846078945855549
+2020-06	phytoplankton	Closterium acutum var. variabile	15	-0.005559636011513397
+2020-06	phytoplankton	Closterium acutum var. variabile	16	-0.008518214706135837
+2020-06	phytoplankton	Oocystis 	1	-0.09764399790971676
+2020-06	phytoplankton	Oocystis 	2	0.060413254919464934
+2020-06	phytoplankton	Oocystis 	3	-0.10694635789494587
+2020-06	phytoplankton	Oocystis 	4	-0.07546512539355504
+2020-06	phytoplankton	Oocystis 	5	0.07654222821984392
+2020-06	phytoplankton	Oocystis 	6	-0.08947904833498874
+2020-06	phytoplankton	Oocystis 	7	-0.009122814716850863
+2020-06	phytoplankton	Oocystis 	8	0.23097653082520936
+2020-06	phytoplankton	Oocystis 	9	-0.09569220042367178
+2020-06	phytoplankton	Oocystis 	10	-0.07314999709156353
+2020-06	phytoplankton	Oocystis 	11	-0.06788326803731928
+2020-06	phytoplankton	Oocystis 	12	-0.08012081145706997
+2020-06	phytoplankton	Oocystis 	13	-0.10694635789494587
+2020-06	phytoplankton	Oocystis 	14	0.5939893114104363
+2020-06	phytoplankton	Oocystis 	15	-0.0761099756420849
+2020-06	phytoplankton	Oocystis 	16	-0.083361370578242
+2020-06	phytoplankton	Peridinium gatunense	1	-0.05191414468622102
+2020-06	phytoplankton	Peridinium gatunense	2	-0.05796019503811071
+2020-06	phytoplankton	Peridinium gatunense	3	0.28098879222181133
+2020-06	phytoplankton	Peridinium gatunense	4	-0.05796019503811071
+2020-06	phytoplankton	Peridinium gatunense	5	0.03287951675287041
+2020-06	phytoplankton	Peridinium gatunense	6	-0.01937698198907211
+2020-06	phytoplankton	Peridinium gatunense	7	-0.04915224660928702
+2020-06	phytoplankton	Peridinium gatunense	8	0.09990701157624854
+2020-06	phytoplankton	Peridinium gatunense	9	-0.057089709893099014
+2020-06	phytoplankton	Peridinium gatunense	10	-0.05796019503811071
+2020-06	phytoplankton	Peridinium gatunense	11	-0.05678848392893227
+2020-06	phytoplankton	Peridinium gatunense	12	-0.043698572123544444
+2020-06	phytoplankton	Peridinium gatunense	13	-0.05796019503811071
+2020-06	phytoplankton	Peridinium gatunense	14	0.20022691138398316
+2020-06	phytoplankton	Peridinium gatunense	15	-0.05796019503811071
+2020-06	phytoplankton	Peridinium gatunense	16	-0.04618111751420402
+2020-06	phytoplankton	Sphaerocystis planctonica	1	0.0625
+2020-06	phytoplankton	Sphaerocystis planctonica	2	0.0625
+2020-06	phytoplankton	Sphaerocystis planctonica	3	0.0625
+2020-06	phytoplankton	Sphaerocystis planctonica	4	0.0625
+2020-06	phytoplankton	Sphaerocystis planctonica	5	0.0625
+2020-06	phytoplankton	Sphaerocystis planctonica	6	0.0625
+2020-06	phytoplankton	Sphaerocystis planctonica	7	0.0625
+2020-06	phytoplankton	Sphaerocystis planctonica	8	0.0625
+2020-06	phytoplankton	Sphaerocystis planctonica	9	0.0625
+2020-06	phytoplankton	Sphaerocystis planctonica	10	0.0625
+2020-06	phytoplankton	Sphaerocystis planctonica	11	0.0625
+2020-06	phytoplankton	Sphaerocystis planctonica	12	0.0625
+2020-06	phytoplankton	Sphaerocystis planctonica	13	-0.9375
+2020-06	phytoplankton	Sphaerocystis planctonica	14	0.0625
+2020-06	phytoplankton	Sphaerocystis planctonica	15	0.0625
+2020-06	phytoplankton	Sphaerocystis planctonica	16	0.0625
+2020-06	phytoplankton	Tetraedron minimum	1	-0.005594113826902318
+2020-06	phytoplankton	Tetraedron minimum	2	-0.005594113826902318
+2020-06	phytoplankton	Tetraedron minimum	3	-0.005594113826902318
+2020-06	phytoplankton	Tetraedron minimum	4	0.008160320336927838
+2020-06	phytoplankton	Tetraedron minimum	5	-0.005594113826902318
+2020-06	phytoplankton	Tetraedron minimum	6	-0.005594113826902318
+2020-06	phytoplankton	Tetraedron minimum	7	-0.005594113826902318
+2020-06	phytoplankton	Tetraedron minimum	8	-0.005594113826902318
+2020-06	phytoplankton	Tetraedron minimum	9	0.012090934577853998
+2020-06	phytoplankton	Tetraedron minimum	10	-0.003534712123215454
+2020-06	phytoplankton	Tetraedron minimum	11	0.049094020830037687
+2020-06	phytoplankton	Tetraedron minimum	12	-0.005594113826902318
+2020-06	phytoplankton	Tetraedron minimum	13	-0.005594113826902318
+2020-06	phytoplankton	Tetraedron minimum	14	-0.005594113826902318
+2020-06	phytoplankton	Tetraedron minimum	15	-0.004275311525678564
+2020-06	phytoplankton	Tetraedron minimum	16	-0.005594113826902318
+2020-07	Zooplankton_large	Calanoides	1	-0.0894241157794159
+2020-07	Zooplankton_large	Calanoides	2	-0.0894241157794159
+2020-07	Zooplankton_large	Calanoides	3	0.06775630457447322
+2020-07	Zooplankton_large	Calanoides	4	-0.0894241157794159
+2020-07	Zooplankton_large	Calanoides	5	-0.0767340210879549
+2020-07	Zooplankton_large	Calanoides	6	-0.0894241157794159
+2020-07	Zooplankton_large	Calanoides	7	0.9105758842205841
+2020-07	Zooplankton_large	Calanoides	8	-0.0894241157794159
+2020-07	Zooplankton_large	Calanoides	9	-0.0894241157794159
+2020-07	Zooplankton_large	Calanoides	10	-0.0894241157794159
+2020-07	Zooplankton_large	Calanoides	11	0.13058923424439378
+2020-07	Zooplankton_large	Calanoides	12	-0.0894241157794159
+2020-07	Zooplankton_large	Calanoides	13	-0.0894241157794159
+2020-07	Zooplankton_large	Calanoides	14	-0.06551832904474308
+2020-07	Zooplankton_large	Calanoides	15	-0.0894241157794159
+2020-07	Zooplankton_large	Calanoides	16	-0.07242791511259408
+2020-07	Zooplankton_large	Ceriodaphnies	1	0.024643675580260926
+2020-07	Zooplankton_large	Ceriodaphnies	2	0.024643675580260926
+2020-07	Zooplankton_large	Ceriodaphnies	3	0.024643675580260926
+2020-07	Zooplankton_large	Ceriodaphnies	4	0.024643675580260926
+2020-07	Zooplankton_large	Ceriodaphnies	5	0.024643675580260926
+2020-07	Zooplankton_large	Ceriodaphnies	6	0.024643675580260926
+2020-07	Zooplankton_large	Ceriodaphnies	7	-0.36965513370391423
+2020-07	Zooplankton_large	Ceriodaphnies	8	0.024643675580260926
+2020-07	Zooplankton_large	Ceriodaphnies	9	0.024643675580260926
+2020-07	Zooplankton_large	Ceriodaphnies	10	0.024643675580260926
+2020-07	Zooplankton_large	Ceriodaphnies	11	0.024643675580260926
+2020-07	Zooplankton_large	Ceriodaphnies	12	0.024643675580260926
+2020-07	Zooplankton_large	Ceriodaphnies	13	0.024643675580260926
+2020-07	Zooplankton_large	Ceriodaphnies	14	0.024643675580260926
+2020-07	Zooplankton_large	Ceriodaphnies	15	0.024643675580260926
+2020-07	Zooplankton_large	Ceriodaphnies	16	0.024643675580260926
+2020-07	Zooplankton_large	Cyclopoides	1	0.43728033490571766
+2020-07	Zooplankton_large	Cyclopoides	2	-0.08527796198840841
+2020-07	Zooplankton_large	Cyclopoides	3	-0.18809678201376073
+2020-07	Zooplankton_large	Cyclopoides	4	-0.12285305059512618
+2020-07	Zooplankton_large	Cyclopoides	5	-0.18809678201376073
+2020-07	Zooplankton_large	Cyclopoides	6	0.21758994050464397
+2020-07	Zooplankton_large	Cyclopoides	7	-0.18809678201376073
+2020-07	Zooplankton_large	Cyclopoides	8	-0.13879692105622896
+2020-07	Zooplankton_large	Cyclopoides	9	0.5177764696262916
+2020-07	Zooplankton_large	Cyclopoides	10	0.2280731061859957
+2020-07	Zooplankton_large	Cyclopoides	11	-0.18809678201376073
+2020-07	Zooplankton_large	Cyclopoides	12	-0.15332120579054997
+2020-07	Zooplankton_large	Cyclopoides	13	0.21603760429999447
+2020-07	Zooplankton_large	Cyclopoides	14	-0.18809678201376073
+2020-07	Zooplankton_large	Cyclopoides	15	0.012072375990234363
+2020-07	Zooplankton_large	Cyclopoides	16	-0.18809678201376073
+2020-07	Zooplankton_small	Hexarthra	1	0.039941736095192526
+2020-07	Zooplankton_small	Hexarthra	2	-0.021814852345487513
+2020-07	Zooplankton_small	Hexarthra	3	0.21039074845524106
+2020-07	Zooplankton_small	Hexarthra	4	-0.021814852345487513
+2020-07	Zooplankton_small	Hexarthra	5	-0.021814852345487513
+2020-07	Zooplankton_small	Hexarthra	6	-0.021814852345487513
+2020-07	Zooplankton_small	Hexarthra	7	-0.021814852345487513
+2020-07	Zooplankton_small	Hexarthra	8	-0.021814852345487513
+2020-07	Zooplankton_small	Hexarthra	9	-0.021814852345487513
+2020-07	Zooplankton_small	Hexarthra	10	-0.021814852345487513
+2020-07	Zooplankton_small	Hexarthra	11	-0.021814852345487513
+2020-07	Zooplankton_small	Hexarthra	12	-0.021814852345487513
+2020-07	Zooplankton_small	Hexarthra	13	-0.010077147325029949
+2020-07	Zooplankton_small	Hexarthra	14	-0.021814852345487513
+2020-07	Zooplankton_small	Hexarthra	15	-0.021814852345487513
+2020-07	Zooplankton_small	Hexarthra	16	0.021522890920446538
+2020-07	Zooplankton_small	Keratella cochlearis	1	-0.5709191421473548
+2020-07	Zooplankton_small	Keratella cochlearis	2	-0.8607015398823278
+2020-07	Zooplankton_small	Keratella cochlearis	3	-0.37925929950005544
+2020-07	Zooplankton_small	Keratella cochlearis	4	0.13929846011767222
+2020-07	Zooplankton_small	Keratella cochlearis	5	0.13929846011767222
+2020-07	Zooplankton_small	Keratella cochlearis	6	0.13929846011767222
+2020-07	Zooplankton_small	Keratella cochlearis	7	0.13929846011767222
+2020-07	Zooplankton_small	Keratella cochlearis	8	0.13929846011767222
+2020-07	Zooplankton_small	Keratella cochlearis	9	0.13929846011767222
+2020-07	Zooplankton_small	Keratella cochlearis	10	0.13929846011767222
+2020-07	Zooplankton_small	Keratella cochlearis	11	0.13929846011767222
+2020-07	Zooplankton_small	Keratella cochlearis	12	0.13929846011767222
+2020-07	Zooplankton_small	Keratella cochlearis	13	0.13929846011767222
+2020-07	Zooplankton_small	Keratella cochlearis	14	0.13929846011767222
+2020-07	Zooplankton_small	Keratella cochlearis	15	0.13929846011767222
+2020-07	Zooplankton_small	Keratella cochlearis	16	0.13929846011767222
+2020-07	Zooplankton_small	Nauplius de copepodes	1	0.6742103395682779
+2020-07	Zooplankton_small	Nauplius de copepodes	2	-0.10456935188320551
+2020-07	Zooplankton_small	Nauplius de copepodes	3	0.6742103395682779
+2020-07	Zooplankton_small	Nauplius de copepodes	4	-0.2810976963893431
+2020-07	Zooplankton_small	Nauplius de copepodes	5	0.20101143338919553
+2020-07	Zooplankton_small	Nauplius de copepodes	6	-0.0463829055080488
+2020-07	Zooplankton_small	Nauplius de copepodes	7	0.15000723062795007
+2020-07	Zooplankton_small	Nauplius de copepodes	8	-0.183431902322269
+2020-07	Zooplankton_small	Nauplius de copepodes	9	-0.06295270411732085
+2020-07	Zooplankton_small	Nauplius de copepodes	10	-0.27418354356961
+2020-07	Zooplankton_small	Nauplius de copepodes	11	-0.24594355074430563
+2020-07	Zooplankton_small	Nauplius de copepodes	12	0.3672556843673665
+2020-07	Zooplankton_small	Nauplius de copepodes	13	-0.12794668203863346
+2020-07	Zooplankton_small	Nauplius de copepodes	14	-0.27960318906023035
+2020-07	Zooplankton_small	Nauplius de copepodes	15	-0.15082908611080711
+2020-07	Zooplankton_small	Nauplius de copepodes	16	-0.30975441577729407
+2020-07	Zooplankton_small	Trichocerca	1	-0.13576144595050674
+2020-07	Zooplankton_small	Trichocerca	2	0.8642385540494932
+2020-07	Zooplankton_small	Trichocerca	3	-0.13576144595050674
+2020-07	Zooplankton_small	Trichocerca	4	-0.13367630018185847
+2020-07	Zooplankton_small	Trichocerca	5	0.2554625711310571
+2020-07	Zooplankton_small	Trichocerca	6	-0.046410597248046984
+2020-07	Zooplankton_small	Trichocerca	7	-0.012818041429936866
+2020-07	Zooplankton_small	Trichocerca	8	-0.06993883705876117
+2020-07	Zooplankton_small	Trichocerca	9	-0.12934252761378354
+2020-07	Zooplankton_small	Trichocerca	10	-0.11940323200522439
+2020-07	Zooplankton_small	Trichocerca	11	-0.1309087785305016
+2020-07	Zooplankton_small	Trichocerca	12	-0.08196995747774778
+2020-07	Zooplankton_small	Trichocerca	13	-0.13576144595050674
+2020-07	Zooplankton_small	Trichocerca	14	0.19564497434948655
+2020-07	Zooplankton_small	Trichocerca	15	-0.04783204418214937
+2020-07	Zooplankton_small	Trichocerca	16	-0.13576144595050674
+2020-07	fish	roach_size_2	1	-0.125
+2020-07	fish	roach_size_2	2	0.875
+2020-07	fish	roach_size_2	3	-0.125
+2020-07	fish	roach_size_2	4	-0.125
+2020-07	fish	roach_size_2	5	-0.125
+2020-07	fish	roach_size_2	6	-0.125
+2020-07	fish	roach_size_2	7	-0.125
+2020-07	fish	roach_size_2	8	-0.125
+2020-07	fish	roach_size_2	9	-0.125
+2020-07	fish	roach_size_2	10	-0.125
+2020-07	fish	roach_size_2	11	0.875
+2020-07	fish	roach_size_2	12	-0.125
+2020-07	fish	roach_size_2	13	-0.125
+2020-07	fish	roach_size_2	14	-0.125
+2020-07	fish	roach_size_2	15	-0.125
+2020-07	fish	roach_size_2	16	-0.125
+2020-07	fish	roach_size_3	1	0.375
+2020-07	fish	roach_size_3	2	-0.625
+2020-07	fish	roach_size_3	3	0.375
+2020-07	fish	roach_size_3	4	0.375
+2020-07	fish	roach_size_3	5	-0.625
+2020-07	fish	roach_size_3	6	0.375
+2020-07	fish	roach_size_3	7	0.375
+2020-07	fish	roach_size_3	8	0.375
+2020-07	fish	roach_size_3	9	0.375
+2020-07	fish	roach_size_3	10	0.375
+2020-07	fish	roach_size_3	11	-0.625
+2020-07	fish	roach_size_3	12	0.375
+2020-07	fish	roach_size_3	13	-0.625
+2020-07	fish	roach_size_3	14	0.375
+2020-07	fish	roach_size_3	15	-0.625
+2020-07	fish	roach_size_3	16	-0.625
+2020-07	phytoplankton	Closterium acutum var. variabile	1	-0.04320712559824833
+2020-07	phytoplankton	Closterium acutum var. variabile	2	0.02345220108016232
+2020-07	phytoplankton	Closterium acutum var. variabile	3	-0.04125076873117718
+2020-07	phytoplankton	Closterium acutum var. variabile	4	-0.029783427738106272
+2020-07	phytoplankton	Closterium acutum var. variabile	5	-0.04320712559824833
+2020-07	phytoplankton	Closterium acutum var. variabile	6	-0.0256632094708084
+2020-07	phytoplankton	Closterium acutum var. variabile	7	-0.02790063375829866
+2020-07	phytoplankton	Closterium acutum var. variabile	8	-0.04320712559824833
+2020-07	phytoplankton	Closterium acutum var. variabile	9	0.05294800924275963
+2020-07	phytoplankton	Closterium acutum var. variabile	10	-0.004095535744179445
+2020-07	phytoplankton	Closterium acutum var. variabile	11	-0.04320712559824833
+2020-07	phytoplankton	Closterium acutum var. variabile	12	0.24694133182010705
+2020-07	phytoplankton	Closterium acutum var. variabile	13	-0.009417464646537026
+2020-07	phytoplankton	Closterium acutum var. variabile	14	-0.04320712559824833
+2020-07	phytoplankton	Closterium acutum var. variabile	15	0.07401225153556798
+2020-07	phytoplankton	Closterium acutum var. variabile	16	-0.04320712559824833
+2020-07	phytoplankton	Oocystis 	1	0.4516545929077854
+2020-07	phytoplankton	Oocystis 	2	-0.05241021122922451
+2020-07	phytoplankton	Oocystis 	3	-0.16623992104107718
+2020-07	phytoplankton	Oocystis 	4	-0.1444700084953358
+2020-07	phytoplankton	Oocystis 	5	-0.048508266762277485
+2020-07	phytoplankton	Oocystis 	6	-0.17521655103327863
+2020-07	phytoplankton	Oocystis 	7	-0.1323421712807205
+2020-07	phytoplankton	Oocystis 	8	-0.166271394833438
+2020-07	phytoplankton	Oocystis 	9	-0.21907687789589117
+2020-07	phytoplankton	Oocystis 	10	-0.09261179621037399
+2020-07	phytoplankton	Oocystis 	11	-0.2046363904753408
+2020-07	phytoplankton	Oocystis 	12	0.2627323991296807
+2020-07	phytoplankton	Oocystis 	13	0.7809231221041089
+2020-07	phytoplankton	Oocystis 	14	-0.20667373830613778
+2020-07	phytoplankton	Oocystis 	15	0.31294077553070554
+2020-07	phytoplankton	Oocystis 	16	-0.19979356210918445
+2020-07	phytoplankton	Peridinium gatunense	1	-0.014063065273875807
+2020-07	phytoplankton	Peridinium gatunense	2	-0.0026983167908067127
+2020-07	phytoplankton	Peridinium gatunense	3	0.02649662707153082
+2020-07	phytoplankton	Peridinium gatunense	4	-0.014063065273875807
+2020-07	phytoplankton	Peridinium gatunense	5	0.024570971857808373
+2020-07	phytoplankton	Peridinium gatunense	6	0.022006642524254872
+2020-07	phytoplankton	Peridinium gatunense	7	-0.009677834003793994
+2020-07	phytoplankton	Peridinium gatunense	8	0.021646606310837768
+2020-07	phytoplankton	Peridinium gatunense	9	-0.014063065273875807
+2020-07	phytoplankton	Peridinium gatunense	10	-0.014063065273875807
+2020-07	phytoplankton	Peridinium gatunense	11	0.009001614401506913
+2020-07	phytoplankton	Peridinium gatunense	12	-0.014063065273875807
+2020-07	phytoplankton	Peridinium gatunense	13	-0.014063065273875807
+2020-07	phytoplankton	Peridinium gatunense	14	-0.010325964190070973
+2020-07	phytoplankton	Peridinium gatunense	15	-0.014063065273875807
+2020-07	phytoplankton	Peridinium gatunense	16	0.01742110973586358
+2020-07	phytoplankton	Siderocelis ornata	1	-0.02084894393203394
+2020-07	phytoplankton	Siderocelis ornata	2	-0.02084894393203394
+2020-07	phytoplankton	Siderocelis ornata	3	-0.02084894393203394
+2020-07	phytoplankton	Siderocelis ornata	4	-0.007425246071891883
+2020-07	phytoplankton	Siderocelis ornata	5	-0.0041266754772726864
+2020-07	phytoplankton	Siderocelis ornata	6	-0.02084894393203394
+2020-07	phytoplankton	Siderocelis ornata	7	-0.015747196080959543
+2020-07	phytoplankton	Siderocelis ornata	8	-0.02084894393203394
+2020-07	phytoplankton	Siderocelis ornata	9	0.047917155636678546
+2020-07	phytoplankton	Siderocelis ornata	10	0.07067217632648726
+2020-07	phytoplankton	Siderocelis ornata	11	-0.02084894393203394
+2020-07	phytoplankton	Siderocelis ornata	12	-0.007541962890400562
+2020-07	phytoplankton	Siderocelis ornata	13	0.05010358567066704
+2020-07	phytoplankton	Siderocelis ornata	14	-0.02084894393203394
+2020-07	phytoplankton	Siderocelis ornata	15	0.021921061896927673
+2020-07	phytoplankton	Siderocelis ornata	16	-0.009830291485998243
+2020-07	phytoplankton	Sphaerocystis planctonica	1	0.03174239967510528
+2020-07	phytoplankton	Sphaerocystis planctonica	2	0.03174239967510528
+2020-07	phytoplankton	Sphaerocystis planctonica	3	0.03174239967510528
+2020-07	phytoplankton	Sphaerocystis planctonica	4	0.03174239967510528
+2020-07	phytoplankton	Sphaerocystis planctonica	5	0.03174239967510528
+2020-07	phytoplankton	Sphaerocystis planctonica	6	0.03174239967510528
+2020-07	phytoplankton	Sphaerocystis planctonica	7	0.03174239967510528
+2020-07	phytoplankton	Sphaerocystis planctonica	8	0.03174239967510528
+2020-07	phytoplankton	Sphaerocystis planctonica	9	0.03174239967510528
+2020-07	phytoplankton	Sphaerocystis planctonica	10	0.03174239967510528
+2020-07	phytoplankton	Sphaerocystis planctonica	11	0.03174239967510528
+2020-07	phytoplankton	Sphaerocystis planctonica	12	0.03174239967510528
+2020-07	phytoplankton	Sphaerocystis planctonica	13	-0.4761359951265786
+2020-07	phytoplankton	Sphaerocystis planctonica	14	0.03174239967510528
+2020-07	phytoplankton	Sphaerocystis planctonica	15	0.03174239967510528
+2020-07	phytoplankton	Sphaerocystis planctonica	16	0.03174239967510528
+2020-07	phytoplankton	Tetraedron minimum	1	-0.03580029529056698
+2020-07	phytoplankton	Tetraedron minimum	2	-0.03580029529056698
+2020-07	phytoplankton	Tetraedron minimum	3	-0.03580029529056698
+2020-07	phytoplankton	Tetraedron minimum	4	0.008214988339781723
+2020-07	phytoplankton	Tetraedron minimum	5	-0.03580029529056698
+2020-07	phytoplankton	Tetraedron minimum	6	-0.03580029529056698
+2020-07	phytoplankton	Tetraedron minimum	7	-0.03580029529056698
+2020-07	phytoplankton	Tetraedron minimum	8	-0.03250257688535781
+2020-07	phytoplankton	Tetraedron minimum	9	0.08774387482273645
+2020-07	phytoplankton	Tetraedron minimum	10	0.003311294563501904
+2020-07	phytoplankton	Tetraedron minimum	11	-0.02496970890908868
+2020-07	phytoplankton	Tetraedron minimum	12	0.11237924301172482
+2020-07	phytoplankton	Tetraedron minimum	13	0.08470171560189346
+2020-07	phytoplankton	Tetraedron minimum	14	-0.03580029529056698
+2020-07	phytoplankton	Tetraedron minimum	15	0.028240215992637277
+2020-07	phytoplankton	Tetraedron minimum	16	-0.01651697950386027
+2021-06	Zooplankton_large	Bosmines	1	-0.13214477741010827
+2021-06	Zooplankton_large	Bosmines	2	-0.06211306493653536
+2021-06	Zooplankton_large	Bosmines	3	-0.13214477741010827
+2021-06	Zooplankton_large	Bosmines	4	-0.13214477741010827
+2021-06	Zooplankton_large	Bosmines	5	-0.13214477741010827
+2021-06	Zooplankton_large	Bosmines	6	-0.13214477741010827
+2021-06	Zooplankton_large	Bosmines	7	-0.13214477741010827
+2021-06	Zooplankton_large	Bosmines	8	-0.026881619515371033
+2021-06	Zooplankton_large	Bosmines	9	0.025335537550521453
+2021-06	Zooplankton_large	Bosmines	10	-0.13214477741010827
+2021-06	Zooplankton_large	Bosmines	11	-0.13214477741010827
+2021-06	Zooplankton_large	Bosmines	12	-0.12313576840109942
+2021-06	Zooplankton_large	Bosmines	13	-0.13214477741010827
+2021-06	Zooplankton_large	Bosmines	14	-0.13214477741010827
+2021-06	Zooplankton_large	Bosmines	15	0.6403874668136755
+2021-06	Zooplankton_large	Bosmines	16	0.8678552225898917
+2021-06	Zooplankton_large	Calanoides	1	0.06348103974147074
+2021-06	Zooplankton_large	Calanoides	2	-0.12044506504885327
+2021-06	Zooplankton_large	Calanoides	3	-0.061621535637088026
+2021-06	Zooplankton_large	Calanoides	4	0.03396669965702964
+2021-06	Zooplankton_large	Calanoides	5	0.8037255510648913
+2021-06	Zooplankton_large	Calanoides	6	-0.0051129507984600114
+2021-06	Zooplankton_large	Calanoides	7	-0.12044506504885327
+2021-06	Zooplankton_large	Calanoides	8	0.2930887695376127
+2021-06	Zooplankton_large	Calanoides	9	-0.12044506504885327
+2021-06	Zooplankton_large	Calanoides	10	-0.12044506504885327
+2021-06	Zooplankton_large	Calanoides	11	-0.043521988125776845
+2021-06	Zooplankton_large	Calanoides	12	-0.12044506504885327
+2021-06	Zooplankton_large	Calanoides	13	-0.12044506504885327
+2021-06	Zooplankton_large	Calanoides	14	-0.12044506504885327
+2021-06	Zooplankton_large	Calanoides	15	-0.12044506504885327
+2021-06	Zooplankton_large	Calanoides	16	-0.12044506504885327
+2021-06	Zooplankton_large	Ceriodaphnies	1	0.26472277606855654
+2021-06	Zooplankton_large	Ceriodaphnies	2	0.26472277606855654
+2021-06	Zooplankton_large	Ceriodaphnies	3	0.26472277606855654
+2021-06	Zooplankton_large	Ceriodaphnies	4	0.26472277606855654
+2021-06	Zooplankton_large	Ceriodaphnies	5	0.26472277606855654
+2021-06	Zooplankton_large	Ceriodaphnies	6	0.26472277606855654
+2021-06	Zooplankton_large	Ceriodaphnies	7	-0.7352772239314435
+2021-06	Zooplankton_large	Ceriodaphnies	8	0.26472277606855654
+2021-06	Zooplankton_large	Ceriodaphnies	9	0.26472277606855654
+2021-06	Zooplankton_large	Ceriodaphnies	10	-0.7352772239314435
+2021-06	Zooplankton_large	Ceriodaphnies	11	0.26472277606855654
+2021-06	Zooplankton_large	Ceriodaphnies	12	0.26472277606855654
+2021-06	Zooplankton_large	Ceriodaphnies	13	-0.7352772239314435
+2021-06	Zooplankton_large	Ceriodaphnies	14	-0.7352772239314435
+2021-06	Zooplankton_large	Ceriodaphnies	15	0.26472277606855654
+2021-06	Zooplankton_large	Ceriodaphnies	16	0.029158358971652087
+2021-06	Zooplankton_large	Cyclopoides	1	0.07519073080240181
+2021-06	Zooplankton_large	Cyclopoides	2	-0.0541778975915128
+2021-06	Zooplankton_large	Cyclopoides	3	-0.04042649851179601
+2021-06	Zooplankton_large	Cyclopoides	4	0.14192644266467536
+2021-06	Zooplankton_large	Cyclopoides	5	0.030830819581317642
+2021-06	Zooplankton_large	Cyclopoides	6	-0.021330932812366164
+2021-06	Zooplankton_large	Cyclopoides	7	-0.06395591027650195
+2021-06	Zooplankton_large	Cyclopoides	8	-0.06395591027650195
+2021-06	Zooplankton_large	Cyclopoides	9	-0.040333863032407144
+2021-06	Zooplankton_large	Cyclopoides	10	-0.06395591027650195
+2021-06	Zooplankton_large	Cyclopoides	11	0.20527485895426756
+2021-06	Zooplankton_large	Cyclopoides	12	-0.03692888324947501
+2021-06	Zooplankton_large	Cyclopoides	13	-0.06395591027650195
+2021-06	Zooplankton_large	Cyclopoides	14	-0.06395591027650195
+2021-06	Zooplankton_large	Cyclopoides	15	0.011091351142050274
+2021-06	Zooplankton_large	Cyclopoides	16	0.04866342343535428
+2021-06	Zooplankton_small	Amibe a theque	1	-0.04410011401624742
+2021-06	Zooplankton_small	Amibe a theque	2	-0.04410011401624742
+2021-06	Zooplankton_small	Amibe a theque	3	-0.04410011401624742
+2021-06	Zooplankton_small	Amibe a theque	4	-0.04410011401624742
+2021-06	Zooplankton_small	Amibe a theque	5	-0.04410011401624742
+2021-06	Zooplankton_small	Amibe a theque	6	-0.04410011401624742
+2021-06	Zooplankton_small	Amibe a theque	7	-0.04410011401624742
+2021-06	Zooplankton_small	Amibe a theque	8	0.08978847360445344
+2021-06	Zooplankton_small	Amibe a theque	9	0.5276131226230104
+2021-06	Zooplankton_small	Amibe a theque	10	-0.04410011401624742
+2021-06	Zooplankton_small	Amibe a theque	11	-0.04410011401624742
+2021-06	Zooplankton_small	Amibe a theque	12	-0.04410011401624742
+2021-06	Zooplankton_small	Amibe a theque	13	-0.04410011401624742
+2021-06	Zooplankton_small	Amibe a theque	14	-0.04410011401624742
+2021-06	Zooplankton_small	Amibe a theque	15	-0.04410011401624742
+2021-06	Zooplankton_small	Amibe a theque	16	-0.04410011401624742
+2021-06	Zooplankton_small	Keratella cochlearis	1	0.24261362292416833
+2021-06	Zooplankton_small	Keratella cochlearis	2	0.24261362292416833
+2021-06	Zooplankton_small	Keratella cochlearis	3	-0.7573863770758317
+2021-06	Zooplankton_small	Keratella cochlearis	4	0.24261362292416833
+2021-06	Zooplankton_small	Keratella cochlearis	5	-0.7573863770758317
+2021-06	Zooplankton_small	Keratella cochlearis	6	-0.12246936855108104
+2021-06	Zooplankton_small	Keratella cochlearis	7	0.24261362292416833
+2021-06	Zooplankton_small	Keratella cochlearis	8	0.24261362292416833
+2021-06	Zooplankton_small	Keratella cochlearis	9	-0.7573863770758317
+2021-06	Zooplankton_small	Keratella cochlearis	10	0.24261362292416833
+2021-06	Zooplankton_small	Keratella cochlearis	11	0.24261362292416833
+2021-06	Zooplankton_small	Keratella cochlearis	12	0.24261362292416833
+2021-06	Zooplankton_small	Keratella cochlearis	13	0.24261362292416833
+2021-06	Zooplankton_small	Keratella cochlearis	14	-0.27412135238727514
+2021-06	Zooplankton_small	Keratella cochlearis	15	0.24261362292416833
+2021-06	Zooplankton_small	Keratella cochlearis	16	0.24261362292416833
+2021-06	Zooplankton_small	Nauplius de copepodes	1	0.34877126885819537
+2021-06	Zooplankton_small	Nauplius de copepodes	2	-0.05951205636730633
+2021-06	Zooplankton_small	Nauplius de copepodes	3	0.51427285996884
+2021-06	Zooplankton_small	Nauplius de copepodes	4	-0.45505346441077704
+2021-06	Zooplankton_small	Nauplius de copepodes	5	0.51427285996884
+2021-06	Zooplankton_small	Nauplius de copepodes	6	0.51427285996884
+2021-06	Zooplankton_small	Nauplius de copepodes	7	-0.48572714003115997
+2021-06	Zooplankton_small	Nauplius de copepodes	8	-0.48572714003115997
+2021-06	Zooplankton_small	Nauplius de copepodes	9	0.51427285996884
+2021-06	Zooplankton_small	Nauplius de copepodes	10	-0.48572714003115997
+2021-06	Zooplankton_small	Nauplius de copepodes	11	-0.4002033485129776
+2021-06	Zooplankton_small	Nauplius de copepodes	12	-0.07006448942874988
+2021-06	Zooplankton_small	Nauplius de copepodes	13	-0.48572714003115997
+2021-06	Zooplankton_small	Nauplius de copepodes	14	0.51427285996884
+2021-06	Zooplankton_small	Nauplius de copepodes	15	-0.22559964964889873
+2021-06	Zooplankton_small	Nauplius de copepodes	16	0.2332059997909543
+2021-06	fish	roach_size_1	1	-0.4375
+2021-06	fish	roach_size_1	2	0.5625
+2021-06	fish	roach_size_1	3	-0.4375
+2021-06	fish	roach_size_1	4	-0.4375
+2021-06	fish	roach_size_1	5	0.5625
+2021-06	fish	roach_size_1	6	0.5625
+2021-06	fish	roach_size_1	7	-0.4375
+2021-06	fish	roach_size_1	8	-0.4375
+2021-06	fish	roach_size_1	9	-0.4375
+2021-06	fish	roach_size_1	10	-0.4375
+2021-06	fish	roach_size_1	11	-0.4375
+2021-06	fish	roach_size_1	12	-0.4375
+2021-06	fish	roach_size_1	13	0.5625
+2021-06	fish	roach_size_1	14	0.5625
+2021-06	fish	roach_size_1	15	0.5625
+2021-06	fish	roach_size_1	16	0.5625
+2021-06	fish	roach_size_2	1	0.7412923455217972
+2021-06	fish	roach_size_2	2	0.22176109552179818
+2021-06	fish	roach_size_2	3	0.27975388398333567
+2021-06	fish	roach_size_2	4	-0.25870765447820276
+2021-06	fish	roach_size_2	5	-0.25870765447820276
+2021-06	fish	roach_size_2	6	-0.25870765447820276
+2021-06	fish	roach_size_2	7	0.4624461916756417
+2021-06	fish	roach_size_2	8	0.7412923455217972
+2021-06	fish	roach_size_2	9	-0.25870765447820276
+2021-06	fish	roach_size_2	10	-0.25870765447820276
+2021-06	fish	roach_size_2	11	-0.16381714352929744
+2021-06	fish	roach_size_2	12	0.04564017160875272
+2021-06	fish	roach_size_2	13	-0.25870765447820276
+2021-06	fish	roach_size_2	14	-0.25870765447820276
+2021-06	fish	roach_size_2	15	-0.25870765447820276
+2021-06	fish	roach_size_2	16	-0.25870765447820276
+2021-06	fish	roach_size_3	1	0.24472872919737676
+2021-06	fish	roach_size_3	2	-0.547724100991302
+2021-06	fish	roach_size_3	3	0.452275899008698
+2021-06	fish	roach_size_3	4	-0.547724100991302
+2021-06	fish	roach_size_3	5	0.05468553756291494
+2021-06	fish	roach_size_3	6	0.08863953537233471
+2021-06	fish	roach_size_3	7	0.452275899008698
+2021-06	fish	roach_size_3	8	0.43560923234203064
+2021-06	fish	roach_size_3	9	0.452275899008698
+2021-06	fish	roach_size_3	10	-0.547724100991302
+2021-06	fish	roach_size_3	11	0.452275899008698
+2021-06	fish	roach_size_3	12	0.452275899008698
+2021-06	fish	roach_size_3	13	-0.4657365233515507
+2021-06	fish	roach_size_3	14	-0.4057487923493268
+2021-06	fish	roach_size_3	15	-0.1426608098520618
+2021-06	fish	roach_size_3	16	-0.4277241009913019
+2021-06	phytoplankton	Botryococcus braunii	1	-0.00010096773663591161
+2021-06	phytoplankton	Botryococcus braunii	2	-0.00010096773663591161
+2021-06	phytoplankton	Botryococcus braunii	3	-0.00010096773663591161
+2021-06	phytoplankton	Botryococcus braunii	4	-0.00010096773663591161
+2021-06	phytoplankton	Botryococcus braunii	5	2.3868727595944658e-05
+2021-06	phytoplankton	Botryococcus braunii	6	-0.00010096773663591161
+2021-06	phytoplankton	Botryococcus braunii	7	0.0005108176979764611
+2021-06	phytoplankton	Botryococcus braunii	8	-6.0457141089646484e-05
+2021-06	phytoplankton	Botryococcus braunii	9	-0.00010096773663591161
+2021-06	phytoplankton	Botryococcus braunii	10	-0.00010096773663591161
+2021-06	phytoplankton	Botryococcus braunii	11	-0.00010096773663591161
+2021-06	phytoplankton	Botryococcus braunii	12	-0.00010096773663591161
+2021-06	phytoplankton	Botryococcus braunii	13	1.9925460994001432e-05
+2021-06	phytoplankton	Botryococcus braunii	14	-0.00010096773663591161
+2021-06	phytoplankton	Botryococcus braunii	15	0.0002642694727570155
+2021-06	phytoplankton	Botryococcus braunii	16	0.0002512531481253399
+2021-06	phytoplankton	Ceratium hirundinella	1	-0.0010319715356508843
+2021-06	phytoplankton	Ceratium hirundinella	2	-0.012259545659681431
+2021-06	phytoplankton	Ceratium hirundinella	3	0.026572798004403125
+2021-06	phytoplankton	Ceratium hirundinella	4	0.0441183007217968
+2021-06	phytoplankton	Ceratium hirundinella	5	-0.03158944256689793
+2021-06	phytoplankton	Ceratium hirundinella	6	0.043703765539706216
+2021-06	phytoplankton	Ceratium hirundinella	7	-0.02873444387204019
+2021-06	phytoplankton	Ceratium hirundinella	8	-0.01603337387713212
+2021-06	phytoplankton	Ceratium hirundinella	9	0.002570968783864147
+2021-06	phytoplankton	Ceratium hirundinella	10	-0.027052557692872098
+2021-06	phytoplankton	Ceratium hirundinella	11	0.14381132680076947
+2021-06	phytoplankton	Ceratium hirundinella	12	-0.03158944256689793
+2021-06	phytoplankton	Ceratium hirundinella	13	-0.03139601345069007
+2021-06	phytoplankton	Ceratium hirundinella	14	-0.017911483494881267
+2021-06	phytoplankton	Ceratium hirundinella	15	-0.03158944256689793
+2021-06	phytoplankton	Ceratium hirundinella	16	-0.03158944256689793
+2021-06	phytoplankton	Elakatothrix gelatinosa	1	-0.03971160158249364
+2021-06	phytoplankton	Elakatothrix gelatinosa	2	0.1373180375927641
+2021-06	phytoplankton	Elakatothrix gelatinosa	3	-0.02594793275857041
+2021-06	phytoplankton	Elakatothrix gelatinosa	4	0.135971733198802
+2021-06	phytoplankton	Elakatothrix gelatinosa	5	-0.016813473130765408
+2021-06	phytoplankton	Elakatothrix gelatinosa	6	0.04444262949225584
+2021-06	phytoplankton	Elakatothrix gelatinosa	7	-0.0065752631591054905
+2021-06	phytoplankton	Elakatothrix gelatinosa	8	-0.03813695473361032
+2021-06	phytoplankton	Elakatothrix gelatinosa	9	-0.035275203812722936
+2021-06	phytoplankton	Elakatothrix gelatinosa	10	-0.03971160158249364
+2021-06	phytoplankton	Elakatothrix gelatinosa	11	-0.0049120889399484335
+2021-06	phytoplankton	Elakatothrix gelatinosa	12	-0.03682866544457248
+2021-06	phytoplankton	Elakatothrix gelatinosa	13	-0.03971160158249364
+2021-06	phytoplankton	Elakatothrix gelatinosa	14	0.02252311219518216
+2021-06	phytoplankton	Elakatothrix gelatinosa	15	-0.019990009732640226
+2021-06	phytoplankton	Elakatothrix gelatinosa	16	-0.03664111601958743
+2021-06	phytoplankton	Nephrodiella lunaris	1	0.0004886794415890489
+2021-06	phytoplankton	Nephrodiella lunaris	2	0.1663700791196358
+2021-06	phytoplankton	Nephrodiella lunaris	3	-0.03771628596248642
+2021-06	phytoplankton	Nephrodiella lunaris	4	-0.04075689163116314
+2021-06	phytoplankton	Nephrodiella lunaris	5	-0.06003133840613739
+2021-06	phytoplankton	Nephrodiella lunaris	6	-0.05834494045870033
+2021-06	phytoplankton	Nephrodiella lunaris	7	-0.0018892899853595255
+2021-06	phytoplankton	Nephrodiella lunaris	8	-0.05845669155725407
+2021-06	phytoplankton	Nephrodiella lunaris	9	0.035463348907279924
+2021-06	phytoplankton	Nephrodiella lunaris	10	0.09522086198302651
+2021-06	phytoplankton	Nephrodiella lunaris	11	0.11465071561387713
+2021-06	phytoplankton	Nephrodiella lunaris	12	-0.04915836079131158
+2021-06	phytoplankton	Nephrodiella lunaris	13	-0.020598636989607615
+2021-06	phytoplankton	Nephrodiella lunaris	14	-0.006810840881406759
+2021-06	phytoplankton	Nephrodiella lunaris	15	-0.050261851783558915
+2021-06	phytoplankton	Nephrodiella lunaris	16	-0.02816855661842268
+2021-06	phytoplankton	Peridinium gatunense	1	-0.013786782902353044
+2021-06	phytoplankton	Peridinium gatunense	2	0.008907362828361787
+2021-06	phytoplankton	Peridinium gatunense	3	-0.018493528132786888
+2021-06	phytoplankton	Peridinium gatunense	4	-0.019330394903596976
+2021-06	phytoplankton	Peridinium gatunense	5	-0.019330394903596976
+2021-06	phytoplankton	Peridinium gatunense	6	-0.01593211188609157
+2021-06	phytoplankton	Peridinium gatunense	7	-0.019330394903596976
+2021-06	phytoplankton	Peridinium gatunense	8	-0.019330394903596976
+2021-06	phytoplankton	Peridinium gatunense	9	-0.018142206682700904
+2021-06	phytoplankton	Peridinium gatunense	10	0.016964684088609662
+2021-06	phytoplankton	Peridinium gatunense	11	0.1110651038848543
+2021-06	phytoplankton	Peridinium gatunense	12	-0.016085430170108276
+2021-06	phytoplankton	Peridinium gatunense	13	-0.019330394903596976
+2021-06	phytoplankton	Peridinium gatunense	14	0.07707715532981078
+2021-06	phytoplankton	Peridinium gatunense	15	-0.019026030562436205
+2021-06	phytoplankton	Peridinium gatunense	16	-0.015896241277174775
+2021-06	phytoplankton	Sphaerocystis planctonica	1	0.1797522358984316
+2021-06	phytoplankton	Sphaerocystis planctonica	2	0.1797522358984316
+2021-06	phytoplankton	Sphaerocystis planctonica	3	0.1797522358984316
+2021-06	phytoplankton	Sphaerocystis planctonica	4	0.1797522358984316
+2021-06	phytoplankton	Sphaerocystis planctonica	5	0.1797522358984316
+2021-06	phytoplankton	Sphaerocystis planctonica	6	0.1797522358984316
+2021-06	phytoplankton	Sphaerocystis planctonica	7	0.1797522358984316
+2021-06	phytoplankton	Sphaerocystis planctonica	8	0.1797522358984316
+2021-06	phytoplankton	Sphaerocystis planctonica	9	-0.1359137287470279
+2021-06	phytoplankton	Sphaerocystis planctonica	10	-0.4177555020107702
+2021-06	phytoplankton	Sphaerocystis planctonica	11	0.1797522358984316
+2021-06	phytoplankton	Sphaerocystis planctonica	12	0.1797522358984316
+2021-06	phytoplankton	Sphaerocystis planctonica	13	-0.8202477641015684
+2021-06	phytoplankton	Sphaerocystis planctonica	14	0.1797522358984316
+2021-06	phytoplankton	Sphaerocystis planctonica	15	-0.7831098359218133
+2021-06	phytoplankton	Sphaerocystis planctonica	16	0.1797522358984316
+2021-06	phytoplankton	Tetrastrum triangulare	1	-0.24955230128845785
+2021-06	phytoplankton	Tetrastrum triangulare	2	-0.2507204906276194
+2021-06	phytoplankton	Tetrastrum triangulare	3	-0.2713873720709184
+2021-06	phytoplankton	Tetrastrum triangulare	4	-0.24788487537020393
+2021-06	phytoplankton	Tetrastrum triangulare	5	-0.25869400038782325
+2021-06	phytoplankton	Tetrastrum triangulare	6	-0.2306377108372567
+2021-06	phytoplankton	Tetrastrum triangulare	7	-0.14656478984695598
+2021-06	phytoplankton	Tetrastrum triangulare	8	-0.25491090265034144
+2021-06	phytoplankton	Tetrastrum triangulare	9	0.7286126279290817
+2021-06	phytoplankton	Tetrastrum triangulare	10	0.7286126279290817
+2021-06	phytoplankton	Tetrastrum triangulare	11	-0.2713873720709184
+2021-06	phytoplankton	Tetrastrum triangulare	12	-0.23175149620997648
+2021-06	phytoplankton	Tetrastrum triangulare	13	0.7286126279290817
+2021-06	phytoplankton	Tetrastrum triangulare	14	-0.25423697629255426
+2021-06	phytoplankton	Tetrastrum triangulare	15	0.7286126279290817
+2021-06	phytoplankton	Tetrastrum triangulare	16	-0.24672222406329986
+2021-09	Zooplankton_large	Calanoides	1	-0.007682173831986235
+2021-09	Zooplankton_large	Calanoides	2	-0.007682173831986235
+2021-09	Zooplankton_large	Calanoides	3	-0.007682173831986235
+2021-09	Zooplankton_large	Calanoides	4	-0.007682173831986235
+2021-09	Zooplankton_large	Calanoides	5	-0.007682173831986235
+2021-09	Zooplankton_large	Calanoides	6	-0.007682173831986235
+2021-09	Zooplankton_large	Calanoides	7	-0.007682173831986235
+2021-09	Zooplankton_large	Calanoides	8	-0.007682173831986235
+2021-09	Zooplankton_large	Calanoides	9	0.11523260747979353
+2021-09	Zooplankton_large	Calanoides	10	-0.007682173831986235
+2021-09	Zooplankton_large	Calanoides	11	-0.007682173831986235
+2021-09	Zooplankton_large	Calanoides	12	-0.007682173831986235
+2021-09	Zooplankton_large	Calanoides	13	-0.007682173831986235
+2021-09	Zooplankton_large	Calanoides	14	-0.007682173831986235
+2021-09	Zooplankton_large	Calanoides	15	-0.007682173831986235
+2021-09	Zooplankton_large	Calanoides	16	-0.007682173831986235
+2021-09	Zooplankton_large	Ceriodaphnies	1	0.18289845939810467
+2021-09	Zooplankton_large	Ceriodaphnies	2	0.18289845939810467
+2021-09	Zooplankton_large	Ceriodaphnies	3	0.10055773160879244
+2021-09	Zooplankton_large	Ceriodaphnies	4	-0.5496498862089614
+2021-09	Zooplankton_large	Ceriodaphnies	5	0.18289845939810467
+2021-09	Zooplankton_large	Ceriodaphnies	6	0.18289845939810467
+2021-09	Zooplankton_large	Ceriodaphnies	7	0.18289845939810467
+2021-09	Zooplankton_large	Ceriodaphnies	8	0.18289845939810467
+2021-09	Zooplankton_large	Ceriodaphnies	9	0.18289845939810467
+2021-09	Zooplankton_large	Ceriodaphnies	10	0.18289845939810467
+2021-09	Zooplankton_large	Ceriodaphnies	11	0.18289845939810467
+2021-09	Zooplankton_large	Ceriodaphnies	12	0.18289845939810467
+2021-09	Zooplankton_large	Ceriodaphnies	13	-0.6704177836494225
+2021-09	Zooplankton_large	Ceriodaphnies	14	-0.8171015406018953
+2021-09	Zooplankton_large	Ceriodaphnies	15	0.18289845939810467
+2021-09	Zooplankton_large	Ceriodaphnies	16	-0.07527157452766409
+2021-09	Zooplankton_large	Cyclopoides	1	-0.4776334235542703
+2021-09	Zooplankton_large	Cyclopoides	2	-0.33191077839204053
+2021-09	Zooplankton_large	Cyclopoides	3	0.5223665764457297
+2021-09	Zooplankton_large	Cyclopoides	4	0.5223665764457297
+2021-09	Zooplankton_large	Cyclopoides	5	-0.2140893189687315
+2021-09	Zooplankton_large	Cyclopoides	6	-0.4234588778035767
+2021-09	Zooplankton_large	Cyclopoides	7	-0.3410135818440403
+2021-09	Zooplankton_large	Cyclopoides	8	0.39197022047319474
+2021-09	Zooplankton_large	Cyclopoides	9	-0.4776334235542703
+2021-09	Zooplankton_large	Cyclopoides	10	-0.301264230223158
+2021-09	Zooplankton_large	Cyclopoides	11	0.1324866179241906
+2021-09	Zooplankton_large	Cyclopoides	12	-0.18454144964238378
+2021-09	Zooplankton_large	Cyclopoides	13	0.5223665764457297
+2021-09	Zooplankton_large	Cyclopoides	14	0.5223665764457297
+2021-09	Zooplankton_large	Cyclopoides	15	-0.3847446366435622
+2021-09	Zooplankton_large	Cyclopoides	16	0.5223665764457297
+2021-09	Zooplankton_small	Amibe a theque	1	-0.10720838586349633
+2021-09	Zooplankton_small	Amibe a theque	2	-0.10377343518032407
+2021-09	Zooplankton_small	Amibe a theque	3	-0.10761744481119767
+2021-09	Zooplankton_small	Amibe a theque	4	-0.0926106328781551
+2021-09	Zooplankton_small	Amibe a theque	5	0.029679646635116463
+2021-09	Zooplankton_small	Amibe a theque	6	0.006482252945982522
+2021-09	Zooplankton_small	Amibe a theque	7	-0.10761744481119767
+2021-09	Zooplankton_small	Amibe a theque	8	-0.10422627276768612
+2021-09	Zooplankton_small	Amibe a theque	9	0.8923825551888023
+2021-09	Zooplankton_small	Amibe a theque	10	-0.10761744481119767
+2021-09	Zooplankton_small	Amibe a theque	11	0.2700590369453456
+2021-09	Zooplankton_small	Amibe a theque	12	-0.10722876421462763
+2021-09	Zooplankton_small	Amibe a theque	13	-0.09976418662124151
+2021-09	Zooplankton_small	Amibe a theque	14	-0.10352236413687592
+2021-09	Zooplankton_small	Amibe a theque	15	-0.04979967080804966
+2021-09	Zooplankton_small	Amibe a theque	16	-0.10761744481119767
+2021-09	Zooplankton_small	Ascomorpha	1	-0.07755707415181967
+2021-09	Zooplankton_small	Ascomorpha	2	-0.07755707415181967
+2021-09	Zooplankton_small	Ascomorpha	3	-0.023780027381021168
+2021-09	Zooplankton_small	Ascomorpha	4	-0.07755707415181967
+2021-09	Zooplankton_small	Ascomorpha	5	-0.07057226454454509
+2021-09	Zooplankton_small	Ascomorpha	6	-0.057401255477939006
+2021-09	Zooplankton_small	Ascomorpha	7	-0.007080662088771242
+2021-09	Zooplankton_small	Ascomorpha	8	-0.07755707415181967
+2021-09	Zooplankton_small	Ascomorpha	9	0.6934768517676984
+2021-09	Zooplankton_small	Ascomorpha	10	0.11383073341560315
+2021-09	Zooplankton_small	Ascomorpha	11	-0.07755707415181967
+2021-09	Zooplankton_small	Ascomorpha	12	-0.05572819146721755
+2021-09	Zooplankton_small	Ascomorpha	13	-0.07039457250574675
+2021-09	Zooplankton_small	Ascomorpha	14	-0.06845993148619828
+2021-09	Zooplankton_small	Ascomorpha	15	-0.050062715038047115
+2021-09	Zooplankton_small	Ascomorpha	16	-0.016042594434716922
+2021-09	Zooplankton_small	Bosmines	1	-0.18367848102503967
+2021-09	Zooplankton_small	Bosmines	2	-0.19919804567758484
+2021-09	Zooplankton_small	Bosmines	3	-0.18958531820442906
+2021-09	Zooplankton_small	Bosmines	4	0.3949366723734925
+2021-09	Zooplankton_small	Bosmines	5	-0.19919804567758484
+2021-09	Zooplankton_small	Bosmines	6	-0.19919804567758484
+2021-09	Zooplankton_small	Bosmines	7	-0.18608434537645674
+2021-09	Zooplankton_small	Bosmines	8	0.11328797912621222
+2021-09	Zooplankton_small	Bosmines	9	0.5594492429883033
+2021-09	Zooplankton_small	Bosmines	10	-0.14115697373772454
+2021-09	Zooplankton_small	Bosmines	11	0.8008019543224152
+2021-09	Zooplankton_small	Bosmines	12	0.018483331616846788
+2021-09	Zooplankton_small	Bosmines	13	-0.1514097091469568
+2021-09	Zooplankton_small	Bosmines	14	-0.07420547902093486
+2021-09	Zooplankton_small	Bosmines	15	-0.17709544030253055
+2021-09	Zooplankton_small	Bosmines	16	-0.18614929658044319
+2021-09	Zooplankton_small	Hexarthra	1	-0.11697801527028895
+2021-09	Zooplankton_small	Hexarthra	2	-0.10144732967425188
+2021-09	Zooplankton_small	Hexarthra	3	-0.11880014822864912
+2021-09	Zooplankton_small	Hexarthra	4	0.45746592771418504
+2021-09	Zooplankton_small	Hexarthra	5	-0.0978114369574125
+2021-09	Zooplankton_small	Hexarthra	6	-0.06809705975543888
+2021-09	Zooplankton_small	Hexarthra	7	-0.13294207973539635
+2021-09	Zooplankton_small	Hexarthra	8	-0.06824225830333012
+2021-09	Zooplankton_small	Hexarthra	9	-0.14462633929784455
+2021-09	Zooplankton_small	Hexarthra	10	0.29781537595214036
+2021-09	Zooplankton_small	Hexarthra	11	-0.008519975629729448
+2021-09	Zooplankton_small	Hexarthra	12	-0.01789364860370804
+2021-09	Zooplankton_small	Hexarthra	13	0.3472610323021056
+2021-09	Zooplankton_small	Hexarthra	14	0.03482065913688562
+2021-09	Zooplankton_small	Hexarthra	15	-0.14462633929784455
+2021-09	Zooplankton_small	Hexarthra	16	-0.11737836435142236
+2021-09	Zooplankton_small	Keratella cochlearis	1	-0.5936511134011578
+2021-09	Zooplankton_small	Keratella cochlearis	2	-0.45936031480669415
+2021-09	Zooplankton_small	Keratella cochlearis	3	0.3914782268889576
+2021-09	Zooplankton_small	Keratella cochlearis	4	0.3914782268889576
+2021-09	Zooplankton_small	Keratella cochlearis	5	-0.518652008455907
+2021-09	Zooplankton_small	Keratella cochlearis	6	-0.17783735511209092
+2021-09	Zooplankton_small	Keratella cochlearis	7	-0.5029880033165952
+2021-09	Zooplankton_small	Keratella cochlearis	8	-0.0810074343806303
+2021-09	Zooplankton_small	Keratella cochlearis	9	0.18678264564162306
+2021-09	Zooplankton_small	Keratella cochlearis	10	-0.15090957458651144
+2021-09	Zooplankton_small	Keratella cochlearis	11	0.2920892326141201
+2021-09	Zooplankton_small	Keratella cochlearis	12	0.3914782268889576
+2021-09	Zooplankton_small	Keratella cochlearis	13	-0.3433354355299015
+2021-09	Zooplankton_small	Keratella cochlearis	14	0.3914782268889576
+2021-09	Zooplankton_small	Keratella cochlearis	15	0.3914782268889576
+2021-09	Zooplankton_small	Keratella cochlearis	16	0.3914782268889576
+2021-09	Zooplankton_small	Nauplius de copepodes	1	-0.5549014070454656
+2021-09	Zooplankton_small	Nauplius de copepodes	2	0.3115171522747231
+2021-09	Zooplankton_small	Nauplius de copepodes	3	-0.23996436468857302
+2021-09	Zooplankton_small	Nauplius de copepodes	4	0.13614482799306848
+2021-09	Zooplankton_small	Nauplius de copepodes	5	0.3115171522747231
+2021-09	Zooplankton_small	Nauplius de copepodes	6	0.3115171522747231
+2021-09	Zooplankton_small	Nauplius de copepodes	7	0.3115171522747231
+2021-09	Zooplankton_small	Nauplius de copepodes	8	0.3115171522747231
+2021-09	Zooplankton_small	Nauplius de copepodes	9	-0.197231784386322
+2021-09	Zooplankton_small	Nauplius de copepodes	10	0.3115171522747231
+2021-09	Zooplankton_small	Nauplius de copepodes	11	-0.005203333600512949
+2021-09	Zooplankton_small	Nauplius de copepodes	12	0.1871514065544997
+2021-09	Zooplankton_small	Nauplius de copepodes	13	0.3115171522747231
+2021-09	Zooplankton_small	Nauplius de copepodes	14	-0.648759723414402
+2021-09	Zooplankton_small	Nauplius de copepodes	15	-0.2842729311057182
+2021-09	Zooplankton_small	Nauplius de copepodes	16	-0.5735827562296362
+2021-09	Zooplankton_small	Pompholyx	1	0.8296723069100246
+2021-09	Zooplankton_small	Pompholyx	2	-0.08220122396527012
+2021-09	Zooplankton_small	Pompholyx	3	-0.14976471311410455
+2021-09	Zooplankton_small	Pompholyx	4	-0.17032769308997545
+2021-09	Zooplankton_small	Pompholyx	5	0.08787235953232816
+2021-09	Zooplankton_small	Pompholyx	6	0.19388768269933046
+2021-09	Zooplankton_small	Pompholyx	7	-0.15297278146515847
+2021-09	Zooplankton_small	Pompholyx	8	-0.1650186183002472
+2021-09	Zooplankton_small	Pompholyx	9	0.2862985821443699
+2021-09	Zooplankton_small	Pompholyx	10	0.08635974713274666
+2021-09	Zooplankton_small	Pompholyx	11	-0.17032769308997545
+2021-09	Zooplankton_small	Pompholyx	12	-0.1455556523609821
+2021-09	Zooplankton_small	Pompholyx	13	-0.03727081555860498
+2021-09	Zooplankton_small	Pompholyx	14	-0.08413057811451453
+2021-09	Zooplankton_small	Pompholyx	15	-0.1603129000984257
+2021-09	Zooplankton_small	Pompholyx	16	-0.16620800926154108
+2021-09	Zooplankton_small	Trichocerca	1	-0.011837920929385314
+2021-09	Zooplankton_small	Trichocerca	2	-0.015657640034664577
+2021-09	Zooplankton_small	Trichocerca	3	-0.013508399782399145
+2021-09	Zooplankton_small	Trichocerca	4	-0.015657640034664577
+2021-09	Zooplankton_small	Trichocerca	5	0.0018448079564726862
+2021-09	Zooplankton_small	Trichocerca	6	-0.00010820954245999333
+2021-09	Zooplankton_small	Trichocerca	7	-0.014402139675654346
+2021-09	Zooplankton_small	Trichocerca	8	-0.010040617697820938
+2021-09	Zooplankton_small	Trichocerca	9	0.1388458707861609
+2021-09	Zooplankton_small	Trichocerca	10	0.02646059256824397
+2021-09	Zooplankton_small	Trichocerca	11	-0.015657640034664577
+2021-09	Zooplankton_small	Trichocerca	12	-0.015657640034664577
+2021-09	Zooplankton_small	Trichocerca	13	-0.015657640034664577
+2021-09	Zooplankton_small	Trichocerca	14	-0.015657640034664577
+2021-09	Zooplankton_small	Trichocerca	15	-0.011207124609862673
+2021-09	Zooplankton_small	Trichocerca	16	-0.012101018865307657
+2021-09	fish	roach_size_1	1	-0.4375
+2021-09	fish	roach_size_1	2	0.5625
+2021-09	fish	roach_size_1	3	-0.4375
+2021-09	fish	roach_size_1	4	-0.4375
+2021-09	fish	roach_size_1	5	0.5625
+2021-09	fish	roach_size_1	6	0.5625
+2021-09	fish	roach_size_1	7	-0.4375
+2021-09	fish	roach_size_1	8	-0.4375
+2021-09	fish	roach_size_1	9	-0.4375
+2021-09	fish	roach_size_1	10	-0.4375
+2021-09	fish	roach_size_1	11	-0.4375
+2021-09	fish	roach_size_1	12	-0.4375
+2021-09	fish	roach_size_1	13	0.5625
+2021-09	fish	roach_size_1	14	0.5625
+2021-09	fish	roach_size_1	15	0.5625
+2021-09	fish	roach_size_1	16	0.5625
+2021-09	fish	roach_size_2	1	0.7412923455217972
+2021-09	fish	roach_size_2	2	0.22176109552179818
+2021-09	fish	roach_size_2	3	0.27975388398333567
+2021-09	fish	roach_size_2	4	-0.25870765447820276
+2021-09	fish	roach_size_2	5	-0.25870765447820276
+2021-09	fish	roach_size_2	6	-0.25870765447820276
+2021-09	fish	roach_size_2	7	0.4624461916756417
+2021-09	fish	roach_size_2	8	0.7412923455217972
+2021-09	fish	roach_size_2	9	-0.25870765447820276
+2021-09	fish	roach_size_2	10	-0.25870765447820276
+2021-09	fish	roach_size_2	11	-0.16381714352929744
+2021-09	fish	roach_size_2	12	0.04564017160875272
+2021-09	fish	roach_size_2	13	-0.25870765447820276
+2021-09	fish	roach_size_2	14	-0.25870765447820276
+2021-09	fish	roach_size_2	15	-0.25870765447820276
+2021-09	fish	roach_size_2	16	-0.25870765447820276
+2021-09	fish	roach_size_3	1	0.24472872919737676
+2021-09	fish	roach_size_3	2	-0.547724100991302
+2021-09	fish	roach_size_3	3	0.452275899008698
+2021-09	fish	roach_size_3	4	-0.547724100991302
+2021-09	fish	roach_size_3	5	0.05468553756291494
+2021-09	fish	roach_size_3	6	0.08863953537233471
+2021-09	fish	roach_size_3	7	0.452275899008698
+2021-09	fish	roach_size_3	8	0.43560923234203064
+2021-09	fish	roach_size_3	9	0.452275899008698
+2021-09	fish	roach_size_3	10	-0.547724100991302
+2021-09	fish	roach_size_3	11	0.452275899008698
+2021-09	fish	roach_size_3	12	0.452275899008698
+2021-09	fish	roach_size_3	13	-0.4657365233515507
+2021-09	fish	roach_size_3	14	-0.4057487923493268
+2021-09	fish	roach_size_3	15	-0.1426608098520618
+2021-09	fish	roach_size_3	16	-0.4277241009913019
+2021-09	phytoplankton	Chlorolobion braunii	1	-0.03203497618138832
+2021-09	phytoplankton	Chlorolobion braunii	2	-0.02589281050596455
+2021-09	phytoplankton	Chlorolobion braunii	3	-0.04389649084827152
+2021-09	phytoplankton	Chlorolobion braunii	4	-0.06374768159187826
+2021-09	phytoplankton	Chlorolobion braunii	5	-0.05231809395851536
+2021-09	phytoplankton	Chlorolobion braunii	6	-0.06374768159187826
+2021-09	phytoplankton	Chlorolobion braunii	7	-0.05343775316232943
+2021-09	phytoplankton	Chlorolobion braunii	8	-0.010177111218109769
+2021-09	phytoplankton	Chlorolobion braunii	9	-0.06374768159187826
+2021-09	phytoplankton	Chlorolobion braunii	10	-0.06374768159187826
+2021-09	phytoplankton	Chlorolobion braunii	11	0.022462560540915125
+2021-09	phytoplankton	Chlorolobion braunii	12	0.27911595238865333
+2021-09	phytoplankton	Chlorolobion braunii	13	0.03852352916446912
+2021-09	phytoplankton	Chlorolobion braunii	14	0.16244014198764856
+2021-09	phytoplankton	Chlorolobion braunii	15	-0.06374768159187826
+2021-09	phytoplankton	Chlorolobion braunii	16	0.033953459752284046
+2021-09	phytoplankton	Crucigenia tetrapedia	1	0.29066192213292186
+2021-09	phytoplankton	Crucigenia tetrapedia	2	0.29066192213292186
+2021-09	phytoplankton	Crucigenia tetrapedia	3	0.29066192213292186
+2021-09	phytoplankton	Crucigenia tetrapedia	4	-0.06489061286775777
+2021-09	phytoplankton	Crucigenia tetrapedia	5	0.29066192213292186
+2021-09	phytoplankton	Crucigenia tetrapedia	6	-0.17797285549534891
+2021-09	phytoplankton	Crucigenia tetrapedia	7	0.29066192213292186
+2021-09	phytoplankton	Crucigenia tetrapedia	8	0.29066192213292186
+2021-09	phytoplankton	Crucigenia tetrapedia	9	-0.7093380778670781
+2021-09	phytoplankton	Crucigenia tetrapedia	10	0.29066192213292186
+2021-09	phytoplankton	Crucigenia tetrapedia	11	-0.7093380778670781
+2021-09	phytoplankton	Crucigenia tetrapedia	12	0.29066192213292186
+2021-09	phytoplankton	Crucigenia tetrapedia	13	0.29066192213292186
+2021-09	phytoplankton	Crucigenia tetrapedia	14	0.29066192213292186
+2021-09	phytoplankton	Crucigenia tetrapedia	15	-0.5759704912552167
+2021-09	phytoplankton	Crucigenia tetrapedia	16	-0.6691091059767383
+2021-09	phytoplankton	Nephrodiella lunaris	1	-0.34202135877518025
+2021-09	phytoplankton	Nephrodiella lunaris	2	-0.33886665754948225
+2021-09	phytoplankton	Nephrodiella lunaris	3	-0.3296143949157853
+2021-09	phytoplankton	Nephrodiella lunaris	4	0.6579786412248197
+2021-09	phytoplankton	Nephrodiella lunaris	5	-0.18773478806530208
+2021-09	phytoplankton	Nephrodiella lunaris	6	-0.34202135877518025
+2021-09	phytoplankton	Nephrodiella lunaris	7	-0.31109157348653377
+2021-09	phytoplankton	Nephrodiella lunaris	8	-0.05630800927652374
+2021-09	phytoplankton	Nephrodiella lunaris	9	-0.03431167862386614
+2021-09	phytoplankton	Nephrodiella lunaris	10	-0.26053916578779585
+2021-09	phytoplankton	Nephrodiella lunaris	11	0.6579786412248197
+2021-09	phytoplankton	Nephrodiella lunaris	12	-0.08487800231513937
+2021-09	phytoplankton	Nephrodiella lunaris	13	0.328436219712125
+2021-09	phytoplankton	Nephrodiella lunaris	14	-0.13964025035828967
+2021-09	phytoplankton	Nephrodiella lunaris	15	0.12465509454249446
+2021-09	phytoplankton	Nephrodiella lunaris	16	0.6579786412248197
+2021-09	phytoplankton	Oocystis 	1	-0.17236614315106147
+2021-09	phytoplankton	Oocystis 	2	-0.12944249001331964
+2021-09	phytoplankton	Oocystis 	3	-0.20830693341084505
+2021-09	phytoplankton	Oocystis 	4	-0.20830693341084505
+2021-09	phytoplankton	Oocystis 	5	-0.048306128116481994
+2021-09	phytoplankton	Oocystis 	6	-0.17140652309732102
+2021-09	phytoplankton	Oocystis 	7	-0.20830693341084505
+2021-09	phytoplankton	Oocystis 	8	-0.20830693341084505
+2021-09	phytoplankton	Oocystis 	9	0.791693066589155
+2021-09	phytoplankton	Oocystis 	10	-0.0675652932192459
+2021-09	phytoplankton	Oocystis 	11	-0.20830693341084505
+2021-09	phytoplankton	Oocystis 	12	0.5916965618094412
+2021-09	phytoplankton	Oocystis 	13	-0.20830693341084505
+2021-09	phytoplankton	Oocystis 	14	-0.20830693341084505
+2021-09	phytoplankton	Oocystis 	15	0.791693066589155
+2021-09	phytoplankton	Oocystis 	16	-0.12784758351440548
+2021-09	phytoplankton	Tetraedron minimum	1	-0.05504367502986668
+2021-09	phytoplankton	Tetraedron minimum	2	-0.05504367502986668
+2021-09	phytoplankton	Tetraedron minimum	3	-0.0525623065422751
+2021-09	phytoplankton	Tetraedron minimum	4	-0.05504367502986668
+2021-09	phytoplankton	Tetraedron minimum	5	-0.05504367502986668
+2021-09	phytoplankton	Tetraedron minimum	6	-0.05504367502986668
+2021-09	phytoplankton	Tetraedron minimum	7	0.41918150389626124
+2021-09	phytoplankton	Tetraedron minimum	8	-0.0371875464063221
+2021-09	phytoplankton	Tetraedron minimum	9	-0.05504367502986668
+2021-09	phytoplankton	Tetraedron minimum	10	-0.05504367502986668
+2021-09	phytoplankton	Tetraedron minimum	11	-0.05504367502986668
+2021-09	phytoplankton	Tetraedron minimum	12	0.030676602490624053
+2021-09	phytoplankton	Tetraedron minimum	13	0.0358673115246991
+2021-09	phytoplankton	Tetraedron minimum	14	0.08781409197102896
+2021-09	phytoplankton	Tetraedron minimum	15	0.011603418334783941
+2021-09	phytoplankton	Tetraedron minimum	16	-0.05504367502986668
+2021-09	phytoplankton	cellules vertes indeterminees	1	-0.3911011093921275
+2021-09	phytoplankton	cellules vertes indeterminees	2	-0.3837518741243697
+2021-09	phytoplankton	cellules vertes indeterminees	3	-0.35847614598637795
+2021-09	phytoplankton	cellules vertes indeterminees	4	0.34012672592098997
+2021-09	phytoplankton	cellules vertes indeterminees	5	-0.1760725179377593
+2021-09	phytoplankton	cellules vertes indeterminees	6	0.6067843309230287
+2021-09	phytoplankton	cellules vertes indeterminees	7	0.008846316608938587
+2021-09	phytoplankton	cellules vertes indeterminees	8	0.42821212217190924
+2021-09	phytoplankton	cellules vertes indeterminees	9	0.6067843309230287
+2021-09	phytoplankton	cellules vertes indeterminees	10	-0.36358594547486384
+2021-09	phytoplankton	cellules vertes indeterminees	11	0.2964409579372868
+2021-09	phytoplankton	cellules vertes indeterminees	12	-0.3932156690769712
+2021-09	phytoplankton	cellules vertes indeterminees	13	-0.22276226100971067
+2021-09	phytoplankton	cellules vertes indeterminees	14	0.03535326291944624
+2021-09	phytoplankton	cellules vertes indeterminees	15	-0.05990680237115792
+2021-09	phytoplankton	cellules vertes indeterminees	16	0.026324277968709286
