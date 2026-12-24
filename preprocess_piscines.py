@@ -1,19 +1,20 @@
-"""Scale selected pond densities, fill absent taxa, and center across ponds."""
+"""Fill absent taxa, transform densities with asinh, and center across ponds."""
 
 import csv
 from collections import defaultdict
 from pathlib import Path
-from statistics import mean
+from math import asinh
+from statistics import mean, median
 
 
 DATA_DIR = Path(__file__).resolve().parent / "Dataset" / "piscines"
 SOURCE = DATA_DIR / "TableAbundance_filtered_cooccurrence_selected.txt"
-OUTPUT = SOURCE.with_name(SOURCE.stem + "_centered.txt")
+OUTPUT = SOURCE.with_name(SOURCE.stem + "_cleaned.txt")
 DENSITY = "totDensity_nr_m3"
 
 
 def preprocess(rows):
-    """Scale observed densities across all ponds within each date and group."""
+    """Center each taxon on its transformed scale within each sampling date."""
     ponds = defaultdict(set)
     taxa = defaultdict(set)
     observations = defaultdict(dict)
@@ -33,17 +34,17 @@ def preprocess(rows):
     for (date, group), species in sorted(taxa.items()):
         sites = sorted(ponds[date])
         sample = observations[date, group]
-        low = min(sample.values(), default=0.0)
-        high = max(sample.values(), default=0.0)
-        scaled = {
-            key: (value - low) / (high - low) if high > low else 0.0
-            for key, value in sample.items()
-        }
+        if len(sites) != 16:
+            raise ValueError(f"Expected 16 ponds for {date}, found {len(sites)}")
 
         for taxon in sorted(species):
-            densities = [scaled.get((taxon, pond), 0.0) for pond in sites]
-            average = mean(densities)
-            for pond, value in zip(sites, densities):
+            densities = [sample.get((taxon, pond), 0.0) for pond in sites]
+            positive = [value for value in densities if value > 0]
+            # An entirely absent taxon stays zero at every site.
+            scale = median(positive) if positive else 1.0
+            transformed = [asinh(value / scale) for value in densities]
+            average = mean(transformed)
+            for pond, value in zip(sites, transformed):
                 yield date, group, taxon, pond, value - average
 
 
